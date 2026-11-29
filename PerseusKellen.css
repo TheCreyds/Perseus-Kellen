@@ -4326,3 +4326,194 @@
   padding: 15px 25px;
   border-top: 1px solid rgba(255,255,255,0.1);
 }
+
+/* =========================================================
+   5 TABLILLAS COMPLEJAS PERSEUS (MARCA DE AGUA + PERSEUS VERTICAL)
+   ========================================================= */
+
+.pk-adv-wrap {
+  position: relative;
+  width: 560px;
+  max-width: 95%;
+  margin: 30px auto;
+  padding-left: 26px;
+  box-sizing: border-box;
+  font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  color: inherit;
+}
+
+.pk-adv-side-label {
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 20px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--grupo-color, currentColor);
+  opacity: 0.85;
+  user-select: none;
+}
+
+.pk-adv-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(13, 12, 18, 0.82);
+  color: inherit;
+  border-color: var(--grupo-color, currentColor);
+  box-sizing: border-box;
+}
+
+.pk-adv-watermark {
+  position: absolute;
+  right: -25px;
+  bottom: -35px;
+  font-size: 185px;
+  line-height: 1;
+  color: var(--grupo-color, currentColor);
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+  transform: rotate(-12deg);
+}
+
+.pk-adv-content {
+  position: relative;
+  z-index: 1;
+  padding: 26px 28px;
+}
+
+.pk-adv-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.pk-adv-title-group {
+  flex: 1;
+}
+
+.pk-adv-kicker {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--grupo-color, currentColor);
+  margin-bottom: 5px;
+  display: block;
+}
+
+.pk-adv-title {
+  margin: 0;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.25;
+  text-transform: uppercase;
+  color: inherit;
+}
+
+.pk-adv-hero-icon {
+  font-size: 38px;
+  line-height: 1;
+  color: var(--grupo-color, currentColor);
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.45));
+}
+
+.pk-adv-body {
+  font-family: 'Cormorant Garamond', 'Inter', Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.82;
+  text-align: justify;
+  color: inherit;
+  margin-bottom: 22px;
+}
+
+.pk-adv-body p {
+  margin: 0 0 12px 0;
+}
+.pk-adv-body p:last-child {
+  margin-bottom: 0;
+}
+
+.pk-adv-box {
+  background: rgba(0, 0, 0, 0.36);
+  border-left: 4px solid var(--grupo-color, currentColor);
+  padding: 13px 16px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 11.5px;
+  line-height: 1.65;
+  letter-spacing: 0.6px;
+  color: inherit;
+}
+
+.pk-adv-box strong {
+  color: var(--grupo-color, currentColor);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 10.5px;
+}
+
+/* --- AVANZADA 1: Santuario de Obsidiana (Borde 4px + doble filete) --- */
+.pk-adv-1 .pk-adv-card {
+  border-width: 4px;
+  border-style: solid;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14), 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* --- AVANZADA 2: Crónica de Atenea Nocturna (Borde 5px + cabecera enmarcada) --- */
+.pk-adv-2 .pk-adv-card {
+  border-width: 5px;
+  border-style: solid;
+  border-radius: 2px 18px 2px 18px;
+  background: linear-gradient(160deg, rgba(24, 18, 36, 0.9), rgba(10, 10, 14, 0.92));
+}
+.pk-adv-2 .pk-adv-top {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 14px 16px;
+  border: 1px solid var(--grupo-color, currentColor);
+  border-radius: 4px;
+}
+
+/* --- AVANZADA 3: Vigilia de Medianoche (Borde 4px asimétrico + franja superior) --- */
+.pk-adv-3 .pk-adv-card {
+  border-width: 3px 4px 4px 5px;
+  border-style: solid;
+  border-radius: 0 12px 12px 0;
+}
+.pk-adv-3 .pk-adv-card::before {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 100%;
+  background: var(--grupo-color, currentColor);
+  opacity: 0.75;
+}
+
+/* --- AVANZADA 4: Oráculo de Perseo (Borde 3px + marco interior desplazado) --- */
+.pk-adv-4 .pk-adv-card {
+  border-width: 3px;
+  border-style: solid;
+  padding: 8px;
+  background: rgba(11, 11, 15, 0.88);
+}
+.pk-adv-4 .pk-adv-inner-frame {
+  border: 1px solid var(--grupo-color, currentColor);
+  position: relative;
+  overflow
