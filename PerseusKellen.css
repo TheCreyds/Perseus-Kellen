@@ -4328,89 +4328,133 @@
 }
 
 /* =========================================================
-   COLECCIÓN PERSEUS 10 TABLILLAS (BÚHO GRANDE + MARCA DE AGUA)
+   TABLILLAS PERSEUS (MARCO 3-5PX + PERSEUS VERTICAL + LECHUZA GRANDE)
    ========================================================= */
 
-.perseus-v3 {
-  width: 530px;
-  max-width: 95%;
-  margin: 25px auto;
+.pk-tab {
+  width: 540px;
+  max-width: 94%;
+  margin: 28px auto 28px 36px;
+  padding: 24px 26px;
   box-sizing: border-box;
-  background: rgba(14, 14, 18, 0.65);
+  background: rgba(15, 15, 18, 0.55);
   color: inherit;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
   position: relative;
-  overflow: hidden;
   border-style: solid;
   border-color: currentColor;
 }
 
-.perseus-side-txt {
+.pk-tab-perseus {
   position: absolute;
   top: 50%;
-  left: -35px;
+  left: -32px;
   transform: translateY(-50%) rotate(-90deg);
   font-family: 'Cinzel', Georgia, serif;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 5px;
   text-transform: uppercase;
-  opacity: 0.65;
   color: currentColor;
+  opacity: 0.8;
   white-space: nowrap;
   pointer-events: none;
 }
 
-.perseus-watermark {
+.pk-tab-wm {
   position: absolute;
-  right: -10px;
-  bottom: -10px;
+  right: 14px;
+  bottom: 14px;
   font-size: 140px !important;
   line-height: 1 !important;
-  opacity: 0.07;
-  color: currentColor;
+  color: currentColor !important;
+  opacity: 0.08 !important;
+  display: inline-block !important;
   pointer-events: none;
   z-index: 0;
-  display: inline-block !important;
 }
 
-.perseus-body {
+.pk-tab-wm-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -48%);
+  font-size: 165px !important;
+  line-height: 1 !important;
+  color: currentColor !important;
+  opacity: 0.07 !important;
+  display: inline-block !important;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.pk-tab-inner {
   position: relative;
   z-index: 1;
 }
 
-.perseus-title-h2 {
-  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
-  font-size: 22px;
-  letter-spacing: 2.5px;
+.pk-tab-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid currentColor;
+}
+
+.pk-tab-title {
   margin: 0;
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
   text-transform: uppercase;
   color: currentColor;
 }
 
-.perseus-txt-content {
-  font-size: 13.5px;
+.pk-tab-owl {
+  font-size: 48px !important;
+  line-height: 1 !important;
+  color: currentColor !important;
+  display: inline-block !important;
+  flex-shrink: 0;
+}
+
+.pk-tab-body {
+  font-size: 14px;
   line-height: 1.8;
   text-align: justify;
   color: inherit;
-  margin: 18px 0;
+  margin-bottom: 18px;
 }
 
-.perseus-foot-box {
+.pk-tab-foot {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
   padding-top: 12px;
-  border-top: 1px dotted currentColor;
+  border-top: 1px dashed currentColor;
   font-size: 11px;
   letter-spacing: 1.2px;
   text-transform: uppercase;
+  color: currentColor;
 }
 
-/* Modificadores de Marcos de 3px a 5px */
-.pv3-m1 { border-width: 0 0 0 5px; padding: 25px 25px 25px 35px; }
-.pv3-m2 { border-width: 4px; border-radius: 6px; padding: 25px; }
-.pv3-m3 { border-width: 0 4px 0 4px; padding: 25px 30px; }
-.pv3-m4 { border-width: 5px 0 5px 0; padding: 25px; }
-.pv3-m5 { border-width: 3px; border-radius: 4px; padding: 25px; }
+.pk-tab-foot b {
+  color: currentColor;
+}
+
+/* 10 Variantes de marco de 3px a 5px */
+.pk-m1 { border-width: 0 0 0 5px; }
+.pk-m2 { border-width: 4px; border-radius: 6px; }
+.pk-m3 { border-width: 0 4px 0 4px; }
+.pk-m4 { border-width: 5px 0 5px 0; }
+.pk-m5 { border-width: 3px; border-radius: 4px; }
+.pk-m6 { border-width: 4px 0 0 0; }
+.pk-m7 { border-width: 0 0 4px 0; }
+.pk-m8 { border-width: 3px 5px 3px 5px; }
+.pk-m9 { border-width: 5px 3px 5px 3px; }
+.pk-m10 { border-width: 4px; border-radius: 10px; }
