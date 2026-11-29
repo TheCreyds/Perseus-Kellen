@@ -4135,3 +4135,194 @@
 
 /* 10. MEWTWO (Cápsula Psíquica Experimental) */
 .pk-mewtwo-wide { border: 2px solid var(--grupo-color, #666); border-radius: 40px 8px 40px 8px; box-shadow: inset 0 0 20px rgba(0,0,0,0.15); }
+
+/* =========================================================
+   COLECCIÓN DE TABLILLAS PERSEUS (10 DISEÑOS ELEGANTES)
+   ========================================================= */
+
+/* Estilos Generales Compartidos */
+.pks-box {
+  width: 520px;
+  max-width: 95%;
+  margin: 25px auto;
+  box-sizing: border-box;
+  background: rgba(15, 15, 18, 0.4);
+  color: inherit;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  position: relative;
+  border-style: solid;
+  border-width: 3px;
+  border-color: var(--grupo-color, currentColor);
+}
+
+.pks-text {
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: justify;
+  color: inherit;
+  margin: 20px 0;
+}
+.pks-text p { margin: 0 0 12px 0; }
+
+.pks-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-top: 14px;
+  border-top: 1px dotted rgba(255, 255, 255, 0.2);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.pks-footer span { font-weight: bold; opacity: 0.9; }
+
+.pks-vertical-brand {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -28px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  opacity: 0.6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif, sans-serif;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 01: MINIMAL PERSEUS (Clásica de la Imagen)
+   --------------------------------------------------------- */
+.pks-t1 {
+  border-width: 0 0 0 4px;
+  padding: 25px 30px;
+}
+.pks-t1 .pks-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid var(--grupo-color, currentColor);
+  padding-bottom: 15px;
+}
+.pks-t1 h2 {
+  font-family: 'Cinzel', 'Playfair Display', serif;
+  font-size: 24px;
+  letter-spacing: 3px;
+  margin: 0;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+.pks-t1 .icond-perseus2 { font-size: 22px; opacity: 0.8; }
+
+/* ---------------------------------------------------------
+   TABLILLA 02: MARCO DE DOBLE BISEL (Double Edge)
+   --------------------------------------------------------- */
+.pks-t2 {
+  border-width: 4px;
+  border-radius: 4px;
+  padding: 28px;
+  outline: 1px solid rgba(255,255,255,0.1);
+  outline-offset: -8px;
+}
+.pks-t2 .pks-head { text-align: center; margin-bottom: 20px; }
+.pks-t2 h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 26px;
+  letter-spacing: 4px;
+  margin: 8px 0;
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 03: HUD CORNER (Esquinas Tácticas)
+   --------------------------------------------------------- */
+.pks-t3 {
+  border-width: 0;
+  border-left: 5px solid var(--grupo-color, currentColor);
+  border-right: 5px solid var(--grupo-color, currentColor);
+  padding: 30px;
+  background: rgba(10, 10, 12, 0.6);
+}
+.pks-t3 .pks-badge {
+  font-size: 10px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 04: LUXURY ROYAL (Elegancia Clásica)
+   --------------------------------------------------------- */
+.pks-t4 {
+  border-width: 3px;
+  padding: 25px;
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.5);
+}
+.pks-t4 .pks-head-line {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.pks-t4 .pks-line { flex: 1; height: 1px; background: currentColor; opacity: 0.3; }
+
+/* ---------------------------------------------------------
+   TABLILLA 05: VERTICAL ACCENT (Barra Lateral Ancha)
+   --------------------------------------------------------- */
+.pks-t5 {
+  border-width: 0 0 0 5px;
+  padding: 20px 25px 20px 35px;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 06: MODERN BOX (Líneas Limpias y Modernas)
+   --------------------------------------------------------- */
+.pks-t6 {
+  border-width: 3px;
+  border-radius: 8px;
+  padding: 26px;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 07: OVAL HEADER (Insignia Central)
+   --------------------------------------------------------- */
+.pks-t7 {
+  border-width: 4px 0 4px 0;
+  padding: 30px 25px;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 08: MONO TACTICAL (Minimalismo Oscuro)
+   --------------------------------------------------------- */
+.pks-t8 {
+  border-width: 3px;
+  padding: 22px;
+  font-family: 'Space Mono', monospace, sans-serif;
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 09: EMBOSSED EDGE (Marco Doble Superior)
+   --------------------------------------------------------- */
+.pks-t9 {
+  border-width: 5px 0 0 0;
+  padding: 28px 25px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ---------------------------------------------------------
+   TABLILLA 10: ARCHITECT (Estructura de Cuadrícula)
+   --------------------------------------------------------- */
+.pks-t10 {
+  border-width: 3px;
+  padding: 0;
+}
+.pks-t10 .pks-in { padding: 25px; }
+.pks-t10 .pks-footer {
+  background: rgba(255,255,255,0.03);
+  padding: 15px 25px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
