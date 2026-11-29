@@ -4328,193 +4328,170 @@
 }
 
 /* =========================================================
-   5 TABLILLAS COMPLEJAS PERSEUS (CORREGIDAS PARA FOROACTIVO)
+   5 TABLILLAS PERSEUS — LECHUZA GRANDE, MARCA DE AGUA Y PERSEUS VERTICAL
    ========================================================= */
 
-.pk-adv-wrap {
-  position: relative;
-  width: 560px;
-  max-width: 96%;
+.pks-wbox {
+  width: 540px;
+  max-width: 95%;
   margin: 28px auto;
-  padding-left: 26px;
+  padding: 28px 30px 28px 46px;
   box-sizing: border-box;
-  font-family: Georgia, 'Times New Roman', serif;
+  position: relative;
+  overflow: hidden;
   color: inherit;
+  font-family: inherit;
+  border-style: solid;
+  border-color: var(--grupo-color, currentColor);
 }
 
-.pk-adv-wrap br {
-  display: none;
+.pks-wbox > * {
+  position: relative;
+  z-index: 2;
 }
 
-.pk-adv-side-label {
+.pks-wbox .pks-w-watermark {
   position: absolute;
-  left: 2px;
-  top: 10px;
-  bottom: 10px;
-  width: 18px;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+  color: var(--grupo-color, currentColor);
+  font-size: 170px;
+  line-height: 1;
+  opacity: 0.08;
+}
+
+.pks-w-side {
+  position: absolute !important;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
   writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: Georgia, serif;
-  font-size: 11px;
-  font-weight: bold;
+  text-orientation: mixed;
+  font-size: 10px;
+  font-weight: 700;
   letter-spacing: 5px;
   text-transform: uppercase;
   color: var(--grupo-color, currentColor);
-  opacity: 0.9;
-  user-select: none;
+  opacity: 0.85;
+  z-index: 3 !important;
 }
 
-.pk-adv-card {
-  position: relative;
-  overflow: hidden;
-  background: rgba(14, 13, 19, 0.85);
-  color: inherit;
-  border-color: var(--grupo-color, currentColor);
-  box-sizing: border-box;
-}
-
-.pk-adv-watermark {
-  position: absolute;
-  right: -20px;
-  bottom: -28px;
-  font-size: 170px;
-  line-height: 1;
-  color: var(--grupo-color, currentColor);
-  opacity: 0.08;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.pk-adv-content {
-  position: relative;
-  z-index: 1;
-  padding: 24px 26px;
-}
-
-.pk-adv-top {
+.pks-w-head {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding-bottom: 12px;
-  margin-bottom: 16px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.35);
 }
 
-.pk-adv-title-group {
-  flex: 1;
-  min-width: 0;
-}
-
-.pk-adv-kicker {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 9.5px;
-  font-weight: bold;
+.pks-w-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
   letter-spacing: 2.5px;
   text-transform: uppercase;
-  color: var(--grupo-color, currentColor);
-  margin-bottom: 4px;
-  display: block;
+  color: var(--grupo-color, inherit);
 }
 
-.pk-adv-title {
-  margin: 0;
-  font-family: Georgia, serif;
-  font-size: 20px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  line-height: 1.25;
-  text-transform: uppercase;
-  color: inherit;
-}
-
-.pk-adv-hero-icon {
-  font-size: 36px;
+.pks-w-owl-big {
+  font-size: 42px;
   line-height: 1;
   color: var(--grupo-color, currentColor);
   flex-shrink: 0;
 }
 
-.pk-adv-body {
-  font-family: Georgia, serif;
-  font-size: 14.5px;
-  line-height: 1.75;
+.pks-w-body {
+  font-size: 13.5px;
+  line-height: 1.8;
   text-align: justify;
-  color: inherit;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
 
-.pk-adv-box {
-  background: rgba(0, 0, 0, 0.35);
-  border-left: 4px solid var(--grupo-color, currentColor);
-  padding: 12px 15px;
-  font-family: Arial, Helvetica, sans-serif;
+.pks-w-meta {
+  border-left: 3px solid var(--grupo-color, currentColor);
+  padding: 10px 14px;
   font-size: 11.5px;
-  line-height: 1.65;
-  letter-spacing: 0.5px;
-  color: inherit;
+  line-height: 1.7;
+  background: rgba(128, 128, 128, 0.08);
 }
 
-.pk-adv-box strong {
-  color: var(--grupo-color, currentColor);
+.pks-w-meta b {
   text-transform: uppercase;
   letter-spacing: 1px;
-  font-size: 10.5px;
+  color: var(--grupo-color, inherit);
 }
 
-/* 1. Santuario de Obsidiana (borde 4px) */
-.pk-adv-1 .pk-adv-card {
-  border-width: 4px;
-  border-style: solid;
-  border-radius: 6px;
+/* 1. Marco lateral grueso de 4px + marca de agua inferior derecha */
+.pks-w1 {
+  border-width: 0 0 0 4px;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+  border-right: 1px solid rgba(128, 128, 128, 0.25);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 0 10px 10px 0;
+}
+.pks-w1 .pks-w-watermark {
+  right: -22px;
+  bottom: -24px;
+  transform: rotate(-12deg);
 }
 
-/* 2. Crónica de Atenea Nocturna (borde 5px) */
-.pk-adv-2 .pk-adv-card {
-  border-width: 5px;
-  border-style: solid;
-  border-radius: 2px 16px 2px 16px;
-}
-.pk-adv-2 .pk-adv-top {
-  background: rgba(255, 255, 255, 0.04);
-  padding: 12px 14px;
-  border: 1px solid var(--grupo-color, currentColor);
-  border-radius: 4px;
-}
-
-/* 3. Vigilia de Medianoche (borde 4px-5px) */
-.pk-adv-3 .pk-adv-card {
-  border-width: 3px 4px 4px 5px;
-  border-style: solid;
-  border-radius: 0 12px 12px 0;
-}
-
-/* 4. Oráculo de Perseo (borde 3px + marco interior) */
-.pk-adv-4 .pk-adv-card {
+/* 2. Marco perimetral de 3px + marca de agua centrada */
+.pks-w2 {
   border-width: 3px;
-  border-style: solid;
-  padding: 7px;
+  border-radius: 12px;
 }
-.pk-adv-4 .pk-adv-inner-frame {
-  border: 1px solid var(--grupo-color, currentColor);
-  position: relative;
-  overflow: hidden;
+.pks-w2 .pks-w-watermark {
+  left: 50%;
+  top: 54%;
+  transform: translate(-50%, -50%);
+  font-size: 190px;
+  opacity: 0.06;
 }
 
-/* 5. Bastión de la Hermandad (borde 5px + rejilla inferior) */
-.pk-adv-5 .pk-adv-card {
+/* 3. Doble borde superior/inferior de 4px + marca de agua lateral */
+.pks-w3 {
+  border-width: 4px 1px 4px 1px;
+  border-left-color: rgba(128, 128, 128, 0.25);
+  border-right-color: rgba(128, 128, 128, 0.25);
+}
+.pks-w3 .pks-w-watermark {
+  right: 12px;
+  top: 26%;
+  font-size: 155px;
+  opacity: 0.09;
+}
+
+/* 4. Marco sólido de 5px + esquina redondeada asimétrica */
+.pks-w4 {
   border-width: 5px;
-  border-style: solid;
-  border-radius: 8px;
+  border-radius: 22px 4px 22px 4px;
 }
-.pk-adv-5 .pk-adv-grid-meta {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px 14px;
+.pks-w4 .pks-w-watermark {
+  right: -15px;
+  top: -18px;
+  font-size: 165px;
+  transform: rotate(14deg);
 }
-.pk-adv-5 .pk-adv-interaccion-full {
-  grid-column: 1 / -1;
+
+/* 5. Marco izquierdo de 5px + recuadro inferior destacado */
+.pks-w5 {
+  border-width: 0 0 0 5px;
+  border-top: 2px solid var(--grupo-color, currentColor);
+  border-right: 1px solid rgba(128, 128, 128, 0.2);
+  border-bottom: 2px solid var(--grupo-color, currentColor);
+}
+.pks-w5 .pks-w-watermark {
+  right: 18px;
+  bottom: -15px;
+  font-size: 160px;
+  opacity: 0.07;
+}
+.pks-w5 .pks-w-meta {
+  border-left: none;
+  border-top: 2px dashed var(--grupo-color, currentColor);
+  background: transparent;
+  padding: 12px 0 0 0;
 }
