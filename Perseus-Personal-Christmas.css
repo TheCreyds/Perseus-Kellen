@@ -1,0 +1,540 @@
+/* =========================================================
+   PERSEUS — PERSONAL CHRISTMAS / FALLING SNOW
+   10 tablillas personales · Foroactivo PHPBB3
+   CSS externo · HTML separado · sin emblema Perseus
+   Grupo: var(--grupo-color, inherit)
+========================================================= */
+
+.pxp-table,
+.pxp-table * {
+  box-sizing: border-box !important;
+}
+
+.pxp-table {
+  --pxp-group: var(--grupo-color, inherit);
+  --pxp-red: #9b4050;
+  --pxp-green: #466b55;
+  --pxp-gold: #bd9a5d;
+  position: relative !important;
+  display: block !important;
+  width: 530px !important;
+  max-width: 95% !important;
+  margin: 35px auto !important;
+  padding: 27px !important;
+  overflow: hidden !important;
+  border: 3px solid var(--pxp-group) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: 'Inter', 'Segoe UI', sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.9 !important;
+}
+
+.pxp-table .pxp-snow {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 5 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+.pxp-table .pxp-snow span {
+  display: block !important;
+  position: absolute !important;
+  top: -35px !important;
+  left: var(--snow-left, 10%) !important;
+  color: var(--pxp-group) !important;
+  opacity: .52 !important;
+  font-size: var(--snow-size, 13px) !important;
+  line-height: 1 !important;
+  text-shadow: 0 0 7px currentColor !important;
+  animation: pxp-fall var(--snow-duration, 11s) linear var(--snow-delay, 0s) infinite !important;
+  will-change: transform, opacity !important;
+}
+
+@keyframes pxp-fall {
+  0% { transform: translate3d(0,-30px,0) rotate(0deg); opacity: 0; }
+  10% { opacity: .62; }
+  85% { opacity: .48; }
+  100% { transform: translate3d(var(--snow-drift, 24px),560px,0) rotate(260deg); opacity: 0; }
+}
+
+.pxp-table .pxp-snow span:nth-child(1) { --snow-left: 7%; --snow-size: 12px; --snow-duration: 12s; --snow-delay: -2s; --snow-drift: 18px; }
+.pxp-table .pxp-snow span:nth-child(2) { --snow-left: 19%; --snow-size: 9px; --snow-duration: 9s; --snow-delay: -7s; --snow-drift: -15px; }
+.pxp-table .pxp-snow span:nth-child(3) { --snow-left: 32%; --snow-size: 15px; --snow-duration: 14s; --snow-delay: -4s; --snow-drift: 22px; }
+.pxp-table .pxp-snow span:nth-child(4) { --snow-left: 46%; --snow-size: 10px; --snow-duration: 10s; --snow-delay: -9s; --snow-drift: -19px; }
+.pxp-table .pxp-snow span:nth-child(5) { --snow-left: 59%; --snow-size: 13px; --snow-duration: 13s; --snow-delay: -5s; --snow-drift: 17px; }
+.pxp-table .pxp-snow span:nth-child(6) { --snow-left: 72%; --snow-size: 8px; --snow-duration: 9.5s; --snow-delay: -1s; --snow-drift: -12px; }
+.pxp-table .pxp-snow span:nth-child(7) { --snow-left: 84%; --snow-size: 14px; --snow-duration: 12.5s; --snow-delay: -6s; --snow-drift: 20px; }
+.pxp-table .pxp-snow span:nth-child(8) { --snow-left: 94%; --snow-size: 10px; --snow-duration: 10.5s; --snow-delay: -3s; --snow-drift: -17px; }
+
+.pxp-table .pxp-head {
+  display: flex !important;
+  position: relative !important;
+  z-index: 2 !important;
+  align-items: center !important;
+  gap: 15px !important;
+  margin: 0 0 21px !important;
+  padding: 13px 12px 17px !important;
+}
+
+.pxp-table .pxp-emblem {
+  display: flex !important;
+  flex: 0 0 48px !important;
+  width: 48px !important;
+  height: 48px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--pxp-group) !important;
+  border-radius: 50% !important;
+  color: var(--pxp-group) !important;
+  font-size: 24px !important;
+  line-height: 1 !important;
+}
+
+.pxp-table .pxp-heading {
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+.pxp-table .pxp-kicker {
+  display: block !important;
+  margin: 0 0 5px !important;
+  color: var(--pxp-group) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+
+.pxp-table .pxp-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 29px !important;
+  font-weight: 500 !important;
+  font-style: italic !important;
+  line-height: 1.12 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+
+.pxp-table .pxp-subtitle {
+  display: block !important;
+  margin: 6px 0 0 !important;
+  color: var(--pxp-group) !important;
+  font-family: Georgia, serif !important;
+  font-size: 8px !important;
+  font-style: italic !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+
+.pxp-table .pxp-post {
+  display: block !important;
+  position: relative !important;
+  z-index: 2 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 19px 20px !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 12px !important;
+  line-height: 2 !important;
+  text-align: justify !important;
+}
+
+.pxp-table .pxp-post p {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+}
+
+.pxp-table .pxp-post p:last-child { margin-bottom: 0 !important; }
+
+.pxp-table .pxp-meta {
+  display: grid !important;
+  position: relative !important;
+  z-index: 2 !important;
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+  gap: 9px !important;
+  width: 100% !important;
+  margin: 22px 0 0 !important;
+  padding: 0 !important;
+}
+
+.pxp-table .pxp-meta span {
+  display: block !important;
+  min-width: 0 !important;
+  padding: 9px 10px !important;
+  border-top: 1px solid var(--pxp-group) !important;
+  border-bottom: 1px solid var(--pxp-group) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 9px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+
+.pxp-table .pxp-meta b {
+  display: block !important;
+  margin: 0 0 4px !important;
+  color: var(--pxp-group) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+
+.pxp-table .pxp-footer {
+  display: flex !important;
+  position: relative !important;
+  z-index: 2 !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 16px 0 0 !important;
+  padding-top: 11px !important;
+  border-top: 1px solid var(--pxp-group) !important;
+  color: var(--pxp-group) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+
+/* 01 — WINTER PALACE: marco simétrico y corona superior */
+.pxp-palace {
+  padding: 17px !important;
+  border: 4px double var(--pxp-group) !important;
+}
+.pxp-palace .pxp-inner {
+  padding: 17px !important;
+  border: 1px solid var(--pxp-group) !important;
+}
+.pxp-palace .pxp-head {
+  flex-direction: column !important;
+  gap: 8px !important;
+  text-align: center !important;
+  padding: 8px 8px 19px !important;
+  border-bottom: 1px solid var(--pxp-group) !important;
+}
+.pxp-palace .pxp-emblem {
+  width: 58px !important;
+  height: 58px !important;
+  flex-basis: 58px !important;
+}
+.pxp-palace .pxp-title { font-size: 32px !important; letter-spacing: 4px !important; }
+.pxp-palace .pxp-garland {
+  position: relative !important;
+  z-index: 2 !important;
+  color: var(--pxp-group) !important;
+  text-align: center !important;
+  font-size: 18px !important;
+  letter-spacing: 9px !important;
+}
+
+/* 02 — CANDY CANE: bandas diagonales y bloque inclinado */
+.pxp-candy {
+  padding: 22px 24px !important;
+  border-width: 4px 4px 4px 10px !important;
+  border-radius: 4px 24px 4px 24px !important;
+}
+.pxp-candy .pxp-head {
+  padding: 15px 13px !important;
+  border-top: 3px solid var(--pxp-red) !important;
+  border-bottom: 3px solid var(--pxp-group) !important;
+  background: repeating-linear-gradient(135deg, transparent 0 12px, #9b405010 12px 22px) !important;
+}
+.pxp-candy .pxp-emblem {
+  border-radius: 8px !important;
+  border-color: var(--pxp-red) !important;
+  color: var(--pxp-red) !important;
+  transform: rotate(-7deg) !important;
+}
+.pxp-candy .pxp-title { font-size: 27px !important; letter-spacing: 2px !important; }
+.pxp-candy .pxp-post {
+  padding: 17px 8px 18px 18px !important;
+  border-left: 2px solid var(--pxp-red) !important;
+}
+.pxp-candy .pxp-meta span { border-top: 2px solid var(--pxp-red) !important; }
+
+/* 03 — WINTER WINDOW: ventana helada y cristales */
+.pxp-window {
+  padding: 12px !important;
+  border: 4px solid var(--pxp-group) !important;
+  outline: 1px solid var(--pxp-group) !important;
+  outline-offset: -8px !important;
+}
+.pxp-window .pxp-inner {
+  padding: 16px !important;
+  border: 1px solid var(--pxp-group) !important;
+}
+.pxp-window .pxp-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 9px !important;
+  padding: 10px 8px 18px !important;
+}
+.pxp-window .pxp-emblem {
+  width: 62px !important;
+  height: 62px !important;
+  flex-basis: 62px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 0 14px currentColor !important;
+}
+.pxp-window .pxp-title { font-size: 30px !important; letter-spacing: 4px !important; }
+.pxp-window .pxp-post {
+  border: 1px solid var(--pxp-group) !important;
+  padding: 19px 16px !important;
+}
+.pxp-window .pxp-meta span {
+  border: 1px solid var(--pxp-group) !important;
+  text-align: center !important;
+}
+
+/* 04 — HOLLY & IVY: ramas y composición lateral */
+.pxp-holly {
+  padding: 24px 26px !important;
+  border-width: 4px 1px !important;
+}
+.pxp-holly .pxp-head {
+  justify-content: space-between !important;
+  border-bottom: 1px solid var(--pxp-group) !important;
+  padding: 14px 5px 17px !important;
+}
+.pxp-holly .pxp-emblem {
+  order: 2 !important;
+  border-color: var(--pxp-green) !important;
+  color: var(--pxp-green) !important;
+}
+.pxp-holly .pxp-heading { order: 1 !important; }
+.pxp-holly .pxp-branch {
+  position: relative !important;
+  z-index: 2 !important;
+  color: var(--pxp-green) !important;
+  text-align: center !important;
+  font-size: 19px !important;
+  letter-spacing: 7px !important;
+}
+.pxp-holly .pxp-post {
+  border-left: 1px solid var(--pxp-green) !important;
+  border-right: 1px solid var(--pxp-green) !important;
+  padding: 20px 15px !important;
+}
+.pxp-holly .pxp-meta span { border-color: var(--pxp-green) !important; }
+
+/* 05 — MIDNIGHT STAR: cielo nocturno */
+.pxp-midnight {
+  padding: 28px !important;
+  border-radius: 55px 55px 8px 8px !important;
+}
+.pxp-midnight .pxp-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 9px !important;
+  border-bottom: 1px solid var(--pxp-gold) !important;
+  padding: 16px 8px 20px !important;
+}
+.pxp-midnight .pxp-emblem {
+  border-color: var(--pxp-gold) !important;
+  color: var(--pxp-gold) !important;
+  box-shadow: 0 0 18px #bd9a5d55 !important;
+}
+.pxp-midnight .pxp-title { font-size: 31px !important; letter-spacing: 5px !important; }
+.pxp-midnight .pxp-starline {
+  position: relative !important;
+  z-index: 2 !important;
+  text-align: center !important;
+  color: var(--pxp-gold) !important;
+  letter-spacing: 12px !important;
+}
+.pxp-midnight .pxp-post { padding: 20px 12px !important; }
+.pxp-midnight .pxp-meta span { border-color: var(--pxp-gold) !important; }
+
+/* 06 — GINGERBREAD: silueta suave y detalles de galleta */
+.pxp-ginger {
+  padding: 19px !important;
+  border: 4px solid var(--pxp-gold) !important;
+  border-radius: 26px !important;
+}
+.pxp-ginger .pxp-inner {
+  padding: 16px !important;
+  border: 1px dashed var(--pxp-group) !important;
+  border-radius: 18px !important;
+}
+.pxp-ginger .pxp-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+}
+.pxp-ginger .pxp-emblem {
+  border-color: var(--pxp-gold) !important;
+  color: var(--pxp-gold) !important;
+  border-radius: 13px !important;
+}
+.pxp-ginger .pxp-title { font-size: 29px !important; }
+.pxp-ginger .pxp-cookie {
+  position: relative !important;
+  z-index: 2 !important;
+  text-align: center !important;
+  color: var(--pxp-gold) !important;
+  letter-spacing: 8px !important;
+}
+.pxp-ginger .pxp-meta span {
+  border: 1px dashed var(--pxp-group) !important;
+  border-radius: 10px !important;
+}
+
+/* 07 — RIBBON: cinta envolvente */
+.pxp-ribbon {
+  padding: 0 24px 24px !important;
+  border-radius: 0 0 30px 30px !important;
+}
+.pxp-ribbon .pxp-head {
+  margin: 0 -24px 19px !important;
+  padding: 22px 24px !important;
+  border-top: 8px solid var(--pxp-red) !important;
+  border-bottom: 1px solid var(--pxp-group) !important;
+  background: linear-gradient(90deg, transparent, #9b405018, transparent) !important;
+}
+.pxp-ribbon .pxp-emblem {
+  border-radius: 8px 8px 22px 22px !important;
+  border-color: var(--pxp-red) !important;
+  color: var(--pxp-red) !important;
+}
+.pxp-ribbon .pxp-title { font-size: 27px !important; }
+.pxp-ribbon .pxp-post { padding: 17px 3px 20px !important; }
+.pxp-ribbon .pxp-meta {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+.pxp-ribbon .pxp-meta span {
+  display: grid !important;
+  grid-template-columns: 110px minmax(0,1fr) !important;
+  border-bottom: 0 !important;
+}
+
+/* 08 — SNOW GLOBE: bola de nieve */
+.pxp-globe {
+  padding: 26px !important;
+  border-radius: 75px 75px 22px 22px !important;
+}
+.pxp-globe .pxp-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 9px !important;
+  padding: 10px 8px 18px !important;
+}
+.pxp-globe .pxp-emblem {
+  width: 70px !important;
+  height: 70px !important;
+  flex-basis: 70px !important;
+  border: 2px double var(--pxp-group) !important;
+  box-shadow: 0 0 18px currentColor !important;
+}
+.pxp-globe .pxp-title { font-size: 30px !important; letter-spacing: 3px !important; }
+.pxp-globe .pxp-post {
+  border-top: 1px solid var(--pxp-group) !important;
+  border-bottom: 1px solid var(--pxp-group) !important;
+  padding: 20px 12px !important;
+}
+.pxp-globe .pxp-meta span {
+  border-radius: 20px 20px 5px 5px !important;
+  text-align: center !important;
+}
+
+/* 09 — PRESENT: tarjeta de regalo */
+.pxp-present {
+  padding: 17px !important;
+  border: 4px solid var(--pxp-group) !important;
+  border-radius: 9px !important;
+}
+.pxp-present .pxp-inner {
+  padding: 17px !important;
+  border: 1px solid var(--pxp-red) !important;
+}
+.pxp-present .pxp-head {
+  justify-content: center !important;
+  text-align: center !important;
+  border: 1px solid var(--pxp-red) !important;
+  padding: 14px 18px !important;
+  background: repeating-linear-gradient(90deg, transparent 0 45%, #9b405010 45% 55%, transparent 55% 100%) !important;
+}
+.pxp-present .pxp-emblem {
+  border-radius: 8px !important;
+  border-color: var(--pxp-red) !important;
+  color: var(--pxp-red) !important;
+}
+.pxp-present .pxp-title { font-size: 27px !important; }
+.pxp-present .pxp-post { padding: 19px 12px !important; }
+.pxp-present .pxp-meta span {
+  border: 1px solid var(--pxp-group) !important;
+  border-radius: 8px !important;
+}
+
+/* 10 — EVER AFTER: cuento de Navidad */
+.pxp-everafter {
+  padding: 17px !important;
+  border: 4px double var(--pxp-group) !important;
+  border-radius: 85px 85px 15px 15px !important;
+}
+.pxp-everafter .pxp-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxp-group) !important;
+  border-radius: 70px 70px 9px 9px !important;
+}
+.pxp-everafter .pxp-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 14px 8px 18px !important;
+  border-bottom: 3px double var(--pxp-group) !important;
+}
+.pxp-everafter .pxp-emblem {
+  width: 58px !important;
+  height: 58px !important;
+  flex-basis: 58px !important;
+}
+.pxp-everafter .pxp-title { font-size: 30px !important; letter-spacing: 4px !important; }
+.pxp-everafter .pxp-endmark {
+  position: relative !important;
+  z-index: 2 !important;
+  text-align: center !important;
+  color: var(--pxp-group) !important;
+  font-family: Georgia,serif !important;
+  font-size: 11px !important;
+  font-style: italic !important;
+  letter-spacing: 4px !important;
+}
+.pxp-everafter .pxp-post { padding: 19px 11px !important; }
+.pxp-everafter .pxp-meta {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+.pxp-everafter .pxp-meta span {
+  border: 0 !important;
+  border-bottom: 1px solid var(--pxp-group) !important;
+  text-align: center !important;
+}
+
+@media screen and (max-width: 540px) {
+  .pxp-table { width: 95% !important; padding: 16px !important; }
+  .pxp-table .pxp-meta { grid-template-columns: 1fr !important; }
+  .pxp-ribbon .pxp-head { margin-left: -16px !important; margin-right: -16px !important; padding-left: 16px !important; padding-right: 16px !important; }
+  .pxp-globe { border-radius: 48px 48px 16px 16px !important; }
+  .pxp-everafter { border-radius: 55px 55px 12px 12px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pxp-table .pxp-snow span { animation: none !important; opacity: .35 !important; }
+}
