@@ -1,0 +1,560 @@
+/* =========================================================
+   PERSEUS — CHRISTMAS COLLECTION
+   10 tablillas navideñas / Foroactivo PHPBB3
+   CSS externo · HTML separado · transparencia
+   Color de grupo: --grupo-color
+========================================================= */
+
+.pxm-table,
+.pxm-table * {
+  box-sizing: border-box !important;
+}
+
+.pxm-table {
+  --pxm-group: var(--grupo-color, #8b70a8);
+  --pxm-evergreen: #315b49;
+  --pxm-holly: #8b3d50;
+  --pxm-gold: #b69a62;
+  --pxm-ice: #9bb9c9;
+  display: block !important;
+  position: relative !important;
+  width: 530px !important;
+  max-width: 95% !important;
+  margin: 35px auto !important;
+  padding: 25px !important;
+  overflow: hidden !important;
+  border: 4px solid var(--pxm-group) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: 'Inter', 'Segoe UI', sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.9 !important;
+}
+
+.pxm-table .pxm-head {
+  display: flex !important;
+  align-items: center !important;
+  gap: 15px !important;
+  position: relative !important;
+  margin: 0 0 22px !important;
+  padding: 13px 12px 17px !important;
+}
+
+.pxm-table .pxm-icon {
+  display: flex !important;
+  flex: 0 0 48px !important;
+  width: 48px !important;
+  height: 48px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--pxm-group) !important;
+  border-radius: 50% !important;
+  color: var(--pxm-group) !important;
+  font-size: 24px !important;
+  line-height: 1 !important;
+}
+
+.pxm-table .pxm-icon i {
+  font-size: inherit !important;
+  font-style: normal !important;
+}
+
+.pxm-table .pxm-heading {
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+.pxm-table .pxm-kicker {
+  display: block !important;
+  margin: 0 0 5px !important;
+  color: var(--pxm-group) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+
+.pxm-table .pxm-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 29px !important;
+  font-weight: 500 !important;
+  font-style: italic !important;
+  line-height: 1.1 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+
+.pxm-table .pxm-subtitle {
+  display: block !important;
+  margin: 6px 0 0 !important;
+  color: var(--pxm-gold) !important;
+  font-family: Georgia, serif !important;
+  font-size: 8px !important;
+  font-style: italic !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+
+.pxm-table .pxm-post {
+  display: block !important;
+  position: relative !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 19px 20px !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 12px !important;
+  line-height: 2 !important;
+  text-align: justify !important;
+}
+
+.pxm-table .pxm-post p {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+}
+
+.pxm-table .pxm-post p:last-child {
+  margin-bottom: 0 !important;
+}
+
+.pxm-table .pxm-meta {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 9px !important;
+  width: 100% !important;
+  margin: 22px 0 0 !important;
+  padding: 0 !important;
+}
+
+.pxm-table .pxm-meta span {
+  display: block !important;
+  min-width: 0 !important;
+  padding: 9px 10px !important;
+  border-top: 1px solid var(--pxm-group) !important;
+  border-bottom: 1px solid var(--pxm-group) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 9px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+
+.pxm-table .pxm-meta b {
+  display: block !important;
+  margin: 0 0 4px !important;
+  color: var(--pxm-group) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+
+.pxm-table .pxm-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 16px 0 0 !important;
+  padding-top: 11px !important;
+  border-top: 1px solid var(--pxm-group) !important;
+  color: var(--pxm-group) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+
+.pxm-table .pxm-footer i {
+  font-size: 16px !important;
+  font-style: normal !important;
+}
+
+.pxm-table .pxm-decoration {
+  display: block !important;
+  color: var(--pxm-gold) !important;
+  font-size: 15px !important;
+  letter-spacing: 7px !important;
+  line-height: 1.5 !important;
+}
+
+/* 01 — NORTH: postal nórdica, marco limpio y banda verde */
+.pxm-north {
+  padding: 13px !important;
+  border: 4px solid var(--pxm-group) !important;
+}
+.pxm-north .pxm-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxm-group) !important;
+}
+.pxm-north .pxm-head {
+  padding: 13px 8px 18px !important;
+  border-bottom: 3px double var(--pxm-evergreen) !important;
+}
+.pxm-north .pxm-icon {
+  border-color: var(--pxm-evergreen) !important;
+  color: var(--pxm-evergreen) !important;
+}
+.pxm-north .pxm-title {
+  font-family: Georgia, serif !important;
+  letter-spacing: 3px !important;
+}
+.pxm-north .pxm-post {
+  padding: 20px 12px !important;
+  border-left: 2px solid var(--pxm-evergreen) !important;
+}
+.pxm-north .pxm-meta span {
+  border-color: var(--pxm-evergreen) !important;
+}
+
+/* 02 — NOEL: tarjeta navideña con esquinas suaves y sello */
+.pxm-noel {
+  padding: 20px !important;
+  border: 4px double var(--pxm-group) !important;
+  border-radius: 28px !important;
+}
+.pxm-noel .pxm-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 10px 10px 19px !important;
+  border-bottom: 1px solid var(--pxm-holly) !important;
+}
+.pxm-noel .pxm-icon {
+  width: 62px !important;
+  height: 62px !important;
+  flex-basis: 62px !important;
+  border: 1px double var(--pxm-gold) !important;
+  color: var(--pxm-holly) !important;
+  font-size: 29px !important;
+}
+.pxm-noel .pxm-title {
+  font-size: 31px !important;
+  letter-spacing: 4px !important;
+}
+.pxm-noel .pxm-subtitle {
+  color: var(--pxm-holly) !important;
+}
+.pxm-noel .pxm-decoration {
+  text-align: center !important;
+  color: var(--pxm-evergreen) !important;
+}
+.pxm-noel .pxm-post {
+  padding: 18px 13px !important;
+}
+.pxm-noel .pxm-meta span {
+  border: 1px solid var(--pxm-group) !important;
+  border-radius: 12px !important;
+  text-align: center !important;
+}
+
+/* 03 — GARLAND: guirnalda superior y composición editorial */
+.pxm-garland {
+  padding: 24px 26px !important;
+  border-width: 4px 1px !important;
+}
+.pxm-garland .pxm-head {
+  justify-content: space-between !important;
+  padding: 20px 12px 17px !important;
+  border-top: 2px solid var(--pxm-evergreen) !important;
+  border-bottom: 1px solid var(--pxm-group) !important;
+}
+.pxm-garland .pxm-icon {
+  order: 2 !important;
+  border-color: var(--pxm-holly) !important;
+  color: var(--pxm-holly) !important;
+}
+.pxm-garland .pxm-heading {
+  order: 1 !important;
+}
+.pxm-garland .pxm-decoration {
+  margin: -8px 0 12px !important;
+  text-align: center !important;
+  color: var(--pxm-evergreen) !important;
+}
+.pxm-garland .pxm-post {
+  padding: 19px 12px !important;
+  border-left: 1px solid var(--pxm-group) !important;
+  border-right: 1px solid var(--pxm-group) !important;
+}
+.pxm-garland .pxm-meta span {
+  border-top: 2px solid var(--pxm-holly) !important;
+}
+
+/* 04 — FROST: hielo, cristal y copos */
+.pxm-frost {
+  padding: 16px !important;
+  border: 4px solid var(--pxm-ice) !important;
+  outline: 1px solid var(--pxm-group) !important;
+  outline-offset: -8px !important;
+}
+.pxm-frost .pxm-inner {
+  padding: 12px !important;
+}
+.pxm-frost .pxm-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 9px 10px 19px !important;
+  border-bottom: 1px solid var(--pxm-ice) !important;
+}
+.pxm-frost .pxm-icon {
+  border-color: var(--pxm-ice) !important;
+  color: var(--pxm-ice) !important;
+  box-shadow: 0 0 14px #9bb9c955 !important;
+}
+.pxm-frost .pxm-title {
+  letter-spacing: 4px !important;
+}
+.pxm-frost .pxm-subtitle {
+  color: var(--pxm-ice) !important;
+}
+.pxm-frost .pxm-post {
+  padding: 20px 16px !important;
+  border-left: 1px solid var(--pxm-ice) !important;
+  border-right: 1px solid var(--pxm-ice) !important;
+}
+.pxm-frost .pxm-meta span {
+  border-color: var(--pxm-ice) !important;
+}
+
+/* 05 — CARDINAL: cinta borgoña y cabecera desplazada */
+.pxm-cardinal {
+  padding: 0 25px 24px !important;
+  border-width: 4px !important;
+  border-radius: 0 0 32px 32px !important;
+}
+.pxm-cardinal .pxm-head {
+  margin: 0 -25px 20px !important;
+  padding: 24px 25px 20px !important;
+  border-top: 8px solid var(--pxm-holly) !important;
+  border-bottom: 1px solid var(--pxm-group) !important;
+  background: linear-gradient(110deg, transparent, #8b3d5018, transparent) !important;
+}
+.pxm-cardinal .pxm-icon {
+  border-color: var(--pxm-holly) !important;
+  color: var(--pxm-holly) !important;
+}
+.pxm-cardinal .pxm-title {
+  font-size: 27px !important;
+}
+.pxm-cardinal .pxm-post {
+  padding: 14px 4px 20px 19px !important;
+  border-left: 3px solid var(--pxm-holly) !important;
+}
+.pxm-cardinal .pxm-meta {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+.pxm-cardinal .pxm-meta span {
+  display: grid !important;
+  grid-template-columns: 110px minmax(0, 1fr) !important;
+  border-bottom: 0 !important;
+}
+
+/* 06 — HEARTH: hogar, chimenea y placa central */
+.pxm-hearth {
+  padding: 14px !important;
+  border: 4px double var(--pxm-gold) !important;
+  border-radius: 30px 30px 8px 8px !important;
+}
+.pxm-hearth .pxm-inner {
+  padding: 17px !important;
+  border: 1px solid var(--pxm-group) !important;
+  border-radius: 22px 22px 4px 4px !important;
+}
+.pxm-hearth .pxm-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 7px !important;
+  padding: 8px 8px 18px !important;
+}
+.pxm-hearth .pxm-icon {
+  width: 55px !important;
+  height: 55px !important;
+  flex-basis: 55px !important;
+  border-color: var(--pxm-gold) !important;
+  color: var(--pxm-holly) !important;
+}
+.pxm-hearth .pxm-title {
+  font-size: 28px !important;
+}
+.pxm-hearth .pxm-decoration {
+  text-align: center !important;
+  color: var(--pxm-holly) !important;
+}
+.pxm-hearth .pxm-post {
+  padding: 20px 14px !important;
+  border-top: 1px solid var(--pxm-gold) !important;
+  border-bottom: 1px solid var(--pxm-gold) !important;
+}
+.pxm-hearth .pxm-meta span {
+  border: 0 !important;
+  border-bottom: 1px solid var(--pxm-group) !important;
+}
+
+/* 07 — ADVENT: calendario y numeración */
+.pxm-advent {
+  padding: 22px 24px !important;
+  border-width: 4px 4px 4px 8px !important;
+}
+.pxm-advent .pxm-head {
+  align-items: flex-end !important;
+  padding: 5px 0 17px !important;
+  border-bottom: 3px double var(--pxm-evergreen) !important;
+}
+.pxm-advent .pxm-index {
+  order: -1 !important;
+  color: var(--pxm-holly) !important;
+  font-family: Georgia, serif !important;
+  font-size: 48px !important;
+  font-style: italic !important;
+  line-height: .8 !important;
+}
+.pxm-advent .pxm-icon {
+  border: 0 !important;
+  border-left: 1px solid var(--pxm-group) !important;
+  border-radius: 0 !important;
+  color: var(--pxm-evergreen) !important;
+}
+.pxm-advent .pxm-post {
+  padding: 21px 10px !important;
+}
+.pxm-advent .pxm-meta span {
+  border-top: 2px solid var(--pxm-evergreen) !important;
+  border-bottom: 0 !important;
+}
+
+/* 08 — STARLIGHT: cielo nocturno y estrellas */
+.pxm-starlight {
+  padding: 28px !important;
+  border-radius: 70px 70px 12px 12px !important;
+  border-width: 4px !important;
+}
+.pxm-starlight .pxm-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 9px !important;
+  padding: 15px 8px 20px !important;
+  border-bottom: 1px solid var(--pxm-group) !important;
+}
+.pxm-starlight .pxm-icon {
+  width: 61px !important;
+  height: 61px !important;
+  flex-basis: 61px !important;
+  border-color: var(--pxm-gold) !important;
+  color: var(--pxm-gold) !important;
+  box-shadow: 0 0 17px #b69a6255 !important;
+}
+.pxm-starlight .pxm-title {
+  font-size: 30px !important;
+  letter-spacing: 4px !important;
+}
+.pxm-starlight .pxm-decoration {
+  text-align: center !important;
+  color: var(--pxm-gold) !important;
+}
+.pxm-starlight .pxm-post {
+  padding: 19px 10px !important;
+}
+.pxm-starlight .pxm-meta span {
+  text-align: center !important;
+  border-top: 1px solid var(--pxm-gold) !important;
+}
+
+/* 09 — GIFT: paquete, cintas y lazo */
+.pxm-gift {
+  padding: 22px !important;
+  border: 4px solid var(--pxm-group) !important;
+  border-radius: 8px !important;
+}
+.pxm-gift .pxm-head {
+  justify-content: center !important;
+  text-align: center !important;
+  padding: 17px 20px !important;
+  border: 1px solid var(--pxm-holly) !important;
+  border-radius: 8px !important;
+  background: linear-gradient(90deg, transparent 48%, #8b3d5017 48%, #8b3d5017 52%, transparent 52%) !important;
+}
+.pxm-gift .pxm-icon {
+  border-radius: 8px !important;
+  border-color: var(--pxm-holly) !important;
+  color: var(--pxm-holly) !important;
+}
+.pxm-gift .pxm-title {
+  font-size: 27px !important;
+}
+.pxm-gift .pxm-post {
+  padding: 20px 14px !important;
+}
+.pxm-gift .pxm-meta span {
+  border: 1px solid var(--pxm-group) !important;
+  border-radius: 8px !important;
+}
+
+/* 10 — EVERGREEN: ramas, guirnalda y placa clásica */
+.pxm-evergreen {
+  padding: 17px !important;
+  border: 4px double var(--pxm-evergreen) !important;
+  border-radius: 42px 8px 42px 8px !important;
+}
+.pxm-evergreen .pxm-inner {
+  padding: 17px !important;
+  border: 1px solid var(--pxm-group) !important;
+  border-radius: 32px 4px 32px 4px !important;
+}
+.pxm-evergreen .pxm-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 9px 8px 17px !important;
+  border-bottom: 1px solid var(--pxm-evergreen) !important;
+}
+.pxm-evergreen .pxm-icon {
+  border-color: var(--pxm-evergreen) !important;
+  color: var(--pxm-evergreen) !important;
+}
+.pxm-evergreen .pxm-title {
+  font-size: 28px !important;
+  letter-spacing: 3px !important;
+}
+.pxm-evergreen .pxm-decoration {
+  text-align: center !important;
+  color: var(--pxm-evergreen) !important;
+}
+.pxm-evergreen .pxm-post {
+  padding: 19px 13px !important;
+}
+.pxm-evergreen .pxm-meta span {
+  border-color: var(--pxm-evergreen) !important;
+  border-radius: 0 14px 0 14px !important;
+}
+
+@media screen and (max-width: 540px) {
+  .pxm-table {
+    width: 95% !important;
+    padding: 16px !important;
+  }
+  .pxm-table .pxm-meta {
+    grid-template-columns: 1fr !important;
+  }
+  .pxm-cardinal .pxm-head {
+    margin-left: -16px !important;
+    margin-right: -16px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  .pxm-starlight {
+    border-radius: 48px 48px 10px 10px !important;
+  }
+}
