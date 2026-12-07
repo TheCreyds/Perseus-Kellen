@@ -1691,3 +1691,621 @@
     animation: none !important;
   }
 }
+
+
+/* =========================================================
+   PERSEUS PERSONAL CHRISTMAS — COLLECTION IV / WIND
+   10 marcos nuevos · ráfagas laterales + caída continua
+   Efectos: aurora, guirnaldas, luces, órbitas y cintas
+   Paleta fija · sin color de grupo · sin emblema Perseus
+========================================================= */
+
+.pxw-table,
+.pxw-table * {
+  box-sizing: border-box !important;
+}
+.pxw-table {
+  --pxw-red: #963f50;
+  --pxw-green: #41634f;
+  --pxw-gold: #c6a66b;
+  --pxw-ice: #b8d6e3;
+  --pxw-blue: #718da9;
+  --pxw-plum: #665078;
+  display: block !important;
+  position: relative !important;
+  isolation: isolate !important;
+  width: 545px !important;
+  max-width: 95% !important;
+  margin: 36px auto !important;
+  padding: 27px !important;
+  overflow: hidden !important;
+  border: 3px solid var(--pxw-gold) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: 'Inter', 'Segoe UI', sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.9 !important;
+}
+.pxw-table:before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 7px !important;
+  z-index: 0 !important;
+  border: 1px solid #c6a66b66 !important;
+  pointer-events: none !important;
+}
+.pxw-table > *:not(.pxw-snow) {
+  position: relative !important;
+  z-index: 3 !important;
+}
+.pxw-table .pxw-snow {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 8 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+.pxw-table .pxw-snow span {
+  display: block !important;
+  position: absolute !important;
+  top: -42px !important;
+  left: var(--w-left, 8%) !important;
+  color: var(--pxw-ice) !important;
+  opacity: .68 !important;
+  font-size: var(--w-size, 12px) !important;
+  line-height: 1 !important;
+  text-shadow: 0 0 7px #e8f8ffcc, 0 0 16px #b8d6e388 !important;
+  animation: pxw-windfall var(--w-time, 11s) linear var(--w-delay, 0s) infinite !important, pxw-snowpulse 3.8s ease-in-out infinite !important;
+  will-change: transform, opacity !important;
+}
+.pxw-table .pxw-snow span:nth-child(1) { --w-left: 4%; --w-size: 12px; --w-time: 10s; --w-delay: -2s; --wind-x: 105px; --drift-x: 22px; }
+.pxw-table .pxw-snow span:nth-child(2) { --w-left: 15%; --w-size: 8px; --w-time: 8.5s; --w-delay: -6s; --wind-x: -82px; --drift-x: -18px; }
+.pxw-table .pxw-snow span:nth-child(3) { --w-left: 27%; --w-size: 15px; --w-time: 13s; --w-delay: -4s; --wind-x: 125px; --drift-x: 25px; }
+.pxw-table .pxw-snow span:nth-child(4) { --w-left: 39%; --w-size: 10px; --w-time: 9.5s; --w-delay: -8s; --wind-x: -94px; --drift-x: -20px; }
+.pxw-table .pxw-snow span:nth-child(5) { --w-left: 52%; --w-size: 13px; --w-time: 12s; --w-delay: -5s; --wind-x: 112px; --drift-x: 18px; }
+.pxw-table .pxw-snow span:nth-child(6) { --w-left: 65%; --w-size: 9px; --w-time: 8.8s; --w-delay: -1s; --wind-x: -105px; --drift-x: -14px; }
+.pxw-table .pxw-snow span:nth-child(7) { --w-left: 78%; --w-size: 14px; --w-time: 12.5s; --w-delay: -7s; --wind-x: 92px; --drift-x: 20px; }
+.pxw-table .pxw-snow span:nth-child(8) { --w-left: 92%; --w-size: 11px; --w-time: 10.5s; --w-delay: -3s; --wind-x: -118px; --drift-x: -18px; }
+.pxw-table .pxw-snow span:nth-child(9) { --w-left: 47%; --w-size: 7px; --w-time: 14s; --w-delay: -10s; --wind-x: 76px; --drift-x: 12px; }
+.pxw-table .pxw-snow span:nth-child(10) { --w-left: 73%; --w-size: 10px; --w-time: 11.8s; --w-delay: -9s; --wind-x: -72px; --drift-x: -13px; }
+
+@keyframes pxw-windfall {
+  0% { transform: translate3d(0,-42px,0) rotate(0deg); opacity: 0; }
+  9% { opacity: .72; }
+  28% { transform: translate3d(var(--wind-x,80px),135px,0) rotate(115deg); opacity: .9; }
+  48% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px)),285px,0) rotate(190deg); opacity: .7; }
+  72% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px) * 1.5),445px,0) rotate(255deg); opacity: .58; }
+  100% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px) * 2),650px,0) rotate(340deg); opacity: 0; }
+}
+@keyframes pxw-snowpulse {
+  0%,100% { filter: brightness(.8); }
+  50% { filter: brightness(1.45); }
+}
+@keyframes pxw-aurora {
+  0% { background-position: 0% 50%; filter: hue-rotate(0deg); }
+  50% { background-position: 100% 50%; filter: hue-rotate(16deg); }
+  100% { background-position: 0% 50%; filter: hue-rotate(0deg); }
+}
+@keyframes pxw-glow {
+  0%,100% { box-shadow: 0 0 9px #c6a66b22, inset 0 0 8px #c6a66b0c; }
+  50% { box-shadow: 0 0 24px #c6a66b66, inset 0 0 18px #c6a66b20; }
+}
+@keyframes pxw-twinkle {
+  0%,100% { opacity: .38; text-shadow: 0 0 3px currentColor; transform: scale(.92); }
+  50% { opacity: 1; text-shadow: 0 0 12px currentColor,0 0 22px currentColor; transform: scale(1.08); }
+}
+@keyframes pxw-sweep {
+  0% { transform: translateX(-160%) skewX(-20deg); opacity: 0; }
+  20% { opacity: .8; }
+  100% { transform: translateX(280%) skewX(-20deg); opacity: 0; }
+}
+@keyframes pxw-swing {
+  0%,100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+@keyframes pxw-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes pxw-float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+@keyframes pxw-lights {
+  0%,100% { filter: brightness(.72); opacity: .68; }
+  50% { filter: brightness(1.65); opacity: 1; }
+}
+@keyframes pxw-ribbon {
+  0%,100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.pxw-table .pxw-head {
+  display: flex !important;
+  align-items: center !important;
+  gap: 15px !important;
+  margin: 0 0 21px !important;
+  padding: 13px 12px 17px !important;
+}
+.pxw-table .pxw-emblem {
+  display: flex !important;
+  flex: 0 0 50px !important;
+  width: 50px !important;
+  height: 50px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--pxw-gold) !important;
+  border-radius: 50% !important;
+  color: var(--pxw-gold) !important;
+  font-size: 23px !important;
+  line-height: 1 !important;
+}
+.pxw-table .pxw-heading {
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+.pxw-table .pxw-kicker {
+  display: block !important;
+  margin: 0 0 5px !important;
+  color: var(--pxw-gold) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+.pxw-table .pxw-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 29px !important;
+  font-weight: 500 !important;
+  font-style: italic !important;
+  line-height: 1.12 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+.pxw-table .pxw-subtitle {
+  display: block !important;
+  margin: 6px 0 0 !important;
+  color: var(--pxw-gold) !important;
+  font-family: Georgia, serif !important;
+  font-size: 8px !important;
+  font-style: italic !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+.pxw-table .pxw-copy {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 19px 20px !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 12px !important;
+  line-height: 2 !important;
+  text-align: justify !important;
+}
+.pxw-table .pxw-copy p {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+}
+.pxw-table .pxw-copy p:last-child { margin-bottom: 0 !important; }
+.pxw-table .pxw-meta {
+  display: grid !important;
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+  gap: 9px !important;
+  width: 100% !important;
+  margin: 22px 0 0 !important;
+  padding: 0 !important;
+}
+.pxw-table .pxw-meta span {
+  display: block !important;
+  min-width: 0 !important;
+  padding: 9px 10px !important;
+  border-top: 1px solid var(--pxw-gold) !important;
+  border-bottom: 1px solid var(--pxw-gold) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 9px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+.pxw-table .pxw-meta b {
+  display: block !important;
+  margin: 0 0 4px !important;
+  color: var(--pxw-gold) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+.pxw-table .pxw-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 16px 0 0 !important;
+  padding-top: 11px !important;
+  border-top: 1px solid var(--pxw-gold) !important;
+  color: var(--pxw-gold) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+.pxw-table .pxw-deco {
+  text-align: center !important;
+  color: var(--pxw-gold) !important;
+  font-size: 17px !important;
+  letter-spacing: 9px !important;
+  animation: pxw-twinkle 3.6s ease-in-out infinite !important;
+}
+.pxw-table .pxw-lights {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-around !important;
+  gap: 12px !important;
+  margin: 0 0 15px !important;
+  color: var(--pxw-red) !important;
+  font-size: 15px !important;
+  animation: pxw-lights 2.8s ease-in-out infinite !important;
+}
+.pxw-table .pxw-lights span:nth-child(2n) { color: var(--pxw-green) !important; animation-delay: .6s !important; }
+.pxw-table .pxw-lights span:nth-child(3n) { color: var(--pxw-gold) !important; animation-delay: 1.1s !important; }
+.pxw-table .pxw-sweep {
+  display: block !important;
+  height: 2px !important;
+  margin: 0 0 15px !important;
+  overflow: hidden !important;
+  background: #c6a66b22 !important;
+}
+.pxw-table .pxw-sweep:after {
+  content: "" !important;
+  display: block !important;
+  width: 30% !important;
+  height: 100% !important;
+  background: linear-gradient(90deg,transparent,var(--pxw-gold),transparent) !important;
+  animation: pxw-sweep 5s ease-in-out infinite !important;
+}
+
+/* 01 — BOREALIS: aurora ondulante y arco polar */
+.pxw-borealis {
+  padding: 18px !important;
+  border: 3px double var(--pxw-ice) !important;
+  border-radius: 100px 100px 14px 14px !important;
+  animation: pxw-glow 6s ease-in-out infinite !important;
+}
+.pxw-borealis .pxw-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxw-gold) !important;
+  border-radius: 82px 82px 8px 8px !important;
+}
+.pxw-borealis .pxw-aurora {
+  height: 9px !important;
+  margin: 0 10px 18px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(90deg,var(--pxw-green),var(--pxw-ice),var(--pxw-plum),var(--pxw-gold),var(--pxw-green)) !important;
+  background-size: 220% 100% !important;
+  animation: pxw-aurora 7s ease-in-out infinite !important;
+  filter: blur(1px) !important;
+}
+.pxw-borealis .pxw-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 10px 8px 18px !important;
+}
+.pxw-borealis .pxw-emblem {
+  width: 62px !important;
+  height: 62px !important;
+  flex-basis: 62px !important;
+  border-color: var(--pxw-ice) !important;
+  color: var(--pxw-ice) !important;
+  box-shadow: 0 0 18px #b8d6e388 !important;
+}
+.pxw-borealis .pxw-title { font-size: 31px !important; letter-spacing: 4px !important; }
+.pxw-borealis .pxw-copy { padding: 21px 12px !important; }
+
+/* 02 — BLIZZARD BALLROOM: salón de gala y luces centelleantes */
+.pxw-ballroom {
+  padding: 17px !important;
+  border: 4px double var(--pxw-gold) !important;
+  border-radius: 120px 120px 12px 12px !important;
+}
+.pxw-ballroom .pxw-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxw-red) !important;
+  border-radius: 100px 100px 7px 7px !important;
+}
+.pxw-ballroom .pxw-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 18px 8px 20px !important;
+  border-bottom: 3px double var(--pxw-gold) !important;
+}
+.pxw-ballroom .pxw-emblem {
+  width: 62px !important;
+  height: 62px !important;
+  flex-basis: 62px !important;
+  border: 2px double var(--pxw-gold) !important;
+  animation: pxw-float 4s ease-in-out infinite !important;
+}
+.pxw-ballroom .pxw-title { font-size: 31px !important; letter-spacing: 4px !important; }
+.pxw-ballroom .pxw-deco { margin-bottom: 9px !important; }
+
+/* 03 — PEPPERMINT TWIST: bastones en movimiento */
+.pxw-peppermint {
+  padding: 22px !important;
+  border: 4px solid var(--pxw-red) !important;
+  border-radius: 8px 38px 8px 38px !important;
+}
+.pxw-peppermint .pxw-head {
+  padding: 14px !important;
+  border-top: 4px solid var(--pxw-green) !important;
+  border-bottom: 4px solid var(--pxw-red) !important;
+  background: repeating-linear-gradient(135deg,transparent 0 13px,#963f5010 13px 24px) !important;
+}
+.pxw-peppermint .pxw-emblem {
+  border-color: var(--pxw-red) !important;
+  color: var(--pxw-red) !important;
+  border-radius: 8px !important;
+  transform: rotate(-9deg) !important;
+}
+.pxw-peppermint .pxw-title { font-size: 28px !important; }
+.pxw-peppermint .pxw-copy {
+  padding: 20px 13px !important;
+  border-left: 2px solid var(--pxw-green) !important;
+}
+.pxw-peppermint .pxw-meta span { border-top: 2px solid var(--pxw-red) !important; }
+
+/* 04 — STARLIT CHALET: tejado nevado y ventana cálida */
+.pxw-chalet {
+  padding: 24px !important;
+  border: 3px solid var(--pxw-green) !important;
+  border-radius: 12px 12px 45px 45px !important;
+}
+.pxw-chalet .pxw-roof {
+  height: 28px !important;
+  margin: -10px 4px 15px !important;
+  border-top: 3px solid var(--pxw-ice) !important;
+  border-radius: 50% 50% 0 0 !important;
+  color: var(--pxw-ice) !important;
+  text-align: center !important;
+  font-size: 14px !important;
+  letter-spacing: 8px !important;
+}
+.pxw-chalet .pxw-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+}
+.pxw-chalet .pxw-emblem {
+  border-color: var(--pxw-gold) !important;
+  color: var(--pxw-gold) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 0 16px #c6a66b55 !important;
+}
+.pxw-chalet .pxw-title { font-size: 30px !important; }
+.pxw-chalet .pxw-copy {
+  padding: 19px 13px !important;
+  border-top: 1px solid var(--pxw-green) !important;
+  border-bottom: 1px solid var(--pxw-green) !important;
+}
+.pxw-chalet .pxw-meta span { border-radius: 14px 14px 4px 4px !important; }
+
+/* 05 — FROSTED LACE: encaje helado y bordes festoneados */
+.pxw-lace {
+  padding: 18px !important;
+  border: 3px double var(--pxw-ice) !important;
+  border-radius: 35px !important;
+  outline: 1px dotted var(--pxw-gold) !important;
+  outline-offset: -8px !important;
+}
+.pxw-lace .pxw-inner {
+  padding: 17px !important;
+  border: 1px dotted var(--pxw-ice) !important;
+  border-radius: 25px !important;
+}
+.pxw-lace .pxw-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 8px 8px 18px !important;
+  border-bottom: 1px dotted var(--pxw-ice) !important;
+}
+.pxw-lace .pxw-emblem {
+  border: 2px dotted var(--pxw-ice) !important;
+  color: var(--pxw-ice) !important;
+  box-shadow: 0 0 14px #b8d6e355 !important;
+}
+.pxw-lace .pxw-title { font-size: 30px !important; letter-spacing: 3px !important; }
+.pxw-lace .pxw-copy { padding: 21px 14px !important; }
+.pxw-lace .pxw-meta span {
+  border: 1px dotted var(--pxw-ice) !important;
+  border-radius: 15px !important;
+}
+
+/* 06 — REINDEER SLEIGH: ruta de estrellas y trineo */
+.pxw-sleigh {
+  padding: 24px !important;
+  border-width: 4px 1px 4px 4px !important;
+  border-radius: 8px 55px 8px 55px !important;
+}
+.pxw-sleigh .pxw-head {
+  justify-content: space-between !important;
+  border-bottom: 1px dashed var(--pxw-red) !important;
+  padding: 12px 6px 18px !important;
+}
+.pxw-sleigh .pxw-emblem {
+  order: 2 !important;
+  border-color: var(--pxw-red) !important;
+  color: var(--pxw-red) !important;
+  animation: pxw-swing 3.5s ease-in-out infinite !important;
+}
+.pxw-sleigh .pxw-heading { order: 1 !important; }
+.pxw-sleigh .pxw-trail {
+  color: var(--pxw-gold) !important;
+  text-align: center !important;
+  letter-spacing: 10px !important;
+  animation: pxw-twinkle 3s ease-in-out infinite !important;
+}
+.pxw-sleigh .pxw-copy { padding: 20px 13px !important; }
+.pxw-sleigh .pxw-meta span { border-style: dashed !important; }
+
+/* 07 — CANDLELIGHT: velas, resplandor y calidez */
+.pxw-candle {
+  padding: 20px !important;
+  border: 4px double var(--pxw-gold) !important;
+  border-radius: 18px 18px 55px 55px !important;
+  animation: pxw-glow 5s ease-in-out infinite !important;
+}
+.pxw-candle .pxw-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 11px 10px 18px !important;
+  border-bottom: 1px solid var(--pxw-gold) !important;
+}
+.pxw-candle .pxw-emblem {
+  border-color: var(--pxw-gold) !important;
+  color: var(--pxw-red) !important;
+  box-shadow: 0 0 20px #c6a66b66 !important;
+  animation: pxw-float 3.6s ease-in-out infinite !important;
+}
+.pxw-candle .pxw-flames {
+  color: var(--pxw-gold) !important;
+  text-align: center !important;
+  font-size: 18px !important;
+  letter-spacing: 12px !important;
+  animation: pxw-lights 2.2s ease-in-out infinite !important;
+}
+.pxw-candle .pxw-title { font-size: 30px !important; }
+.pxw-candle .pxw-copy { padding: 21px 12px !important; }
+.pxw-candle .pxw-meta span { border-color: var(--pxw-gold) !important; }
+
+/* 08 — ICICLE PALACE: carámbanos y marco de hielo */
+.pxw-icicle {
+  padding: 21px !important;
+  border: 4px solid var(--pxw-ice) !important;
+  border-radius: 5px 5px 35px 35px !important;
+}
+.pxw-icicle .pxw-icicles {
+  color: var(--pxw-ice) !important;
+  text-align: center !important;
+  font-size: 20px !important;
+  letter-spacing: 8px !important;
+  text-shadow: 0 0 12px #b8d6e3aa !important;
+  animation: pxw-twinkle 3.4s ease-in-out infinite !important;
+}
+.pxw-icicle .pxw-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 14px 10px 18px !important;
+  border-bottom: 1px solid var(--pxw-ice) !important;
+}
+.pxw-icicle .pxw-emblem {
+  border-color: var(--pxw-ice) !important;
+  color: var(--pxw-ice) !important;
+  border-radius: 10px 10px 50% 50% !important;
+}
+.pxw-icicle .pxw-title { font-size: 30px !important; letter-spacing: 4px !important; }
+.pxw-icicle .pxw-copy { padding: 20px 13px !important; }
+.pxw-icicle .pxw-meta span { border-color: var(--pxw-ice) !important; }
+
+/* 09 — TINSEL CAROUSEL: esfera suspendida y anillos */
+.pxw-tinsel {
+  padding: 24px !important;
+  border: 4px double var(--pxw-red) !important;
+  border-radius: 45px 8px 45px 8px !important;
+}
+.pxw-tinsel .pxw-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 12px 8px 20px !important;
+  border-bottom: 1px solid var(--pxw-red) !important;
+}
+.pxw-tinsel .pxw-bauble {
+  display: flex !important;
+  position: relative !important;
+  width: 78px !important;
+  height: 78px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 2px solid var(--pxw-gold) !important;
+  border-radius: 50% !important;
+  color: var(--pxw-red) !important;
+  animation: pxw-float 4s ease-in-out infinite !important;
+}
+.pxw-tinsel .pxw-bauble:before {
+  content: "" !important;
+  position: absolute !important;
+  inset: -9px !important;
+  border: 1px dashed var(--pxw-green) !important;
+  border-radius: 50% !important;
+  animation: pxw-orbit 17s linear infinite !important;
+}
+.pxw-tinsel .pxw-emblem {
+  border: 0 !important;
+  color: var(--pxw-red) !important;
+}
+.pxw-tinsel .pxw-title { font-size: 30px !important; letter-spacing: 4px !important; }
+.pxw-tinsel .pxw-copy { padding: 20px 12px !important; }
+.pxw-tinsel .pxw-meta span { border-color: var(--pxw-red) !important; }
+
+/* 10 — MIDNIGHT EXPRESS: billete de tren navideño */
+.pxw-express {
+  padding: 0 23px 22px !important;
+  border: 3px solid var(--pxw-gold) !important;
+  border-radius: 9px !important;
+}
+.pxw-express .pxw-ticket {
+  display: flex !important;
+  justify-content: space-between !important;
+  margin: 0 -23px 18px !important;
+  padding: 13px 23px !important;
+  border-bottom: 2px dashed var(--pxw-red) !important;
+  background: repeating-linear-gradient(90deg,transparent 0 22px,#963f500d 22px 44px) !important;
+  color: var(--pxw-red) !important;
+  font-size: 8px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+}
+.pxw-express .pxw-head {
+  padding: 12px 3px 16px !important;
+  border-bottom: 1px solid var(--pxw-gold) !important;
+}
+.pxw-express .pxw-emblem {
+  border-radius: 8px !important;
+  border-color: var(--pxw-red) !important;
+  color: var(--pxw-red) !important;
+}
+.pxw-express .pxw-title { font-size: 27px !important; }
+.pxw-express .pxw-copy { padding: 19px 4px !important; }
+.pxw-express .pxw-meta span { border-style: dashed !important; }
+
+@media screen and (max-width: 540px) {
+  .pxw-table { width: 95% !important; padding: 16px !important; }
+  .pxw-table .pxw-meta { grid-template-columns: 1fr !important; }
+  .pxw-ballroom { border-radius: 78px 78px 9px 9px !important; }
+  .pxw-ballroom .pxw-inner { border-radius: 64px 64px 5px 5px !important; }
+  .pxw-borealis { border-radius: 70px 70px 9px 9px !important; }
+  .pxw-borealis .pxw-inner { border-radius: 56px 56px 5px 5px !important; }
+  .pxw-express .pxw-ticket { margin-left: -16px !important; margin-right: -16px !important; padding-left: 16px !important; padding-right: 16px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pxw-table .pxw-snow span,
+  .pxw-table .pxw-emblem,
+  .pxw-table .pxw-stamp,
+  .pxw-table .pxw-bauble,
+  .pxw-table .pxw-sparkles,
+  .pxw-table .pxw-lights,
+  .pxw-table .pxw-wreathline {
+    animation: none !important;
+  }
+}
