@@ -4050,3 +4050,415 @@
 @media(prefers-reduced-motion:reduce){
  .pxae-table .pxae-clouds i,.pxae-table .pxae-rain i,.pxae-table .pxae-flash,.pxae-table .pxae-bolt,.pxae-table .pxae-vortex,.pxae-table .pxae-wiper,.pxae-table .pxae-roadglow{animation:none!important}
 }
+
+
+
+/* PERSEUS PERSONAL TABLES — COLLECTION XIII / THE FOUR SEASONS */
+.pxaf-table,.pxaf-table *{box-sizing:border-box!important}
+.pxaf-table{display:block!important;position:relative!important;isolation:isolate!important;width:570px!important;max-width:96%!important;margin:42px auto!important;padding:42px 32px 31px!important;overflow:hidden!important;background:transparent!important;color:inherit!important;font:12px/1.95 'Palatino Linotype','Book Antiqua',Georgia,serif!important}
+.pxaf-table>.pxaf-decor{position:absolute!important;inset:0!important;z-index:1!important;overflow:hidden!important;pointer-events:none!important}
+.pxaf-table>.pxaf-header,.pxaf-table>.pxaf-copy,.pxaf-table>.pxaf-meta,.pxaf-table>.pxaf-foot{position:relative!important;z-index:4!important}
+.pxaf-table .pxaf-header{display:block!important;margin:0 auto 20px!important;padding:17px 15px 19px!important;text-align:center!important}
+.pxaf-table .pxaf-kicker{display:block!important;margin:0 0 8px!important;font:900 8px/1.5 Georgia,serif!important;letter-spacing:3px!important;text-transform:uppercase!important}
+.pxaf-table .pxaf-title{display:block!important;margin:0!important;padding:0!important;font-size:42px!important;font-weight:500!important;line-height:1.17!important}
+.pxaf-table .pxaf-subtitle{display:block!important;margin:8px 0 0!important;font:italic 10px/1.5 Georgia,serif!important;letter-spacing:1.4px!important}
+.pxaf-table .pxaf-copy{display:block!important;margin:0!important;padding:19px 18px!important;background:transparent!important;color:inherit!important;font-size:12px!important;line-height:2!important;text-align:justify!important}
+.pxaf-table .pxaf-copy p{margin:0 0 15px!important;padding:0!important;background:transparent!important;color:inherit!important}
+.pxaf-table .pxaf-copy p:last-child{margin-bottom:0!important}
+.pxaf-table .pxaf-meta{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:23px 0 0!important;padding:12px 0 0!important}
+.pxaf-table .pxaf-meta span{display:block!important;min-width:0!important;padding:8px 9px!important;color:inherit!important;font-size:9px!important;line-height:1.55!important;text-align:center!important;overflow-wrap:anywhere!important}
+.pxaf-table .pxaf-meta b{display:block!important;margin:0 0 4px!important;font:900 7px/1.5 Georgia,serif!important;letter-spacing:1.8px!important;text-transform:uppercase!important}
+.pxaf-table .pxaf-foot{display:block!important;margin:18px 0 0!important;padding:10px 8px 0!important;font-size:8px!important;letter-spacing:2px!important;text-align:center!important}
+.pxaf-table .pxaf-bigicon{position:absolute!important;z-index:2!important;font-size:58px!important;line-height:1!important;filter:drop-shadow(0 0 12px #fff7)!important}
+.pxaf-table .pxaf-spark{position:absolute!important;color:#fff0bd!important;text-shadow:0 0 8px #fff,0 0 17px #ffe49c!important;font-size:22px!important;animation:pxaf-sparkle 2.8s ease-in-out infinite!important}
+@keyframes pxaf-sparkle{0%,100%{opacity:.35;transform:scale(.75) rotate(-12deg)}50%{opacity:1;transform:scale(1.25) rotate(14deg)}}
+
+/* AUTUMN 01 — AMBER FALL: swirling leaves and a warm double arch */
+.pxaf-amberfall{border:6px double #a66a3f!important;border-radius:48% 48% 12px 12px / 17% 17% 12px 12px!important;padding-top:49px!important;box-shadow:0 0 0 5px #b9783b2b,inset 0 0 30px #d99a5922,0 0 26px #bd824744!important}
+.pxaf-amberfall:before{content:""!important;position:absolute!important;inset:10px!important;border:1px solid #d2a16a!important;border-radius:44% 44% 7px 7px / 14% 14% 7px 7px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-amberfall .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:48px!important;font-style:italic!important;color:#a96b3f!important}
+.pxaf-amberfall .pxaf-kicker,.pxaf-amberfall .pxaf-meta b,.pxaf-amberfall .pxaf-foot{color:#a96b3f!important}
+.pxaf-amberfall .pxaf-header{border-bottom:1px solid #c18c5e88!important}
+.pxaf-amberfall .pxaf-copy{border-left:3px solid #bd8755!important;padding-left:21px!important}
+.pxaf-amberfall .pxaf-meta{border-top:1px solid #c18c5e!important}
+.pxaf-amberfall .pxaf-meta span{border-bottom:2px solid #b97b49!important}
+.pxaf-amberfall .pxaf-leaves{position:absolute!important;inset:0!important;z-index:3!important;overflow:hidden!important}
+.pxaf-amberfall .pxaf-leaves i{position:absolute!important;top:-35px!important;left:var(--pxaf-lx,10%)!important;font-size:var(--pxaf-lsize,25px)!important;color:var(--pxaf-leaf,#c8793b)!important;animation:pxaf-leaf-fall var(--pxaf-ltime,8s) linear var(--pxaf-ldelay,0s) infinite!important;text-shadow:0 0 8px #e9ac6d66!important}
+.pxaf-amberfall .pxaf-leaves i:nth-child(1){--pxaf-lx:7%;--pxaf-leaf:#bd6535;--pxaf-ltime:7.5s;--pxaf-ldelay:-2s}
+.pxaf-amberfall .pxaf-leaves i:nth-child(2){--pxaf-lx:19%;--pxaf-leaf:#d49a43;--pxaf-lsize:19px;--pxaf-ltime:9s;--pxaf-ldelay:-6s}
+.pxaf-amberfall .pxaf-leaves i:nth-child(3){--pxaf-lx:33%;--pxaf-leaf:#a95d36;--pxaf-ltime:8.3s;--pxaf-ldelay:-4s}
+.pxaf-amberfall .pxaf-leaves i:nth-child(4){--pxaf-lx:47%;--pxaf-leaf:#d9a34d;--pxaf-lsize:22px;--pxaf-ltime:10s;--pxaf-ldelay:-1s}
+.pxaf-amberfall .pxaf-leaves i:nth-child(5){--pxaf-lx:62%;--pxaf-leaf:#b96739;--pxaf-ltime:7.8s;--pxaf-ldelay:-5s}
+.pxaf-amberfall .pxaf-leaves i:nth-child(6){--pxaf-lx:76%;--pxaf-leaf:#d28b3f;--pxaf-lsize:20px;--pxaf-ltime:9.5s;--pxaf-ldelay:-7s}
+.pxaf-amberfall .pxaf-leaves i:nth-child(7){--pxaf-lx:90%;--pxaf-leaf:#a85c36;--pxaf-ltime:8.6s;--pxaf-ldelay:-3s}
+@keyframes pxaf-leaf-fall{0%{transform:translate3d(0,-30px,0) rotate(0);opacity:0}12%{opacity:1}48%{transform:translate3d(55px,260px,0) rotate(170deg)}100%{transform:translate3d(-30px,650px,0) rotate(410deg);opacity:0}}
+
+/* AUTUMN 02 — LANTERN WALK: swinging lantern and drifting leaf spirals */
+.pxaf-lantern{border:5px ridge #9c583d!important;border-radius:24px 4px 24px 4px!important;padding-top:115px!important;box-shadow:0 0 0 5px #b57d4a33,inset 0 0 25px #d18a4522,0 0 28px #d38b4c44!important}
+.pxaf-lantern:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #d4a66d!important;border-radius:16px 2px 16px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-lantern .pxaf-lamp{position:absolute!important;top:12px!important;left:50%!important;margin-left:-34px!important;font-size:67px!important;line-height:1!important;transform-origin:50% -24px!important;filter:drop-shadow(0 0 12px #ffc56a)!important;animation:pxaf-lantern-swing 4.4s ease-in-out infinite!important}
+.pxaf-lantern .pxaf-lampglow{position:absolute!important;top:41px!important;left:50%!important;width:135px!important;height:95px!important;margin-left:-67px!important;background:radial-gradient(ellipse,#f7bd5c66,transparent 70%)!important;filter:blur(9px)!important;animation:pxaf-lamp-pulse 3s ease-in-out infinite!important}
+.pxaf-lantern .pxaf-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:43px!important;font-style:italic!important;color:#a55e3c!important}
+.pxaf-lantern .pxaf-kicker,.pxaf-lantern .pxaf-meta b,.pxaf-lantern .pxaf-foot{color:#a55e3c!important}
+.pxaf-lantern .pxaf-header{border-bottom:1px solid #c48b56!important}
+.pxaf-lantern .pxaf-copy{padding:20px 22px!important}
+.pxaf-lantern .pxaf-meta{border-top:1px solid #c48b56!important}
+.pxaf-lantern .pxaf-meta span{border:1px solid #c48b5688!important;border-radius:18px 4px!important}
+.pxaf-lantern .pxaf-leaves{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-lantern .pxaf-leaves i{position:absolute!important;top:-20px!important;left:var(--pxaf-lx,10%)!important;font-size:23px!important;color:#c27a3e!important;animation:pxaf-lantern-leaves var(--pxaf-ltime,8s) ease-in-out var(--pxaf-ldelay,0s) infinite!important}
+.pxaf-lantern .pxaf-leaves i:nth-child(1){--pxaf-lx:8%;--pxaf-ltime:8s;--pxaf-ldelay:-3s}
+.pxaf-lantern .pxaf-leaves i:nth-child(2){--pxaf-lx:32%;--pxaf-ltime:10s;--pxaf-ldelay:-7s}
+.pxaf-lantern .pxaf-leaves i:nth-child(3){--pxaf-lx:67%;--pxaf-ltime:9s;--pxaf-ldelay:-2s}
+.pxaf-lantern .pxaf-leaves i:nth-child(4){--pxaf-lx:89%;--pxaf-ltime:11s;--pxaf-ldelay:-6s}
+@keyframes pxaf-lantern-swing{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes pxaf-lamp-pulse{0%,100%{opacity:.42;transform:scale(.84)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes pxaf-lantern-leaves{0%{transform:translate(0,-20px) rotate(0);opacity:0}20%{opacity:1}65%{transform:translate(40px,240px) rotate(220deg);opacity:.9}100%{transform:translate(-25px,520px) rotate(410deg);opacity:0}}
+
+/* AUTUMN 03 — RAINY AUTUMN: diagonal drizzle, puddle rings and soft fog */
+.pxaf-rainyautumn{border:6px solid #687b78!important;border-radius:46px 8px!important;padding-top:107px!important;box-shadow:0 0 0 5px #82968c33,inset 0 0 32px #78978a22,0 0 25px #9eb6a455!important}
+.pxaf-rainyautumn:before{content:""!important;position:absolute!important;inset:10px!important;border:1px solid #c2b58d!important;border-radius:37px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-rainyautumn .pxaf-title{font-family:Georgia,serif!important;font-size:43px!important;font-style:italic!important;color:#70877d!important}
+.pxaf-rainyautumn .pxaf-kicker,.pxaf-rainyautumn .pxaf-meta b,.pxaf-rainyautumn .pxaf-foot{color:#738c81!important}
+.pxaf-rainyautumn .pxaf-header{border-bottom:1px solid #a9b7a0!important}
+.pxaf-rainyautumn .pxaf-copy{border-left:3px solid #8da99a!important;padding-left:21px!important}
+.pxaf-rainyautumn .pxaf-meta{border-top:1px solid #a9b7a0!important}
+.pxaf-rainyautumn .pxaf-rain{position:absolute!important;inset:0!important;z-index:3!important;overflow:hidden!important}
+.pxaf-rainyautumn .pxaf-rain i{position:absolute!important;top:-35px!important;left:var(--pxaf-rx,5%)!important;width:2px!important;height:var(--pxaf-rh,28px)!important;background:linear-gradient(transparent,#d6e8dc)!important;transform:rotate(18deg)!important;filter:drop-shadow(0 0 4px #c4dfd1)!important;animation:pxaf-autumn-rain var(--pxaf-rtime,1.3s) linear var(--pxaf-rdelay,0s) infinite!important}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(1){--pxaf-rx:6%;--pxaf-rh:28px;--pxaf-rtime:1.2s;--pxaf-rdelay:-.4s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(2){--pxaf-rx:17%;--pxaf-rh:39px;--pxaf-rtime:1.4s;--pxaf-rdelay:-1s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(3){--pxaf-rx:29%;--pxaf-rh:24px;--pxaf-rtime:1.1s;--pxaf-rdelay:-.6s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(4){--pxaf-rx:42%;--pxaf-rh:33px;--pxaf-rtime:1.5s;--pxaf-rdelay:-.9s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(5){--pxaf-rx:55%;--pxaf-rh:28px;--pxaf-rtime:1.25s;--pxaf-rdelay:-.2s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(6){--pxaf-rx:69%;--pxaf-rh:38px;--pxaf-rtime:1.45s;--pxaf-rdelay:-1.2s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(7){--pxaf-rx:82%;--pxaf-rh:25px;--pxaf-rtime:1.15s;--pxaf-rdelay:-.7s}
+.pxaf-rainyautumn .pxaf-rain i:nth-child(8){--pxaf-rx:94%;--pxaf-rh:34px;--pxaf-rtime:1.35s;--pxaf-rdelay:-.3s}
+.pxaf-rainyautumn .pxaf-fog{position:absolute!important;left:-15%!important;right:-15%!important;bottom:8px!important;height:40px!important;border-radius:50%!important;background:#e1e8dc55!important;filter:blur(9px)!important;animation:pxaf-autumn-fog 7s ease-in-out infinite alternate!important}
+.pxaf-rainyautumn .pxaf-puddle{position:absolute!important;bottom:13px!important;left:20%!important;width:60%!important;height:14px!important;border-top:2px solid #c7d9ce88!important;border-radius:50%!important;animation:pxaf-puddle-ring 3s ease-in-out infinite!important}
+@keyframes pxaf-autumn-rain{0%{transform:translate(0,-35px) rotate(18deg);opacity:0}15%{opacity:.75}100%{transform:translate(-40px,690px) rotate(18deg);opacity:0}}
+@keyframes pxaf-autumn-fog{0%{transform:translateX(-22px);opacity:.25}100%{transform:translateX(22px);opacity:.8}}
+@keyframes pxaf-puddle-ring{0%,100%{transform:scaleX(.7);opacity:.2}50%{transform:scaleX(1.25);opacity:.9}}
+
+/* AUTUMN 04 — MISTYWOOD: layered forest silhouettes and sliding fog */
+.pxaf-mistywood{border:7px double #566e62!important;border-radius:8px 48px 8px 48px!important;padding-top:58px!important;padding-bottom:82px!important;box-shadow:0 0 0 5px #82938233,inset 0 0 28px #8ea18a22,0 0 27px #94a89444!important}
+.pxaf-mistywood:before{content:""!important;position:absolute!important;inset:10px!important;border:1px dashed #b7b48b!important;border-radius:2px 38px 2px 38px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-mistywood .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:47px!important;font-style:italic!important;color:#627e69!important}
+.pxaf-mistywood .pxaf-kicker,.pxaf-mistywood .pxaf-meta b,.pxaf-mistywood .pxaf-foot{color:#778b6c!important}
+.pxaf-mistywood .pxaf-header{border-bottom:1px solid #9fae91!important}
+.pxaf-mistywood .pxaf-copy{border-left:3px solid #718a72!important;padding-left:21px!important}
+.pxaf-mistywood .pxaf-meta{border-top:1px solid #9fae91!important}
+.pxaf-mistywood .pxaf-forest{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:118px!important;background:linear-gradient(135deg,transparent 0 8%,#3e594d77 8.4% 13%,transparent 13.4% 25%,#526b5977 25.4% 31%,transparent 31.4% 43%,#344f4577 43.4% 49%,transparent 49.4% 65%,#526b5977 65.4% 71%,transparent 71.4% 84%,#3e594d77 84.4% 91%,transparent 91.4%)!important;clip-path:polygon(0 100%,0 43%,9% 0,17% 55%,27% 15%,34% 65%,44% 5%,54% 68%,64% 12%,72% 58%,83% 3%,91% 54%,100% 22%,100% 100%)!important;opacity:.9!important}
+.pxaf-mistywood .pxaf-mist{position:absolute!important;left:-15%!important;right:-15%!important;bottom:37px!important;height:35px!important;background:#e2e9dd88!important;border-radius:50%!important;filter:blur(9px)!important;animation:pxaf-forest-mist 9s ease-in-out infinite alternate!important}
+.pxaf-mistywood .pxaf-birds{position:absolute!important;top:18px!important;right:10%!important;color:#667d6f!important;font-size:27px!important;letter-spacing:9px!important;animation:pxaf-forest-birds 8s ease-in-out infinite alternate!important}
+@keyframes pxaf-forest-mist{0%{transform:translateX(-32px) scaleX(.8);opacity:.25}100%{transform:translateX(35px) scaleX(1.2);opacity:.85}}
+@keyframes pxaf-forest-birds{0%{transform:translate(0,5px)}100%{transform:translate(-45px,-5px)}}
+
+/* AUTUMN 05 — PUMPKIN GLOW: carved pumpkin, candle flames and floating fireflies */
+.pxaf-pumpkinglow{border:6px ridge #a45d36!important;border-radius:30px 30px 8px 8px!important;padding-top:119px!important;box-shadow:0 0 0 5px #c87b3d33,inset 0 0 32px #e28e3522,0 0 29px #de8a3f44!important}
+.pxaf-pumpkinglow:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #d49c5c!important;border-radius:22px 22px 2px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-pumpkinglow .pxaf-pumpkin{position:absolute!important;top:8px!important;left:50%!important;margin-left:-37px!important;font-size:72px!important;line-height:1!important;filter:drop-shadow(0 0 12px #ff9b42)!important;animation:pxaf-pumpkin-breathe 3.5s ease-in-out infinite!important}
+.pxaf-pumpkinglow .pxaf-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:43px!important;font-variant:small-caps!important;letter-spacing:2px!important;color:#a95d34!important}
+.pxaf-pumpkinglow .pxaf-kicker,.pxaf-pumpkinglow .pxaf-meta b,.pxaf-pumpkinglow .pxaf-foot{color:#a95d34!important}
+.pxaf-pumpkinglow .pxaf-header{border-bottom:1px solid #c18a4f!important}
+.pxaf-pumpkinglow .pxaf-copy{padding:20px 22px!important}
+.pxaf-pumpkinglow .pxaf-meta{border-top:1px solid #c18a4f!important}
+.pxaf-pumpkinglow .pxaf-meta span{border:1px solid #c18a4f88!important;border-radius:10px!important}
+.pxaf-pumpkinglow .pxaf-fireflies{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-pumpkinglow .pxaf-fireflies i{position:absolute!important;left:var(--pxaf-fx,10%)!important;top:var(--pxaf-fy,30%)!important;width:6px!important;height:6px!important;border-radius:50%!important;background:#ffe49a!important;box-shadow:0 0 9px #ffdf87,0 0 18px #f99c39!important;animation:pxaf-firefly-float var(--pxaf-ftime,4s) ease-in-out var(--pxaf-fdelay,0s) infinite alternate!important}
+.pxaf-pumpkinglow .pxaf-fireflies i:nth-child(1){--pxaf-fx:12%;--pxaf-fy:28%;--pxaf-ftime:4s;--pxaf-fdelay:-1s}
+.pxaf-pumpkinglow .pxaf-fireflies i:nth-child(2){--pxaf-fx:83%;--pxaf-fy:40%;--pxaf-ftime:5s;--pxaf-fdelay:-3s}
+.pxaf-pumpkinglow .pxaf-fireflies i:nth-child(3){--pxaf-fx:25%;--pxaf-fy:70%;--pxaf-ftime:3.6s;--pxaf-fdelay:-2s}
+.pxaf-pumpkinglow .pxaf-fireflies i:nth-child(4){--pxaf-fx:72%;--pxaf-fy:78%;--pxaf-ftime:4.7s;--pxaf-fdelay:-1.5s}
+@keyframes pxaf-pumpkin-breathe{0%,100%{transform:scale(.96);filter:drop-shadow(0 0 8px #ff9b42)}50%{transform:scale(1.08);filter:drop-shadow(0 0 25px #ff9b42)}}
+@keyframes pxaf-firefly-float{0%{transform:translate(0,0);opacity:.18}50%{opacity:1}100%{transform:translate(15px,-22px);opacity:.45}}
+
+/* CHRISTMAS 01 — POLAR AURORA: snowy curtain sky and glowing star */
+.pxaf-polar{border:6px double #648a91!important;border-radius:50px 8px!important;padding-top:124px!important;box-shadow:0 0 0 5px #9dc8c333,inset 0 0 30px #73afa422,0 0 30px #8ccbd255!important}
+.pxaf-polar:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #d2c28a!important;border-radius:40px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-polar .pxaf-aurora{position:absolute!important;top:0!important;left:-5%!important;width:110%!important;height:135px!important;display:flex!important;gap:8px!important;overflow:hidden!important;opacity:.72!important}
+.pxaf-polar .pxaf-aurora i{display:block!important;width:22%!important;height:100%!important;border-radius:0 0 65% 35%!important;background:linear-gradient(180deg,#87d4b500,#61bda477 45%,#9abbd344 75%,transparent)!important;transform-origin:top center!important;animation:pxaf-aurora-flow 6s ease-in-out infinite!important}
+.pxaf-polar .pxaf-aurora i:nth-child(2){animation-delay:-2s!important;background:linear-gradient(180deg,#87d4b500,#8b98cd77 45%,#79c8b344 75%,transparent)!important}
+.pxaf-polar .pxaf-aurora i:nth-child(3){animation-delay:-4s!important}
+.pxaf-polar .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:47px!important;font-style:italic!important;color:#5e9490!important;text-shadow:0 0 15px #b9ffe2!important}
+.pxaf-polar .pxaf-kicker,.pxaf-polar .pxaf-meta b,.pxaf-polar .pxaf-foot{color:#659b96!important}
+.pxaf-polar .pxaf-header{border-bottom:1px solid #8bc6b8!important}
+.pxaf-polar .pxaf-copy{border-left:3px solid #85bdb0!important;padding-left:20px!important}
+.pxaf-polar .pxaf-meta{border-top:1px solid #8bc6b8!important}
+.pxaf-polar .pxaf-meta span{border-bottom:2px solid #85bdb0!important}
+.pxaf-polar .pxaf-snow{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-polar .pxaf-snow i{position:absolute!important;top:-25px!important;left:var(--pxaf-sx,8%)!important;color:#ecfbff!important;font-size:var(--pxaf-ss,16px)!important;text-shadow:0 0 10px white,0 0 19px #a8e5ff!important;animation:pxaf-snow-glide var(--pxaf-st,8s) linear var(--pxaf-sd,0s) infinite!important}
+.pxaf-polar .pxaf-snow i:nth-child(1){--pxaf-sx:7%;--pxaf-ss:15px;--pxaf-st:8s;--pxaf-sd:-3s}
+.pxaf-polar .pxaf-snow i:nth-child(2){--pxaf-sx:24%;--pxaf-ss:10px;--pxaf-st:10s;--pxaf-sd:-7s}
+.pxaf-polar .pxaf-snow i:nth-child(3){--pxaf-sx:43%;--pxaf-ss:17px;--pxaf-st:7s;--pxaf-sd:-2s}
+.pxaf-polar .pxaf-snow i:nth-child(4){--pxaf-sx:65%;--pxaf-ss:12px;--pxaf-st:9s;--pxaf-sd:-5s}
+.pxaf-polar .pxaf-snow i:nth-child(5){--pxaf-sx:84%;--pxaf-ss:16px;--pxaf-st:8.5s;--pxaf-sd:-4s}
+.pxaf-polar .pxaf-star{position:absolute!important;top:18px!important;right:34px!important;font-size:39px!important;color:#fff4b6!important;text-shadow:0 0 12px #fff,0 0 25px #d8fff1!important;animation:pxaf-star-breathe 3s ease-in-out infinite!important}
+@keyframes pxaf-aurora-flow{0%,100%{transform:skewX(-12deg) scaleY(.8);opacity:.4}50%{transform:skewX(15deg) scaleY(1.17);opacity:1}}
+@keyframes pxaf-snow-glide{0%{transform:translate(0,-25px) rotate(0);opacity:0}12%{opacity:.9}100%{transform:translate(70px,650px) rotate(370deg);opacity:0}}
+@keyframes pxaf-star-breathe{0%,100%{transform:scale(.8) rotate(-8deg)}50%{transform:scale(1.25) rotate(9deg)}}
+
+/* CHRISTMAS 02 — HEARTHSIDE: fireplace with dancing flame and warm radiance */
+.pxaf-hearthside{border:8px ridge #80553c!important;border-radius:9px!important;padding-top:40px!important;box-shadow:inset 0 0 0 4px #c28b52,inset 0 0 48px #e99c4b22,0 0 30px #e9984c44!important}
+.pxaf-hearthside:before{content:""!important;position:absolute!important;left:9%!important;right:9%!important;top:0!important;height:13px!important;border-bottom:3px solid #bd8954!important;background:linear-gradient(90deg,#593a2f,#bd8450,#593a2f)!important}
+.pxaf-hearthside .pxaf-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:43px!important;font-variant:small-caps!important;letter-spacing:2px!important;color:#a76542!important;text-shadow:0 0 13px #ffc17b!important}
+.pxaf-hearthside .pxaf-kicker,.pxaf-hearthside .pxaf-meta b,.pxaf-hearthside .pxaf-foot{color:#a76542!important}
+.pxaf-hearthside .pxaf-header{border-bottom:1px solid #bf8a56!important}
+.pxaf-hearthside .pxaf-fireplace{position:relative!important;display:block!important;width:174px!important;height:104px!important;margin:0 auto 18px!important;border:9px solid #7b4f39!important;border-bottom-width:13px!important;border-radius:10px 10px 3px 3px!important;background:radial-gradient(ellipse at 50% 100%,#ffb74e99,transparent 70%)!important;box-shadow:0 0 0 3px #c28b5266,0 0 35px #f69b41aa,inset 0 0 18px #ff8d2f44!important;animation:pxaf-fire-glow 2.1s ease-in-out infinite!important}
+.pxaf-hearthside .pxaf-fireplace i{position:absolute!important;bottom:13px!important;left:var(--pxaf-fx,34%)!important;font-size:39px!important;line-height:1!important;font-style:normal!important;color:#ffb23e!important;text-shadow:0 0 12px #ffb23e,0 0 27px #f65c19!important;animation:pxaf-flames-dance var(--pxaf-ft,1s) ease-in-out infinite alternate!important}
+.pxaf-hearthside .pxaf-fireplace i:nth-child(2){--pxaf-fx:17%;--pxaf-ft:.8s!important;font-size:31px!important}
+.pxaf-hearthside .pxaf-fireplace i:nth-child(3){--pxaf-fx:48%;--pxaf-ft:1.1s!important;font-size:43px!important}
+.pxaf-hearthside .pxaf-fireplace i:nth-child(4){--pxaf-fx:72%;--pxaf-ft:.9s!important;font-size:33px!important}
+.pxaf-hearthside .pxaf-copy{padding-top:7px!important}
+.pxaf-hearthside .pxaf-meta{border-top:1px solid #bf8a56!important}
+.pxaf-hearthside .pxaf-meta span{border-bottom:2px solid #bf8a56!important}
+@keyframes pxaf-fire-glow{0%,100%{box-shadow:0 0 0 3px #c28b5266,0 0 20px #f69b4177,inset 0 0 13px #f18b3633}50%{box-shadow:0 0 0 3px #c28b52aa,0 0 50px #ff9b3dcc,inset 0 0 26px #ff9b3d77}}
+@keyframes pxaf-flames-dance{0%{transform:scale(.8) rotate(-8deg)}100%{transform:scale(1.18) rotate(8deg)}}
+
+/* CHRISTMAS 03 — SLEIGHBELLS: bells swinging under a curved garland and snow drift */
+.pxaf-sleighbells{border:5px solid #9e4d55!important;border-radius:80px 80px 18px 18px!important;padding-top:89px!important;padding-bottom:58px!important;box-shadow:0 0 0 5px #d5b26d33,0 0 27px #bd6c6033!important}
+.pxaf-sleighbells:before{content:""!important;position:absolute!important;inset:9px!important;border:2px dotted #d5b26d!important;border-radius:70px 70px 10px 10px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-sleighbells .pxaf-garland{position:absolute!important;left:7%!important;right:7%!important;top:4px!important;height:48px!important;border-top:2px solid #557e5b!important;border-radius:50%!important}
+.pxaf-sleighbells .pxaf-garland i{position:absolute!important;top:14px!important;left:var(--pxaf-gx,12%)!important;font-size:27px!important;transform-origin:top center!important;animation:pxaf-bell-swing 2.5s ease-in-out infinite!important;filter:drop-shadow(0 0 8px #f8db8c)!important}
+.pxaf-sleighbells .pxaf-garland i:nth-child(1){--pxaf-gx:8%;animation-delay:-.3s!important}
+.pxaf-sleighbells .pxaf-garland i:nth-child(2){--pxaf-gx:43%;animation-delay:-1.2s!important}
+.pxaf-sleighbells .pxaf-garland i:nth-child(3){--pxaf-gx:78%;animation-delay:-.7s!important}
+.pxaf-sleighbells .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:45px!important;font-style:italic!important;color:#a14f55!important}
+.pxaf-sleighbells .pxaf-kicker,.pxaf-sleighbells .pxaf-meta b,.pxaf-sleighbells .pxaf-foot{color:#a14f55!important}
+.pxaf-sleighbells .pxaf-header{border-bottom:1px solid #c3a26a!important}
+.pxaf-sleighbells .pxaf-copy{padding:18px 21px!important}
+.pxaf-sleighbells .pxaf-meta{border-top:1px solid #c3a26a!important}
+.pxaf-sleighbells .pxaf-snow{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-sleighbells .pxaf-snow i{position:absolute!important;top:-20px!important;left:var(--pxaf-sx,10%)!important;color:#eafaff!important;font-size:17px!important;text-shadow:0 0 8px white!important;animation:pxaf-bell-snow 8s linear var(--pxaf-sd,0s) infinite!important}
+.pxaf-sleighbells .pxaf-snow i:nth-child(1){--pxaf-sx:12%;--pxaf-sd:-2s}.pxaf-sleighbells .pxaf-snow i:nth-child(2){--pxaf-sx:38%;--pxaf-sd:-5s}.pxaf-sleighbells .pxaf-snow i:nth-child(3){--pxaf-sx:67%;--pxaf-sd:-3s}.pxaf-sleighbells .pxaf-snow i:nth-child(4){--pxaf-sx:89%;--pxaf-sd:-7s}
+.pxaf-sleighbells .pxaf-snowbank{position:absolute!important;bottom:-12px!important;left:-5%!important;width:110%!important;height:39px!important;background:#edf7fa!important;border-radius:50% 50% 0 0!important;box-shadow:0 -4px 14px #d9eff7!important}
+@keyframes pxaf-bell-swing{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+@keyframes pxaf-bell-snow{0%{transform:translateY(-25px) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateY(500px) rotate(240deg);opacity:0}}
+
+/* CHRISTMAS 04 — PENGUIN PARADE: playful penguins walking across an icy base */
+.pxaf-penguin{border:5px dotted #6b91a7!important;border-radius:22px 46px!important;padding-bottom:78px!important;box-shadow:0 0 0 5px #afcbd733,0 0 26px #a4cfe044!important}
+.pxaf-penguin:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #d1e6ef!important;border-radius:14px 38px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-penguin .pxaf-title{font-family:'Trebuchet MS',Arial,sans-serif!important;font-size:43px!important;font-weight:300!important;letter-spacing:2px!important;color:#648da5!important}
+.pxaf-penguin .pxaf-kicker,.pxaf-penguin .pxaf-meta b,.pxaf-penguin .pxaf-foot{color:#6a91a8!important}
+.pxaf-penguin .pxaf-header{border-bottom:1px solid #a9c8d8!important}
+.pxaf-penguin .pxaf-copy{border-left:3px solid #9fc1d1!important;padding-left:21px!important}
+.pxaf-penguin .pxaf-meta{border-top:1px solid #a9c8d8!important}
+.pxaf-penguin .pxaf-snow{position:absolute!important;inset:0!important;z-index:2!important}
+.pxaf-penguin .pxaf-snow i{position:absolute!important;top:-22px!important;left:var(--pxaf-sx,10%)!important;color:#eafaff!important;font-size:16px!important;animation:pxaf-penguin-snow 9s linear var(--pxaf-sd,0s) infinite!important}
+.pxaf-penguin .pxaf-snow i:nth-child(1){--pxaf-sx:8%;--pxaf-sd:-3s}.pxaf-penguin .pxaf-snow i:nth-child(2){--pxaf-sx:30%;--pxaf-sd:-7s}.pxaf-penguin .pxaf-snow i:nth-child(3){--pxaf-sx:56%;--pxaf-sd:-1s}.pxaf-penguin .pxaf-snow i:nth-child(4){--pxaf-sx:82%;--pxaf-sd:-5s}
+.pxaf-penguin .pxaf-walkers{position:absolute!important;left:0!important;right:0!important;bottom:5px!important;height:53px!important;z-index:4!important;overflow:hidden!important}
+.pxaf-penguin .pxaf-walkers i{position:absolute!important;left:-12%!important;bottom:0!important;font-size:34px!important;line-height:1!important;font-style:normal!important;animation:pxaf-penguin-walk var(--pxaf-walktime,13s) linear var(--pxaf-walkdelay,0s) infinite!important}
+.pxaf-penguin .pxaf-walkers i:nth-child(2){font-size:26px!important;animation-duration:17s!important;animation-delay:-5s!important}
+.pxaf-penguin .pxaf-walkers i:nth-child(3){font-size:30px!important;animation-duration:20s!important;animation-delay:-11s!important}
+.pxaf-penguin .pxaf-ice{position:absolute!important;bottom:0!important;left:-5%!important;width:110%!important;height:23px!important;background:#eff9fc!important;border-radius:60% 60% 0 0!important;box-shadow:0 -4px 12px #d8edf7!important;z-index:3!important}
+@keyframes pxaf-penguin-snow{0%{transform:translateY(-30px);opacity:0}15%{opacity:.9}100%{transform:translateY(560px) rotate(260deg);opacity:0}}
+@keyframes pxaf-penguin-walk{0%{transform:translateX(0) translateY(0) rotate(-5deg)}25%{transform:translateX(145px) translateY(-4px) rotate(5deg)}50%{transform:translateX(300px) translateY(0) rotate(-5deg)}75%{transform:translateX(465px) translateY(-4px) rotate(5deg)}100%{transform:translateX(640px) translateY(0) rotate(-5deg)}}
+
+/* CHRISTMAS 05 — ORNAMENT ORBIT: swinging baubles, rotating star and garland */
+.pxaf-ornament{border:6px solid #487457!important;border-radius:16px 48px!important;padding-top:102px!important;box-shadow:0 0 0 5px #b64d4d22,inset 0 0 26px #56865d18,0 0 26px #6ca27944!important}
+.pxaf-ornament:before{content:""!important;position:absolute!important;inset:10px!important;border:2px dashed #cda75c!important;border-radius:7px 39px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-ornament .pxaf-baubles{position:absolute!important;top:0!important;left:0!important;right:0!important;height:104px!important;display:flex!important;justify-content:space-around!important;z-index:3!important}
+.pxaf-ornament .pxaf-baubles i{position:relative!important;display:block!important;width:27px!important;height:36px!important;margin-top:28px!important;border-radius:48% 48% 50% 50%!important;background:radial-gradient(circle at 30% 25%,#ffe6a8,#bd4f4e 60%,#752b37)!important;box-shadow:0 0 13px #e7c17888!important;transform-origin:50% -24px!important;animation:pxaf-bauble-swing 3.1s ease-in-out infinite!important}
+.pxaf-ornament .pxaf-baubles i:before{content:""!important;position:absolute!important;top:-6px!important;left:9px!important;width:9px!important;height:7px!important;border:2px solid #d9bc7c!important;border-bottom:0!important}
+.pxaf-ornament .pxaf-baubles i:nth-child(2){background:radial-gradient(circle at 30% 25%,#e5ffd7,#5a9b6c 60%,#24573b)!important;animation-delay:-1s!important}
+.pxaf-ornament .pxaf-baubles i:nth-child(3){background:radial-gradient(circle at 30% 25%,#fff1c7,#d2a34e 60%,#8a5e27)!important;animation-delay:-2s!important}
+.pxaf-ornament .pxaf-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:44px!important;font-style:italic!important;color:#4e8058!important}
+.pxaf-ornament .pxaf-kicker,.pxaf-ornament .pxaf-meta b,.pxaf-ornament .pxaf-foot{color:#a14f4d!important}
+.pxaf-ornament .pxaf-header{border-bottom:1px solid #c7a45f!important}
+.pxaf-ornament .pxaf-copy{padding:19px 22px!important}
+.pxaf-ornament .pxaf-meta{border-top:1px solid #c7a45f!important}
+.pxaf-ornament .pxaf-meta span{border:1px solid #c7a45f88!important;border-radius:16px!important}
+.pxaf-ornament .pxaf-tree-star{position:absolute!important;top:7px!important;left:50%!important;margin-left:-17px!important;color:#f7d981!important;font-size:38px!important;text-shadow:0 0 14px #ffe9a0!important;animation:pxaf-tree-star 3s ease-in-out infinite!important}
+@keyframes pxaf-bauble-swing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@keyframes pxaf-tree-star{0%,100%{transform:scale(.85) rotate(-8deg);filter:brightness(.9)}50%{transform:scale(1.25) rotate(8deg);filter:brightness(1.5)}}
+
+/* SPRING 01 — CHERRY BLOSSOM: drifting petals and a blossom branch */
+.pxaf-sakura{border:5px double #bd8299!important;border-radius:55px 9px!important;padding-top:62px!important;box-shadow:0 0 0 5px #e9b8ca33,inset 0 0 28px #f3d8e322,0 0 27px #e8b7cb44!important}
+.pxaf-sakura:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #e1b3c3!important;border-radius:45px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-sakura .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:49px!important;font-style:italic!important;color:#b47791!important}
+.pxaf-sakura .pxaf-kicker,.pxaf-sakura .pxaf-meta b,.pxaf-sakura .pxaf-foot{color:#b47791!important}
+.pxaf-sakura .pxaf-header{border-bottom:1px solid #dcaec1!important}
+.pxaf-sakura .pxaf-copy{border-left:3px solid #d9a9bd!important;padding-left:21px!important}
+.pxaf-sakura .pxaf-meta{border-top:1px solid #dcaec1!important}
+.pxaf-sakura .pxaf-branch{position:absolute!important;top:5px!important;right:-8px!important;font-size:65px!important;line-height:1!important;transform:rotate(-18deg)!important;filter:drop-shadow(0 0 9px #f5cddd)!important}
+.pxaf-sakura .pxaf-petals{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-sakura .pxaf-petals i{position:absolute!important;top:-25px!important;left:var(--pxaf-px,10%)!important;color:#f2bdd0!important;font-size:var(--pxaf-ps,18px)!important;text-shadow:0 0 8px white!important;animation:pxaf-petal-drift var(--pxaf-pt,9s) ease-in-out var(--pxaf-pd,0s) infinite!important}
+.pxaf-sakura .pxaf-petals i:nth-child(1){--pxaf-px:8%;--pxaf-ps:19px;--pxaf-pt:9s;--pxaf-pd:-3s}
+.pxaf-sakura .pxaf-petals i:nth-child(2){--pxaf-px:21%;--pxaf-ps:14px;--pxaf-pt:11s;--pxaf-pd:-8s}
+.pxaf-sakura .pxaf-petals i:nth-child(3){--pxaf-px:37%;--pxaf-ps:22px;--pxaf-pt:8s;--pxaf-pd:-4s}
+.pxaf-sakura .pxaf-petals i:nth-child(4){--pxaf-px:53%;--pxaf-ps:16px;--pxaf-pt:10s;--pxaf-pd:-6s}
+.pxaf-sakura .pxaf-petals i:nth-child(5){--pxaf-px:70%;--pxaf-ps:20px;--pxaf-pt:8.5s;--pxaf-pd:-2s}
+.pxaf-sakura .pxaf-petals i:nth-child(6){--pxaf-px:87%;--pxaf-ps:15px;--pxaf-pt:11s;--pxaf-pd:-7s}
+@keyframes pxaf-petal-drift{0%{transform:translate(0,-30px) rotate(0);opacity:0}15%{opacity:1}55%{transform:translate(-25px,280px) rotate(170deg)}100%{transform:translate(35px,610px) rotate(360deg);opacity:0}}
+
+/* SPRING 02 — BUTTERFLY MEADOW: fluttering butterflies above wildflowers */
+.pxaf-meadow{border:6px solid #71966c!important;border-radius:45% 45% 13px 13px / 12% 12% 13px 13px!important;padding-top:92px!important;padding-bottom:68px!important;box-shadow:0 0 0 5px #a8c98b33,inset 0 0 28px #c1dfa622,0 0 25px #a9cf8744!important}
+.pxaf-meadow:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #c3c786!important;border-radius:40% 40% 7px 7px / 10% 10% 7px 7px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-meadow .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:48px!important;font-style:italic!important;color:#668d67!important}
+.pxaf-meadow .pxaf-kicker,.pxaf-meadow .pxaf-meta b,.pxaf-meadow .pxaf-foot{color:#739968!important}
+.pxaf-meadow .pxaf-header{border-bottom:1px solid #b6ca8b!important}
+.pxaf-meadow .pxaf-copy{border-left:3px solid #98b77a!important;padding-left:21px!important}
+.pxaf-meadow .pxaf-meta{border-top:1px solid #b6ca8b!important}
+.pxaf-meadow .pxaf-butterflies{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-meadow .pxaf-butterflies i{position:absolute!important;left:var(--pxaf-bx,5%)!important;top:var(--pxaf-by,20%)!important;font-size:30px!important;animation:pxaf-butterfly-flight var(--pxaf-btime,8s) ease-in-out var(--pxaf-bdelay,0s) infinite alternate!important;filter:drop-shadow(0 0 8px #fff9)!important}
+.pxaf-meadow .pxaf-butterflies i:nth-child(1){--pxaf-bx:7%;--pxaf-by:18%;--pxaf-btime:7s;--pxaf-bdelay:-2s}
+.pxaf-meadow .pxaf-butterflies i:nth-child(2){--pxaf-bx:71%;--pxaf-by:25%;--pxaf-btime:9s;--pxaf-bdelay:-5s;font-size:25px!important}
+.pxaf-meadow .pxaf-butterflies i:nth-child(3){--pxaf-bx:42%;--pxaf-by:9%;--pxaf-btime:10s;--pxaf-bdelay:-7s;font-size:34px!important}
+.pxaf-meadow .pxaf-butterflies i:nth-child(4){--pxaf-bx:87%;--pxaf-by:49%;--pxaf-btime:8s;--pxaf-bdelay:-4s;font-size:22px!important}
+.pxaf-meadow .pxaf-flowers{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:70px!important;display:flex!important;align-items:flex-end!important;justify-content:space-around!important;font-size:34px!important;filter:drop-shadow(0 0 7px #fff7)!important;animation:pxaf-flower-sway 4s ease-in-out infinite alternate!important}
+@keyframes pxaf-butterfly-flight{0%{transform:translate(0,0) rotate(-12deg)}35%{transform:translate(45px,-20px) rotate(12deg)}70%{transform:translate(90px,13px) rotate(-8deg)}100%{transform:translate(130px,-12px) rotate(10deg)}}
+@keyframes pxaf-flower-sway{0%{transform:skewX(-2deg)}100%{transform:skewX(2deg)}}
+
+/* SPRING 03 — RAIN GARDEN: spring showers, fresh sprouts and water droplets */
+.pxaf-raingarden{border:6px ridge #6e9b8b!important;border-radius:12px 48px!important;padding-top:103px!important;padding-bottom:75px!important;box-shadow:0 0 0 5px #9bc9af33,inset 0 0 28px #9fcfba22,0 0 26px #8fc6b344!important}
+.pxaf-raingarden:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #b2d5b5!important;border-radius:4px 39px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-raingarden .pxaf-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:45px!important;font-style:italic!important;color:#638f7a!important}
+.pxaf-raingarden .pxaf-kicker,.pxaf-raingarden .pxaf-meta b,.pxaf-raingarden .pxaf-foot{color:#668f7b!important}
+.pxaf-raingarden .pxaf-header{border-bottom:1px solid #a8cdb1!important}
+.pxaf-raingarden .pxaf-copy{border-left:3px solid #87b69a!important;padding-left:21px!important}
+.pxaf-raingarden .pxaf-meta{border-top:1px solid #a8cdb1!important}
+.pxaf-raingarden .pxaf-drizzle{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-raingarden .pxaf-drizzle i{position:absolute!important;top:-20px!important;left:var(--pxaf-rx,10%)!important;width:2px!important;height:var(--pxaf-rh,28px)!important;background:linear-gradient(transparent,#c4e8e5)!important;animation:pxaf-spring-shower var(--pxaf-rtime,1.7s) linear var(--pxaf-rdelay,0s) infinite!important}
+.pxaf-raingarden .pxaf-drizzle i:nth-child(1){--pxaf-rx:9%;--pxaf-rh:26px;--pxaf-rtime:1.4s;--pxaf-rdelay:-.4s}.pxaf-raingarden .pxaf-drizzle i:nth-child(2){--pxaf-rx:24%;--pxaf-rh:34px;--pxaf-rtime:1.7s;--pxaf-rdelay:-1s}.pxaf-raingarden .pxaf-drizzle i:nth-child(3){--pxaf-rx:43%;--pxaf-rh:25px;--pxaf-rtime:1.5s;--pxaf-rdelay:-.8s}.pxaf-raingarden .pxaf-drizzle i:nth-child(4){--pxaf-rx:62%;--pxaf-rh:36px;--pxaf-rtime:1.8s;--pxaf-rdelay:-1.3s}.pxaf-raingarden .pxaf-drizzle i:nth-child(5){--pxaf-rx:81%;--pxaf-rh:28px;--pxaf-rtime:1.6s;--pxaf-rdelay:-.6s}
+.pxaf-raingarden .pxaf-sprout{position:absolute!important;bottom:5px!important;left:50%!important;margin-left:-25px!important;font-size:51px!important;line-height:1!important;transform-origin:50% 100%!important;animation:pxaf-sprout-grow 5s ease-in-out infinite!important;filter:drop-shadow(0 0 9px #b3e5a5)!important}
+@keyframes pxaf-spring-shower{0%{transform:translateY(-25px);opacity:0}15%{opacity:.8}100%{transform:translateY(570px);opacity:0}}
+@keyframes pxaf-sprout-grow{0%,100%{transform:scale(.88) rotate(-4deg)}50%{transform:scale(1.12) rotate(4deg)}}
+
+/* SPRING 04 — HUMMINGBIRD: large hummingbird hovering and darting between blossoms */
+.pxaf-hummingbird{border:5px double #659a91!important;border-radius:40px 8px 40px 8px!important;padding-top:91px!important;padding-bottom:58px!important;box-shadow:0 0 0 5px #a7d4c833,inset 0 0 27px #9dd1c822,0 0 27px #a9d7d144!important}
+.pxaf-hummingbird:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #b7d6a8!important;border-radius:31px 2px 31px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-hummingbird .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:46px!important;font-style:italic!important;color:#568c83!important}
+.pxaf-hummingbird .pxaf-kicker,.pxaf-hummingbird .pxaf-meta b,.pxaf-hummingbird .pxaf-foot{color:#60968d!important}
+.pxaf-hummingbird .pxaf-header{border-bottom:1px solid #a6cdb0!important}
+.pxaf-hummingbird .pxaf-copy{padding:20px 22px!important}
+.pxaf-hummingbird .pxaf-meta{border-top:1px solid #a6cdb0!important}
+.pxaf-hummingbird .pxaf-bird{position:absolute!important;left:8%!important;top:22px!important;font-size:57px!important;line-height:1!important;animation:pxaf-humming-hover 2s ease-in-out infinite!important;filter:drop-shadow(0 0 12px #d9f5e8)!important}
+.pxaf-hummingbird .pxaf-flight{position:absolute!important;left:15%!important;top:60px!important;width:67%!important;height:62px!important;border-top:1px dashed #80b6a2!important;border-radius:50%!important;transform:rotate(-8deg)!important;animation:pxaf-flight-path 6s ease-in-out infinite!important}
+.pxaf-hummingbird .pxaf-blossoms{position:absolute!important;right:9%!important;top:9px!important;font-size:42px!important;filter:drop-shadow(0 0 8px #ffcddd)!important;animation:pxaf-blossom-sway 4s ease-in-out infinite alternate!important}
+.pxaf-hummingbird .pxaf-pollen{position:absolute!important;inset:0!important}
+.pxaf-hummingbird .pxaf-pollen i{position:absolute!important;left:var(--pxaf-x,30%)!important;top:var(--pxaf-y,45%)!important;width:5px!important;height:5px!important;border-radius:50%!important;background:#f5dc87!important;box-shadow:0 0 8px #fff0b7!important;animation:pxaf-pollen-drift 4s ease-in-out infinite alternate!important}
+.pxaf-hummingbird .pxaf-pollen i:nth-child(1){--pxaf-x:23%;--pxaf-y:50%}.pxaf-hummingbird .pxaf-pollen i:nth-child(2){--pxaf-x:65%;--pxaf-y:28%;animation-delay:-1s!important}.pxaf-hummingbird .pxaf-pollen i:nth-child(3){--pxaf-x:80%;--pxaf-y:65%;animation-delay:-2s!important}.pxaf-hummingbird .pxaf-pollen i:nth-child(4){--pxaf-x:47%;--pxaf-y:74%;animation-delay:-3s!important}
+@keyframes pxaf-humming-hover{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-10px) rotate(4deg)}}
+@keyframes pxaf-flight-path{0%,100%{transform:translateX(0) rotate(-8deg);opacity:.3}50%{transform:translateX(35px) rotate(8deg);opacity:1}}
+@keyframes pxaf-blossom-sway{0%{transform:rotate(-7deg)}100%{transform:rotate(7deg)}}
+@keyframes pxaf-pollen-drift{0%{transform:translate(0,0);opacity:.25}100%{transform:translate(13px,-17px);opacity:1}}
+
+/* SPRING 05 — RAINBOW FALLS: layered rainbow arc, waterfall ribbons and sparkling drops */
+.pxaf-rainbow{border:6px solid #8d88b2!important;border-radius:18px 55px!important;padding-top:112px!important;padding-bottom:76px!important;box-shadow:0 0 0 5px #c5b6df33,inset 0 0 28px #acd6df22,0 0 29px #c4aee544!important}
+.pxaf-rainbow:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #d8c18a!important;border-radius:9px 45px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-rainbow .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:47px!important;font-style:italic!important;color:#8b83ad!important}
+.pxaf-rainbow .pxaf-kicker,.pxaf-rainbow .pxaf-meta b,.pxaf-rainbow .pxaf-foot{color:#8985ad!important}
+.pxaf-rainbow .pxaf-header{border-bottom:1px solid #c9b6d9!important}
+.pxaf-rainbow .pxaf-copy{border-left:3px solid #a7cbb7!important;padding-left:21px!important}
+.pxaf-rainbow .pxaf-meta{border-top:1px solid #c9b6d9!important}
+.pxaf-rainbow .pxaf-arc{position:absolute!important;top:4px!important;left:50%!important;width:220px!important;height:125px!important;margin-left:-110px!important;border:11px solid transparent!important;border-top-color:#e79ca8!important;border-radius:50% 50% 0 0!important;filter:drop-shadow(0 0 8px #f8c3d6)!important;animation:pxaf-rainbow-shimmer 5s ease-in-out infinite!important}
+.pxaf-rainbow .pxaf-arc:before,.pxaf-rainbow .pxaf-arc:after{content:""!important;position:absolute!important;left:6px!important;right:6px!important;top:-4px!important;height:100%!important;border:8px solid transparent!important;border-top-color:#edcf86!important;border-radius:50% 50% 0 0!important}
+.pxaf-rainbow .pxaf-arc:after{left:21px!important;right:21px!important;top:4px!important;border-width:7px!important;border-top-color:#95c9b0!important}
+.pxaf-rainbow .pxaf-waterfall{position:absolute!important;left:10%!important;right:10%!important;bottom:0!important;height:48px!important;background:repeating-linear-gradient(105deg,transparent 0 13px,#9bd1e455 14px 17px,transparent 18px 28px)!important;animation:pxaf-waterfall-flow 2.6s linear infinite!important}
+.pxaf-rainbow .pxaf-drops{position:absolute!important;left:0!important;right:0!important;bottom:36px!important;height:90px!important}
+.pxaf-rainbow .pxaf-drops i{position:absolute!important;top:0!important;left:var(--pxaf-dx,10%)!important;color:#a9d8e4!important;font-size:18px!important;animation:pxaf-water-drop var(--pxaf-dtime,2.3s) ease-in var(--pxaf-ddelay,0s) infinite!important}
+.pxaf-rainbow .pxaf-drops i:nth-child(1){--pxaf-dx:17%;--pxaf-dtime:2s;--pxaf-ddelay:-.3s}.pxaf-rainbow .pxaf-drops i:nth-child(2){--pxaf-dx:41%;--pxaf-dtime:2.5s;--pxaf-ddelay:-1.4s}.pxaf-rainbow .pxaf-drops i:nth-child(3){--pxaf-dx:68%;--pxaf-dtime:2.2s;--pxaf-ddelay:-.8s}.pxaf-rainbow .pxaf-drops i:nth-child(4){--pxaf-dx:83%;--pxaf-dtime:2.7s;--pxaf-ddelay:-2s}
+@keyframes pxaf-rainbow-shimmer{0%,100%{filter:drop-shadow(0 0 5px #f8c3d6);opacity:.75}50%{filter:drop-shadow(0 0 17px #fff);opacity:1}}
+@keyframes pxaf-waterfall-flow{from{background-position:0 0}to{background-position:0 48px}}
+@keyframes pxaf-water-drop{0%{transform:translateY(-10px) scale(.7);opacity:0}20%{opacity:1}100%{transform:translateY(93px) scale(1.2);opacity:0}}
+
+/* SUMMER 01 — SOLSTICE: oversized sun disc and drifting glowing summer clouds */
+.pxaf-solstice{border:6px ridge #c28a4e!important;border-radius:50% 50% 12px 12px / 22% 22% 12px 12px!important;padding-top:143px!important;box-shadow:0 0 0 5px #edc36b33,inset 0 0 32px #f1bf6022,0 0 32px #f4c36c55!important}
+.pxaf-solstice:before{content:""!important;position:absolute!important;inset:10px!important;border:1px solid #e6c27d!important;border-radius:45% 45% 5px 5px / 18% 18% 5px 5px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-solstice .pxaf-sun{position:absolute!important;top:11px!important;left:50%!important;width:120px!important;height:120px!important;margin-left:-60px!important;border-radius:50%!important;background:radial-gradient(circle at 42% 36%,#fffbd0 0 8%,#ffe59a 30%,#f7bb60 65%,#e99446 100%)!important;box-shadow:0 0 22px #fff0ad,0 0 49px #ffd072,0 0 88px #f1ae5a99!important;animation:pxaf-sun-bloom 5s ease-in-out infinite!important}
+.pxaf-solstice .pxaf-sun:after{content:""!important;position:absolute!important;inset:-20px!important;border:2px solid #ffdb8a55!important;border-radius:50%!important;animation:pxaf-sun-halo 7s linear infinite!important}
+.pxaf-solstice .pxaf-clouds{top:75px!important}
+.pxaf-solstice .pxaf-clouds i{background:#fff3d2aa!important;box-shadow:0 0 20px #fff0bd,0 0 37px #f7ca7bbb!important}
+.pxaf-solstice .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:48px!important;font-style:italic!important;color:#b47a41!important}
+.pxaf-solstice .pxaf-kicker,.pxaf-solstice .pxaf-meta b,.pxaf-solstice .pxaf-foot{color:#b47a41!important}
+.pxaf-solstice .pxaf-header{border-bottom:1px solid #d6ae6e!important}
+.pxaf-solstice .pxaf-copy{border-left:3px solid #e1b86e!important;padding-left:21px!important}
+.pxaf-solstice .pxaf-meta{border-top:1px solid #d6ae6e!important}
+@keyframes pxaf-sun-bloom{0%,100%{transform:scale(.96);filter:brightness(.95)}50%{transform:scale(1.07);filter:brightness(1.3)}}
+@keyframes pxaf-sun-halo{from{transform:scale(.92);opacity:.7}to{transform:scale(1.18);opacity:0}}
+
+/* SUMMER 02 — PALM COVE: swaying palms, tropical sea and drifting beach clouds */
+.pxaf-palmcove{border:6px solid #4e8d86!important;border-radius:55px 8px 55px 8px!important;padding-top:80px!important;padding-bottom:87px!important;box-shadow:0 0 0 5px #80c5b733,inset 0 0 28px #71bba522,0 0 28px #76c9bd55!important}
+.pxaf-palmcove:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #dfc17c!important;border-radius:45px 2px 45px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-palmcove .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:48px!important;font-style:italic!important;color:#4d8f83!important}
+.pxaf-palmcove .pxaf-kicker,.pxaf-palmcove .pxaf-meta b,.pxaf-palmcove .pxaf-foot{color:#4e9185!important}
+.pxaf-palmcove .pxaf-header{border-bottom:1px solid #9dcbb4!important}
+.pxaf-palmcove .pxaf-copy{padding:20px 22px!important}
+.pxaf-palmcove .pxaf-meta{border-top:1px solid #9dcbb4!important}
+.pxaf-palmcove .pxaf-clouds{top:8px!important}
+.pxaf-palmcove .pxaf-clouds i{background:#fff!important;box-shadow:0 0 15px #fff,0 0 28px #bcefff!important}
+.pxaf-palmcove .pxaf-palm{position:absolute!important;left:10px!important;top:9px!important;font-size:72px!important;line-height:1!important;transform-origin:25% 100%!important;animation:pxaf-palm-sway 4.5s ease-in-out infinite alternate!important;filter:drop-shadow(0 0 9px #c7edcf)!important}
+.pxaf-palmcove .pxaf-sea{position:absolute!important;bottom:0!important;left:-10%!important;width:120%!important;height:74px!important;background:repeating-linear-gradient(180deg,transparent 0 9px,#73c4c0aa 10px 12px,transparent 13px 20px)!important;animation:pxaf-tropical-waves 3s ease-in-out infinite alternate!important}
+.pxaf-palmcove .pxaf-beachball{position:absolute!important;right:11%!important;bottom:25px!important;font-size:40px!important;animation:pxaf-ball-bob 3.4s ease-in-out infinite!important}
+@keyframes pxaf-palm-sway{0%{transform:rotate(-8deg)}100%{transform:rotate(8deg)}}
+@keyframes pxaf-tropical-waves{0%{transform:translateX(-15px);opacity:.55}100%{transform:translateX(15px);opacity:1}}
+@keyframes pxaf-ball-bob{0%,100%{transform:translateY(0) rotate(-12deg)}50%{transform:translateY(-15px) rotate(15deg)}}
+
+/* SUMMER 03 — FIREFLY NIGHT: floating fireflies and meteor streaks */
+.pxaf-fireflynight{border:5px double #4f7180!important;border-radius:18px 60px!important;padding-top:70px!important;padding-bottom:36px!important;box-shadow:0 0 0 5px #6b92a433,inset 0 0 32px #526f8c22,0 0 30px #7398b955!important}
+.pxaf-fireflynight:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #c5af78!important;border-radius:9px 50px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-fireflynight .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:48px!important;font-style:italic!important;color:#7894a4!important;text-shadow:0 0 15px #b6e4ee!important}
+.pxaf-fireflynight .pxaf-kicker,.pxaf-fireflynight .pxaf-meta b,.pxaf-fireflynight .pxaf-foot{color:#86a7a5!important}
+.pxaf-fireflynight .pxaf-header{border-bottom:1px solid #7799a5!important}
+.pxaf-fireflynight .pxaf-copy{border-left:3px solid #6e9a91!important;padding-left:21px!important}
+.pxaf-fireflynight .pxaf-meta{border-top:1px solid #7799a5!important}
+.pxaf-fireflynight .pxaf-fireflies{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-fireflynight .pxaf-fireflies i{position:absolute!important;left:var(--pxaf-fx,10%)!important;top:var(--pxaf-fy,30%)!important;width:7px!important;height:7px!important;border-radius:50%!important;background:#fff0a6!important;box-shadow:0 0 9px #fff5b7,0 0 21px #8effc2!important;animation:pxaf-firefly-dance var(--pxaf-ftime,4s) ease-in-out var(--pxaf-fdelay,0s) infinite alternate!important}
+.pxaf-fireflynight .pxaf-fireflies i:nth-child(1){--pxaf-fx:9%;--pxaf-fy:30%;--pxaf-ftime:4s;--pxaf-fdelay:-1s}.pxaf-fireflynight .pxaf-fireflies i:nth-child(2){--pxaf-fx:25%;--pxaf-fy:70%;--pxaf-ftime:5s;--pxaf-fdelay:-3s}.pxaf-fireflynight .pxaf-fireflies i:nth-child(3){--pxaf-fx:58%;--pxaf-fy:25%;--pxaf-ftime:3.5s;--pxaf-fdelay:-2s}.pxaf-fireflynight .pxaf-fireflies i:nth-child(4){--pxaf-fx:83%;--pxaf-fy:63%;--pxaf-ftime:4.6s;--pxaf-fdelay:-1.5s}.pxaf-fireflynight .pxaf-fireflies i:nth-child(5){--pxaf-fx:72%;--pxaf-fy:82%;--pxaf-ftime:5.2s;--pxaf-fdelay:-4s}
+.pxaf-fireflynight .pxaf-meteor{position:absolute!important;top:18px!important;right:17%!important;width:90px!important;height:2px!important;background:linear-gradient(90deg,transparent,#fff8c8,#fff)!important;transform:rotate(-28deg)!important;filter:drop-shadow(0 0 6px #fff)!important;animation:pxaf-meteor-shoot 7s ease-in-out infinite!important}
+@keyframes pxaf-firefly-dance{0%{transform:translate(0,0) scale(.6);opacity:.18}50%{opacity:1}100%{transform:translate(14px,-23px) scale(1.2);opacity:.5}}
+@keyframes pxaf-meteor-shoot{0%,16%,100%{transform:translate(60px,-25px) rotate(-28deg);opacity:0}22%{opacity:1}38%{transform:translate(-100px,35px) rotate(-28deg);opacity:0}}
+
+/* SUMMER 04 — SAIL AWAY: bobbing sailboat and animated rolling ocean */
+.pxaf-sailaway{border:6px double #568c9c!important;border-radius:50px 50px 10px 10px!important;padding-top:92px!important;padding-bottom:91px!important;box-shadow:0 0 0 5px #8cc5d033,inset 0 0 27px #a2d9e622,0 0 28px #9dd7e655!important}
+.pxaf-sailaway:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #d7bd7d!important;border-radius:40px 40px 2px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-sailaway .pxaf-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:46px!important;font-style:italic!important;color:#568d9b!important}
+.pxaf-sailaway .pxaf-kicker,.pxaf-sailaway .pxaf-meta b,.pxaf-sailaway .pxaf-foot{color:#5d94a1!important}
+.pxaf-sailaway .pxaf-header{border-bottom:1px solid #8fc4cc!important}
+.pxaf-sailaway .pxaf-copy{padding:20px 22px!important}
+.pxaf-sailaway .pxaf-meta{border-top:1px solid #8fc4cc!important}
+.pxaf-sailaway .pxaf-clouds{top:6px!important}
+.pxaf-sailaway .pxaf-clouds i{background:#fff!important;box-shadow:0 0 15px #fff,0 0 26px #c4efff!important}
+.pxaf-sailaway .pxaf-sail{position:absolute!important;left:50%!important;bottom:31px!important;margin-left:-37px!important;font-size:66px!important;line-height:1!important;z-index:4!important;animation:pxaf-sail-bob 3.4s ease-in-out infinite!important;filter:drop-shadow(0 0 8px #fff9)!important}
+.pxaf-sailaway .pxaf-waves{position:absolute!important;bottom:0!important;left:-8%!important;width:116%!important;height:62px!important;background:repeating-linear-gradient(180deg,transparent 0 8px,#5ca5b6aa 9px 12px,transparent 13px 19px)!important;animation:pxaf-sail-waves 2.8s linear infinite!important}
+.pxaf-sailaway .pxaf-spray{position:absolute!important;bottom:44px!important;left:14%!important;color:#d6f5ff!important;font-size:23px!important;animation:pxaf-sea-spray 2.2s ease-in-out infinite!important}
+@keyframes pxaf-sail-bob{0%,100%{transform:translateY(1px) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}}
+@keyframes pxaf-sail-waves{from{background-position:0 0}to{background-position:0 38px}}
+@keyframes pxaf-sea-spray{0%,100%{transform:translateY(0) scale(.7);opacity:.25}50%{transform:translateY(-16px) scale(1.2);opacity:1}}
+
+/* SUMMER 05 — FESTIVAL LIGHTS: bunting, fireworks and confetti bursts */
+.pxaf-festival{border:6px ridge #bd8351!important;border-radius:12px 48px 12px 48px!important;padding-top:79px!important;padding-bottom:34px!important;box-shadow:0 0 0 5px #e5b77333,inset 0 0 28px #ffc66c22,0 0 30px #f0c77b55!important}
+.pxaf-festival:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #dbbd7a!important;border-radius:4px 38px 4px 38px!important;pointer-events:none!important;z-index:2!important}
+.pxaf-festival .pxaf-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:48px!important;font-style:italic!important;color:#bd7950!important}
+.pxaf-festival .pxaf-kicker,.pxaf-festival .pxaf-meta b,.pxaf-festival .pxaf-foot{color:#b8784e!important}
+.pxaf-festival .pxaf-header{border-bottom:1px solid #d8af75!important}
+.pxaf-festival .pxaf-copy{border-left:3px solid #d29a64!important;padding-left:21px!important}
+.pxaf-festival .pxaf-meta{border-top:1px solid #d8af75!important}
+.pxaf-festival .pxaf-bunting{position:absolute!important;top:0!important;left:5%!important;right:5%!important;height:53px!important;border-top:2px solid #9a7861!important;border-radius:50%!important;display:flex!important;justify-content:space-around!important}
+.pxaf-festival .pxaf-bunting i{display:block!important;width:0!important;height:0!important;margin-top:12px!important;border-left:12px solid transparent!important;border-right:12px solid transparent!important;border-top:27px solid #dc8d79!important;animation:pxaf-bunting-sway 2.7s ease-in-out infinite alternate!important}
+.pxaf-festival .pxaf-bunting i:nth-child(2){border-top-color:#e6c36c!important;animation-delay:-.6s!important}.pxaf-festival .pxaf-bunting i:nth-child(3){border-top-color:#7eb4a0!important;animation-delay:-1.2s!important}.pxaf-festival .pxaf-bunting i:nth-child(4){border-top-color:#849fc4!important;animation-delay:-1.8s!important}.pxaf-festival .pxaf-bunting i:nth-child(5){border-top-color:#c58eaf!important;animation-delay:-2.2s!important}
+.pxaf-festival .pxaf-fireworks{position:absolute!important;inset:0!important;z-index:3!important}
+.pxaf-festival .pxaf-fireworks i{position:absolute!important;left:var(--pxaf-fwx,20%)!important;top:var(--pxaf-fwy,24%)!important;width:7px!important;height:7px!important;border-radius:50%!important;background:var(--pxaf-fwc,#ffe08a)!important;box-shadow:0 0 8px var(--pxaf-fwc,#ffe08a),0 0 18px var(--pxaf-fwc,#ffe08a)!important;animation:pxaf-firework-burst var(--pxaf-fwtime,3.5s) ease-out var(--pxaf-fwdelay,0s) infinite!important}
+.pxaf-festival .pxaf-fireworks i:nth-child(1){--pxaf-fwx:18%;--pxaf-fwy:26%;--pxaf-fwc:#ffdc80;--pxaf-fwtime:3.8s;--pxaf-fwdelay:-1s}
+.pxaf-festival .pxaf-fireworks i:nth-child(2){--pxaf-fwx:76%;--pxaf-fwy:18%;--pxaf-fwc:#ff9db0;--pxaf-fwtime:4.4s;--pxaf-fwdelay:-2.8s}
+.pxaf-festival .pxaf-fireworks i:nth-child(3){--pxaf-fwx:55%;--pxaf-fwy:45%;--pxaf-fwc:#8ed7d0;--pxaf-fwtime:3.5s;--pxaf-fwdelay:-1.7s}
+.pxaf-festival .pxaf-fireworks i:nth-child(4){--pxaf-fwx:88%;--pxaf-fwy:50%;--pxaf-fwc:#b5a4ef;--pxaf-fwtime:4.8s;--pxaf-fwdelay:-3.5s}
+@keyframes pxaf-bunting-sway{0%{transform:rotate(-8deg)}100%{transform:rotate(8deg)}}
+@keyframes pxaf-firework-burst{0%,20%{transform:scale(.1);opacity:0;box-shadow:0 0 0 transparent}35%{transform:scale(1);opacity:1;box-shadow:0 0 8px var(--pxaf-fwc),0 0 18px var(--pxaf-fwc),18px 0 0 -2px var(--pxaf-fwc),-18px 0 0 -2px var(--pxaf-fwc),0 18px 0 -2px var(--pxaf-fwc),0 -18px 0 -2px var(--pxaf-fwc),13px 13px 0 -2px var(--pxaf-fwc),-13px -13px 0 -2px var(--pxaf-fwc)}75%{transform:scale(1.8);opacity:0}100%{opacity:0}}
+
+/* RESPONSIVE & ACCESSIBILITY */
+@media screen and (max-width:560px){
+ .pxaf-table{max-width:96%!important;padding:34px 18px 29px!important}
+ .pxaf-table .pxaf-title{font-size:32px!important;letter-spacing:1px!important}
+ .pxaf-table .pxaf-meta{grid-template-columns:1fr!important}
+ .pxaf-lantern,.pxaf-pumpkinglow{padding-top:106px!important}
+ .pxaf-hearthside{padding-left:20px!important;padding-right:20px!important}
+ .pxaf-hearthside .pxaf-fireplace{width:150px!important}
+ .pxaf-sleighbells{padding-top:78px!important}
+ .pxaf-penguin{padding-bottom:70px!important}
+ .pxaf-ornament{padding-top:91px!important}
+ .pxaf-solstice{padding-top:125px!important}
+ .pxaf-palmcove,.pxaf-sailaway{padding-bottom:78px!important}
+ .pxaf-rainbow{padding-bottom:68px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pxaf-table .pxaf-spark,.pxaf-table .pxaf-leaves i,.pxaf-table .pxaf-lamp,.pxaf-table .pxaf-lampglow,.pxaf-table .pxaf-rain i,.pxaf-table .pxaf-fog,.pxaf-table .pxaf-puddle,.pxaf-table .pxaf-mist,.pxaf-table .pxaf-birds,.pxaf-table .pxaf-pumpkin,.pxaf-table .pxaf-fireflies i,.pxaf-table .pxaf-aurora i,.pxaf-table .pxaf-snow i,.pxaf-table .pxaf-star,.pxaf-table .pxaf-fireplace,.pxaf-table .pxaf-fireplace i,.pxaf-table .pxaf-garland i,.pxaf-table .pxaf-walkers i,.pxaf-table .pxaf-snowbank,.pxaf-table .pxaf-baubles i,.pxaf-table .pxaf-tree-star,.pxaf-table .pxaf-petals i,.pxaf-table .pxaf-butterflies i,.pxaf-table .pxaf-flowers,.pxaf-table .pxaf-drizzle i,.pxaf-table .pxaf-sprout,.pxaf-table .pxaf-bird,.pxaf-table .pxaf-flight,.pxaf-table .pxaf-blossoms,.pxaf-table .pxaf-pollen i,.pxaf-table .pxaf-arc,.pxaf-table .pxaf-waterfall,.pxaf-table .pxaf-drops i,.pxaf-table .pxaf-sun,.pxaf-table .pxaf-clouds i,.pxaf-table .pxaf-palm,.pxaf-table .pxaf-sea,.pxaf-table .pxaf-beachball,.pxaf-table .pxaf-fireflies i,.pxaf-table .pxaf-meteor,.pxaf-table .pxaf-sail,.pxaf-table .pxaf-waves,.pxaf-table .pxaf-spray,.pxaf-table .pxaf-bunting i,.pxaf-table .pxaf-fireworks i{animation:none!important}
+}
