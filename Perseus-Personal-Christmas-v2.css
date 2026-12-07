@@ -3147,3 +3147,136 @@
 .pxu-sugar{border:4px outset #b98c9d!important;border-radius:35px 12px!important;box-shadow:0 0 0 4px #d8b66f22,0 0 26px #80617e33!important}.pxu-sugar:before{inset:8px!important;border:2px dotted #d8b66f!important;border-radius:27px 5px!important}.pxu-sugar .pxu-title{font-size:43px!important;color:#90617e!important}.pxu-sugar .pxu-head{background:linear-gradient(90deg,#80617e12,transparent,#a63d5012)!important}
 @media screen and (max-width:560px){.pxu-table{width:96%!important;padding:19px 16px 56px!important}.pxu-table .pxu-title{font-size:32px!important}.pxu-table .pxu-meta{grid-template-columns:1fr!important}.pxu-carousel{border-radius:50px 50px 15px 15px!important}.pxu-carousel .pxu-head{width:96%!important}}
 @media(prefers-reduced-motion:reduce){.pxu-table .pxu-flakes span,.pxu-table .pxu-lights span,.pxu-table .pxu-moon,.pxu-table .pxu-star,.pxu-table .pxu-title{animation:none!important}}
+
+
+
+/* PERSEUS PERSONAL CHRISTMAS — COLLECTION VIII / FIVE DISTINCT WORLDS */
+.pxaa-table,.pxaa-table *{box-sizing:border-box!important}
+.pxaa-table{display:block!important;position:relative!important;isolation:isolate!important;width:570px!important;max-width:96%!important;margin:42px auto!important;padding:38px 34px 27px!important;overflow:hidden!important;background:transparent!important;color:inherit!important;font:12px/1.95 'Palatino Linotype','Book Antiqua',Georgia,serif!important}
+.pxaa-table>.pxaa-decor{position:absolute!important;inset:0!important;z-index:0!important;overflow:hidden!important;pointer-events:none!important}
+.pxaa-table>.pxaa-header,.pxaa-table>.pxaa-copy,.pxaa-table>.pxaa-meta,.pxaa-table>.pxaa-foot{position:relative!important;z-index:2!important}
+.pxaa-table .pxaa-header{display:block!important;margin:0 auto 22px!important;padding:19px 18px 20px!important;text-align:center!important}
+.pxaa-table .pxaa-kicker{display:block!important;margin:0 0 9px!important;font:900 8px/1.5 Georgia,serif!important;letter-spacing:3px!important;text-transform:uppercase!important}
+.pxaa-table .pxaa-title{display:block!important;margin:0!important;padding:0!important;font-weight:500!important;line-height:1.16!important}
+.pxaa-table .pxaa-subtitle{display:block!important;margin:9px 0 0!important;font:italic 10px/1.5 Georgia,serif!important;letter-spacing:1.5px!important}
+.pxaa-table .pxaa-copy{display:block!important;margin:0!important;padding:20px 19px!important;background:transparent!important;color:inherit!important;font-size:12px!important;line-height:2!important;text-align:justify!important}
+.pxaa-table .pxaa-copy p{margin:0 0 15px!important;padding:0!important;background:transparent!important;color:inherit!important}
+.pxaa-table .pxaa-copy p:last-child{margin-bottom:0!important}
+.pxaa-table .pxaa-meta{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:24px 0 0!important;padding:13px 0 0!important}
+.pxaa-table .pxaa-meta span{display:block!important;min-width:0!important;padding:8px 9px!important;color:inherit!important;font-size:9px!important;line-height:1.55!important;text-align:center!important;overflow-wrap:anywhere!important}
+.pxaa-table .pxaa-meta b{display:block!important;margin:0 0 3px!important;font:900 7px/1.5 Georgia,serif!important;letter-spacing:1.8px!important;text-transform:uppercase!important}
+.pxaa-table .pxaa-foot{display:block!important;margin:19px 0 0!important;padding:10px 8px 0!important;font-size:8px!important;letter-spacing:2px!important;text-align:center!important;text-transform:uppercase!important}
+.pxaa-table .pxaa-symbol{display:inline-block!important;font-size:20px!important;line-height:1!important}
+
+/* 01 — CATHEDRAL: arco ojival, vitrales y luz que recorre el cristal */
+.pxaa-cathedral{border:7px double #9b7b48!important;border-radius:285px 285px 16px 16px / 112px 112px 16px 16px!important;padding:75px 35px 27px!important;box-shadow:0 0 0 4px #7b465022,inset 0 0 30px #b99b6322!important}
+.pxaa-cathedral:before{content:""!important;position:absolute!important;inset:10px!important;border:1px solid #b99b63!important;border-radius:270px 270px 9px 9px / 101px 101px 9px 9px!important;pointer-events:none!important;z-index:1!important}
+.pxaa-cathedral .pxaa-glass{position:absolute!important;top:0!important;left:13%!important;width:74%!important;height:132px!important;display:flex!important;gap:5px!important;justify-content:center!important;opacity:.8!important}
+.pxaa-cathedral .pxaa-glass i{display:block!important;flex:1!important;height:100%!important;border:1px solid #c9ab6b!important;border-radius:90px 90px 4px 4px!important;background:linear-gradient(180deg,#7899a866,#a7546255 52%,#d5b56b33)!important;box-shadow:inset 0 0 14px #fff5!important;animation:pxaa-glasslight 5s ease-in-out infinite!important}
+.pxaa-cathedral .pxaa-glass i:nth-child(2){animation-delay:1.2s!important;background:linear-gradient(180deg,#d5b56b66,#718d9d55 55%,#9a526244)!important}
+.pxaa-cathedral .pxaa-glass i:nth-child(3){animation-delay:2.4s!important}
+.pxaa-cathedral .pxaa-glass:after{content:""!important;position:absolute!important;inset:0!important;background:linear-gradient(110deg,transparent 20%,#fff8 46%,transparent 68%)!important;transform:translateX(-130%)!important;animation:pxaa-glass-sweep 7s ease-in-out infinite!important}
+.pxaa-cathedral .pxaa-header{padding-top:39px!important}
+.pxaa-cathedral .pxaa-kicker{color:#a88a53!important;letter-spacing:4px!important}
+.pxaa-cathedral .pxaa-title{color:#8f4754!important;font-family:'Times New Roman',Georgia,serif!important;font-size:39px!important;font-weight:700!important;letter-spacing:4px!important;text-transform:uppercase!important;text-shadow:0 2px #d9c596!important}
+.pxaa-cathedral .pxaa-subtitle{color:#8b795b!important;letter-spacing:3px!important;text-transform:uppercase!important}
+.pxaa-cathedral .pxaa-copy{border-top:1px solid #ae925d99!important;border-bottom:1px solid #ae925d99!important}
+.pxaa-cathedral .pxaa-meta{border-top:1px solid #ae925d99!important}
+.pxaa-cathedral .pxaa-meta span{border-right:1px solid #ae925d77!important}
+.pxaa-cathedral .pxaa-meta span:last-child{border:0!important}
+.pxaa-cathedral .pxaa-meta b,.pxaa-cathedral .pxaa-foot{color:#9a7950!important}
+@keyframes pxaa-glasslight{0%,100%{filter:brightness(.75) saturate(.8)}50%{filter:brightness(1.55) saturate(1.4)}}
+@keyframes pxaa-glass-sweep{0%,18%{transform:translateX(-130%);opacity:0}32%{opacity:.85}68%{transform:translateX(130%);opacity:.8}82%,100%{transform:translateX(130%);opacity:0}}
+
+/* 02 — POSTCARD: postal vintage, lomo lateral, matasellos giratorio y ruta punteada */
+.pxaa-postcard{border:2px dashed #a34c4c!important;border-left:16px solid #7a3d48!important;border-radius:3px 28px 3px 28px!important;padding:30px 31px 25px!important;box-shadow:7px 8px 0 #9b765022,0 0 0 5px #d0b98b33!important;transform:rotate(-.35deg)!important}
+.pxaa-postcard:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #c2a873!important;border-radius:1px 20px 1px 20px!important;pointer-events:none!important;z-index:1!important}
+.pxaa-postcard .pxaa-header{text-align:left!important;padding:16px 115px 18px 16px!important;border-bottom:1px solid #b88a7777!important}
+.pxaa-postcard .pxaa-kicker{color:#a34c4c!important;letter-spacing:2px!important}
+.pxaa-postcard .pxaa-title{color:#81434b!important;font-family:'Courier New',monospace!important;font-size:36px!important;font-weight:900!important;letter-spacing:-2px!important;text-transform:uppercase!important}
+.pxaa-postcard .pxaa-subtitle{color:#8c765f!important;letter-spacing:.5px!important}
+.pxaa-postcard .pxaa-stamp{position:absolute!important;right:28px!important;top:29px!important;width:76px!important;height:76px!important;display:flex!important;align-items:center!important;justify-content:center!important;border:3px double #a34c4c!important;border-radius:50%!important;color:#a34c4c!important;font:900 9px/1.3 'Courier New',monospace!important;letter-spacing:1px!important;text-align:center!important;transform:rotate(13deg)!important;animation:pxaa-stamp-wobble 4.8s ease-in-out infinite!important}
+.pxaa-postcard .pxaa-stamp:before,.pxaa-postcard .pxaa-stamp:after{content:""!important;position:absolute!important;inset:5px!important;border:1px dotted #a34c4c!important;border-radius:50%!important}
+.pxaa-postcard .pxaa-stamp:after{inset:33px -46px!important;border:0!important;border-top:2px dotted #a34c4c!important;border-radius:0!important;transform:rotate(-13deg)!important}
+.pxaa-postcard .pxaa-route{position:absolute!important;right:23px!important;top:112px!important;width:76px!important;height:35px!important;border-top:2px dashed #a34c4c!important;border-radius:50%!important;background:repeating-linear-gradient(90deg,transparent 0 7px,#a34c4c 7px 9px,transparent 9px 15px)!important;background-size:100% 2px!important;background-repeat:no-repeat!important;background-position:0 0!important;animation:pxaa-route-travel 4s linear infinite!important}
+.pxaa-postcard .pxaa-copy{padding:19px 16px!important;font-family:Georgia,serif!important}
+.pxaa-postcard .pxaa-meta{border-top:2px dashed #b88a77!important;border-bottom:1px solid #b88a7777!important}
+.pxaa-postcard .pxaa-meta span{border-right:1px dashed #b88a77!important}
+.pxaa-postcard .pxaa-meta span:last-child{border:0!important}
+.pxaa-postcard .pxaa-meta b,.pxaa-postcard .pxaa-foot{color:#934b50!important}
+@keyframes pxaa-stamp-wobble{0%,100%{transform:rotate(13deg) scale(1)}20%{transform:rotate(8deg) scale(1.04)}42%{transform:rotate(16deg) scale(.98)}66%{transform:rotate(11deg) scale(1.02)}}
+@keyframes pxaa-route-travel{0%{background-position:0 0;opacity:.45}50%{background-position:25px 0;opacity:1}100%{background-position:50px 0;opacity:.45}}
+
+/* 03 — ORRERY: medallón astronómico, anillos orbitales y giro continuo */
+.pxaa-orrery{border:5px double #718da7!important;border-radius:48% / 13%!important;padding:37px 45px 31px!important;box-shadow:0 0 0 5px #8fa8bd22,0 0 28px #6d91b533,inset 0 0 28px #6d91b522!important}
+.pxaa-orrery:before{content:""!important;position:absolute!important;inset:10px!important;border:1px solid #c7a96d!important;border-radius:47% / 12%!important;pointer-events:none!important;z-index:1!important}
+.pxaa-orrery .pxaa-solar{position:absolute!important;top:17px!important;left:50%!important;width:118px!important;height:118px!important;margin-left:-59px!important;border:1px solid #c6a96b88!important;border-radius:50%!important;animation:pxaa-orbit-spin 19s linear infinite!important}
+.pxaa-orrery .pxaa-solar:before{content:"✦"!important;position:absolute!important;top:-12px!important;left:51px!important;color:#d6b96f!important;font-size:21px!important;text-shadow:0 0 12px #fff2b8!important}
+.pxaa-orrery .pxaa-solar:after{content:"☾"!important;position:absolute!important;right:-10px!important;bottom:18px!important;color:#9ab7ce!important;font-size:21px!important;text-shadow:0 0 12px #a6d5f1!important}
+.pxaa-orrery .pxaa-header{margin-top:105px!important;padding:16px 8px 19px!important}
+.pxaa-orrery .pxaa-kicker{color:#829eb6!important;letter-spacing:4px!important}
+.pxaa-orrery .pxaa-title{color:#6f819e!important;font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:49px!important;font-style:italic!important;text-shadow:0 0 13px #9dbbd055!important}
+.pxaa-orrery .pxaa-subtitle{color:#b39660!important;letter-spacing:2px!important}
+.pxaa-orrery .pxaa-copy{border-top:1px solid #8fa8bd88!important;border-bottom:1px solid #8fa8bd88!important}
+.pxaa-orrery .pxaa-meta{gap:15px!important;border-bottom:1px solid #c7a96d77!important}
+.pxaa-orrery .pxaa-meta span{border-radius:50%!important;border:1px solid #8fa8bd88!important;padding:12px 6px!important;min-height:62px!important;display:flex!important;flex-direction:column!important;justify-content:center!important}
+.pxaa-orrery .pxaa-meta b,.pxaa-orrery .pxaa-foot{color:#829eb6!important}
+@keyframes pxaa-orbit-spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+/* 04 — EMBERKEEP: marco quebrado en puntas, placas de hierro y brasas ascendentes */
+.pxaa-emberkeep{border:0!important;padding:48px 42px 34px!important;box-shadow:inset 0 0 0 5px #803f36,inset 0 0 0 9px #c18b4d55,0 0 28px #aa563333!important}
+.pxaa-emberkeep:before{content:""!important;position:absolute!important;inset:0!important;border:7px solid #98613f!important;clip-path:polygon(0 0,35% 0,39% 3%,61% 3%,65% 0,100% 0,100% 33%,97% 39%,100% 45%,100% 100%,64% 100%,60% 97%,40% 97%,36% 100%,0 100%,0 62%,3% 57%,0 52%)!important;pointer-events:none!important;z-index:1!important}
+.pxaa-emberkeep:after{content:""!important;position:absolute!important;inset:14px!important;border:1px solid #c18b4d!important;clip-path:polygon(0 0,32% 0,37% 3%,63% 3%,68% 0,100% 0,100% 31%,97% 37%,100% 43%,100% 100%,67% 100%,62% 97%,38% 97%,33% 100%,0 100%,0 63%,3% 57%,0 51%)!important;pointer-events:none!important;z-index:1!important}
+.pxaa-emberkeep .pxaa-header{padding:18px 14px 23px!important;border-top:2px solid #a66a42!important;border-bottom:2px solid #a66a42!important}
+.pxaa-emberkeep .pxaa-kicker{color:#b47c4b!important;letter-spacing:5px!important}
+.pxaa-emberkeep .pxaa-title{color:#9c4d3c!important;font-family:'Old English Text MT','UnifrakturMaguntia',Georgia,serif!important;font-size:41px!important;font-weight:700!important;text-shadow:1px 2px #c8955b66!important}
+.pxaa-emberkeep .pxaa-subtitle{color:#b18562!important;text-transform:uppercase!important;letter-spacing:3px!important}
+.pxaa-emberkeep .pxaa-copy{padding:22px 18px!important;border-left:1px solid #a66a4277!important;border-right:1px solid #a66a4277!important}
+.pxaa-emberkeep .pxaa-meta{border-top:2px solid #a66a42!important}
+.pxaa-emberkeep .pxaa-meta span{border:1px solid #a66a4277!important;background:#a66a4208!important}
+.pxaa-emberkeep .pxaa-meta b,.pxaa-emberkeep .pxaa-foot{color:#ae7048!important}
+.pxaa-emberkeep .pxaa-embers{position:absolute!important;inset:0!important;z-index:1!important}
+.pxaa-emberkeep .pxaa-embers i{position:absolute!important;bottom:-16px!important;left:var(--pxaa-x,12%)!important;color:#df8d45!important;font-size:var(--pxaa-size,13px)!important;text-shadow:0 0 7px #f5b55b,0 0 16px #d85a2d!important;animation:pxaa-ember-rise var(--pxaa-speed,5s) ease-in var(--pxaa-delay,0s) infinite!important}
+.pxaa-emberkeep .pxaa-embers i:nth-child(1){--pxaa-x:9%;--pxaa-speed:5.8s;--pxaa-delay:-2s;--pxaa-size:12px}
+.pxaa-emberkeep .pxaa-embers i:nth-child(2){--pxaa-x:25%;--pxaa-speed:6.7s;--pxaa-delay:-4s;--pxaa-size:8px}
+.pxaa-emberkeep .pxaa-embers i:nth-child(3){--pxaa-x:44%;--pxaa-speed:5.2s;--pxaa-delay:-1s;--pxaa-size:15px}
+.pxaa-emberkeep .pxaa-embers i:nth-child(4){--pxaa-x:67%;--pxaa-speed:6.1s;--pxaa-delay:-3s;--pxaa-size:9px}
+.pxaa-emberkeep .pxaa-embers i:nth-child(5){--pxaa-x:87%;--pxaa-speed:5.5s;--pxaa-delay:-4.5s;--pxaa-size:14px}
+@keyframes pxaa-ember-rise{0%{transform:translate3d(0,0,0) scale(.5) rotate(0);opacity:0}18%{opacity:1}55%{transform:translate3d(24px,-230px,0) scale(1.15) rotate(90deg);opacity:.85}100%{transform:translate3d(-18px,-510px,0) scale(.1) rotate(210deg);opacity:0}}
+
+/* 05 — AURORA: marco de esquinas opuestas, cortinas boreales fluidas y estrellas */
+.pxaa-aurora{border:3px solid #668a8b!important;border-radius:8px 72px 8px 72px!important;padding:29px 34px 28px!important;box-shadow:0 0 0 5px #9c789122,0 0 26px #77aaa544,inset 0 0 22px #6d9e9522!important}
+.pxaa-aurora:before{content:""!important;position:absolute!important;inset:8px!important;border:1px dashed #b59a6c!important;border-radius:3px 64px 3px 64px!important;pointer-events:none!important;z-index:1!important}
+.pxaa-aurora .pxaa-curtain{position:absolute!important;top:-8px!important;left:-8%!important;width:116%!important;height:165px!important;display:flex!important;gap:8px!important;justify-content:center!important;opacity:.65!important;filter:blur(1px)!important}
+.pxaa-aurora .pxaa-curtain i{display:block!important;width:18%!important;height:100%!important;border-radius:0 0 65% 35%!important;background:linear-gradient(180deg,#8dc9ad00,#74b69c55 45%,#92b8cd22 78%,transparent)!important;transform-origin:top center!important;animation:pxaa-aurora-wave 6s ease-in-out infinite!important}
+.pxaa-aurora .pxaa-curtain i:nth-child(2){height:130px!important;animation-delay:-1.5s!important;background:linear-gradient(180deg,#b5a5d000,#a78bb655 45%,#8dc5b822 78%,transparent)!important}
+.pxaa-aurora .pxaa-curtain i:nth-child(3){height:150px!important;animation-delay:-3s!important}
+.pxaa-aurora .pxaa-curtain i:nth-child(4){height:120px!important;animation-delay:-4.5s!important;background:linear-gradient(180deg,#a9d4d000,#7fa9bf55 45%,#a3cfaa22 78%,transparent)!important}
+.pxaa-aurora .pxaa-twinkles{position:absolute!important;top:25px!important;right:30px!important;color:#e2d59d!important;font-size:19px!important;letter-spacing:15px!important;text-shadow:0 0 9px #fff,0 0 18px #a4d6c9!important;animation:pxaa-twinkle-drift 3.8s ease-in-out infinite!important}
+.pxaa-aurora .pxaa-header{padding:39px 15px 21px!important;border-bottom:1px solid #8aab9c88!important}
+.pxaa-aurora .pxaa-kicker{color:#7d9d91!important;letter-spacing:6px!important}
+.pxaa-aurora .pxaa-title{color:#6a918e!important;font-family:'Helvetica Neue',Arial,sans-serif!important;font-size:37px!important;font-weight:300!important;letter-spacing:7px!important;text-transform:uppercase!important;text-shadow:0 0 14px #8dc9ad66!important}
+.pxaa-aurora .pxaa-subtitle{color:#9b7b9d!important;font-style:normal!important;letter-spacing:3px!important;text-transform:uppercase!important}
+.pxaa-aurora .pxaa-copy{border-left:3px solid #82aaa088!important;padding:19px 20px!important}
+.pxaa-aurora .pxaa-meta{border-top:1px solid #82aaa088!important}
+.pxaa-aurora .pxaa-meta span{border-bottom:2px solid #82aaa0!important;padding-bottom:10px!important}
+.pxaa-aurora .pxaa-meta b,.pxaa-aurora .pxaa-foot{color:#789d91!important}
+@keyframes pxaa-aurora-wave{0%,100%{transform:skewX(-11deg) scaleY(.82);opacity:.45}50%{transform:skewX(13deg) scaleY(1.18);opacity:1}}
+@keyframes pxaa-twinkle-drift{0%,100%{opacity:.45;transform:translate3d(0,0,0) scale(.9)}50%{opacity:1;transform:translate3d(-12px,7px,0) scale(1.17)}}
+
+@media screen and (max-width:560px){
+ .pxaa-table{max-width:96%!important;padding:28px 19px 24px!important}
+ .pxaa-table .pxaa-title{font-size:31px!important;letter-spacing:1px!important}
+ .pxaa-table .pxaa-meta{grid-template-columns:1fr!important}
+ .pxaa-cathedral{padding-top:63px!important;border-radius:160px 160px 12px 12px / 75px 75px 12px 12px!important}
+ .pxaa-cathedral:before{border-radius:148px 148px 8px 8px / 67px 67px 8px 8px!important}
+ .pxaa-postcard .pxaa-header{padding-right:90px!important}
+ .pxaa-postcard .pxaa-stamp{right:12px!important;width:65px!important;height:65px!important}
+ .pxaa-orrery{border-radius:28px!important;padding-right:22px!important;padding-left:22px!important}
+ .pxaa-orrery:before{border-radius:20px!important}
+ .pxaa-emberkeep{padding:38px 24px 26px!important}
+ .pxaa-aurora{padding-right:23px!important;padding-left:23px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pxaa-table .pxaa-glass i,.pxaa-table .pxaa-glass:after,.pxaa-table .pxaa-stamp,.pxaa-table .pxaa-route,.pxaa-table .pxaa-solar,.pxaa-table .pxaa-embers i,.pxaa-table .pxaa-curtain i,.pxaa-table .pxaa-twinkles{animation:none!important}
+}
