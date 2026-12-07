@@ -2309,3 +2309,618 @@
     animation: none !important;
   }
 }
+
+
+/* =========================================================
+   PERSEUS PERSONAL CHRISTMAS — COLLECTION V / BLIZZARD
+   10 diseños ornamentales · nieve rápida con ráfagas de viento
+   Nuevas siluetas · luces · reflejos · sombras · fuentes festivas
+   Paleta fija · sin color de grupo · sin emblema Perseus
+========================================================= */
+
+.pxv-table,
+.pxv-table * { box-sizing: border-box !important; }
+
+.pxv-table {
+  --pxv-wine: #8f3547;
+  --pxv-pine: #365d49;
+  --pxv-champagne: #d0b477;
+  --pxv-frost: #b8d8e6;
+  --pxv-midnight: #4e5279;
+  --pxv-plum: #705779;
+  --pxv-ivory: #eee4d2;
+  display: block !important;
+  position: relative !important;
+  isolation: isolate !important;
+  width: 548px !important;
+  max-width: 95% !important;
+  margin: 38px auto !important;
+  padding: 27px !important;
+  overflow: hidden !important;
+  border: 3px solid var(--pxv-champagne) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif !important;
+  font-size: 12px !important;
+  line-height: 1.95 !important;
+  box-shadow: 0 0 16px #d0b47722, inset 0 0 22px #d0b4770b !important;
+}
+.pxv-table:before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 7px !important;
+  z-index: 0 !important;
+  border: 1px solid #d0b47777 !important;
+  pointer-events: none !important;
+}
+.pxv-table > *:not(.pxv-snow) {
+  position: relative !important;
+  z-index: 3 !important;
+}
+.pxv-table .pxv-snow {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 8 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+.pxv-table .pxv-snow span {
+  display: block !important;
+  position: absolute !important;
+  top: -42px !important;
+  left: var(--v-left, 8%) !important;
+  color: var(--pxv-frost) !important;
+  opacity: .66 !important;
+  font-size: var(--v-size, 12px) !important;
+  line-height: 1 !important;
+  text-shadow: 0 0 8px #ecfaffdd, 0 0 18px #b8d8e699 !important;
+  animation: pxv-gustfall var(--v-time, 7.5s) linear var(--v-delay, 0s) infinite, pxv-flakeglow 2.8s ease-in-out infinite !important;
+  will-change: transform, opacity !important;
+}
+.pxv-table .pxv-snow span:nth-child(1) { --v-left: 4%; --v-size: 13px; --v-time: 7.1s; --v-delay: -2s; --gust-x: 112px; --fall-x: 22px; }
+.pxv-table .pxv-snow span:nth-child(2) { --v-left: 14%; --v-size: 9px; --v-time: 6.2s; --v-delay: -5s; --gust-x: -94px; --fall-x: -17px; }
+.pxv-table .pxv-snow span:nth-child(3) { --v-left: 26%; --v-size: 16px; --v-time: 8.4s; --v-delay: -3s; --gust-x: 138px; --fall-x: 25px; }
+.pxv-table .pxv-snow span:nth-child(4) { --v-left: 37%; --v-size: 10px; --v-time: 6.8s; --v-delay: -7s; --gust-x: -116px; --fall-x: -20px; }
+.pxv-table .pxv-snow span:nth-child(5) { --v-left: 50%; --v-size: 14px; --v-time: 7.8s; --v-delay: -4s; --gust-x: 126px; --fall-x: 18px; }
+.pxv-table .pxv-snow span:nth-child(6) { --v-left: 63%; --v-size: 8px; --v-time: 6.4s; --v-delay: -1s; --gust-x: -132px; --fall-x: -15px; }
+.pxv-table .pxv-snow span:nth-child(7) { --v-left: 75%; --v-size: 15px; --v-time: 8.1s; --v-delay: -6s; --gust-x: 101px; --fall-x: 21px; }
+.pxv-table .pxv-snow span:nth-child(8) { --v-left: 88%; --v-size: 10px; --v-time: 6.9s; --v-delay: -2.7s; --gust-x: -125px; --fall-x: -19px; }
+.pxv-table .pxv-snow span:nth-child(9) { --v-left: 45%; --v-size: 7px; --v-time: 8.8s; --v-delay: -8s; --gust-x: 82px; --fall-x: 12px; }
+.pxv-table .pxv-snow span:nth-child(10) { --v-left: 96%; --v-size: 12px; --v-time: 7.4s; --v-delay: -4.8s; --gust-x: -102px; --fall-x: -16px; }
+
+@keyframes pxv-gustfall {
+  0% { transform: translate3d(0,-45px,0) rotate(0deg); opacity: 0; }
+  7% { opacity: .72; }
+  22% { transform: translate3d(var(--gust-x,100px),105px,0) rotate(115deg); opacity: .92; }
+  42% { transform: translate3d(calc(var(--gust-x,100px) + var(--fall-x,18px)),275px,0) rotate(205deg); opacity: .76; }
+  68% { transform: translate3d(calc(var(--gust-x,100px) + var(--fall-x,18px)),470px,0) rotate(285deg); opacity: .58; }
+  100% { transform: translate3d(calc(var(--gust-x,100px) + var(--fall-x,18px)),680px,0) rotate(370deg); opacity: 0; }
+}
+@keyframes pxv-flakeglow {
+  0%,100% { filter: brightness(.78); }
+  50% { filter: brightness(1.5); }
+}
+@keyframes pxv-borderglow {
+  0%,100% { box-shadow: 0 0 9px #d0b47722, inset 0 0 10px #d0b4770a; }
+  50% { box-shadow: 0 0 25px #d0b47777, inset 0 0 20px #d0b47722; }
+}
+@keyframes pxv-lamp {
+  0%,100% { opacity: .55; filter: brightness(.72); text-shadow: 0 0 4px currentColor; }
+  50% { opacity: 1; filter: brightness(1.7); text-shadow: 0 0 12px currentColor,0 0 20px currentColor; }
+}
+@keyframes pxv-sheen {
+  0% { transform: translateX(-180%) skewX(-18deg); opacity: 0; }
+  18% { opacity: .9; }
+  100% { transform: translateX(300%) skewX(-18deg); opacity: 0; }
+}
+@keyframes pxv-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes pxv-dangle {
+  0%,100% { transform: rotate(-9deg); }
+  50% { transform: rotate(9deg); }
+}
+@keyframes pxv-hover {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+@keyframes pxv-aurora {
+  0% { background-position: 0% 50%; filter: hue-rotate(0deg); }
+  50% { background-position: 100% 50%; filter: hue-rotate(22deg); }
+  100% { background-position: 0% 50%; filter: hue-rotate(0deg); }
+}
+@keyframes pxv-twinkle {
+  0%,100% { opacity: .42; transform: scale(.94); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+@keyframes pxv-candle {
+  0%,100% { transform: scaleY(1) rotate(-2deg); opacity: .75; }
+  50% { transform: scaleY(1.16) rotate(2deg); opacity: 1; }
+}
+
+.pxv-table .pxv-head {
+  display: flex !important;
+  align-items: center !important;
+  gap: 15px !important;
+  margin: 0 0 21px !important;
+  padding: 13px 12px 17px !important;
+}
+.pxv-table .pxv-emblem {
+  display: flex !important;
+  flex: 0 0 50px !important;
+  width: 50px !important;
+  height: 50px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--pxv-champagne) !important;
+  border-radius: 50% !important;
+  color: var(--pxv-champagne) !important;
+  font-size: 23px !important;
+  line-height: 1 !important;
+}
+.pxv-table .pxv-heading { display: block !important; flex: 1 1 auto !important; min-width: 0 !important; }
+.pxv-table .pxv-kicker {
+  display: block !important;
+  margin: 0 0 5px !important;
+  color: var(--pxv-champagne) !important;
+  font-family: 'Cinzel', 'Palatino Linotype', Georgia, serif !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+.pxv-table .pxv-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: 'URW Chancery L', 'Apple Chancery', 'Brush Script MT', 'Palatino Linotype', Georgia, serif !important;
+  font-size: 30px !important;
+  font-weight: 500 !important;
+  font-style: italic !important;
+  line-height: 1.13 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+.pxv-table .pxv-subtitle {
+  display: block !important;
+  margin: 6px 0 0 !important;
+  color: var(--pxv-champagne) !important;
+  font-family: 'Palatino Linotype', Georgia, serif !important;
+  font-size: 8px !important;
+  font-style: italic !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+.pxv-table .pxv-copy {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 19px 20px !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 12px !important;
+  line-height: 2 !important;
+  text-align: justify !important;
+}
+.pxv-table .pxv-copy p {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+}
+.pxv-table .pxv-copy p:last-child { margin-bottom: 0 !important; }
+.pxv-table .pxv-meta {
+  display: grid !important;
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+  gap: 9px !important;
+  width: 100% !important;
+  margin: 22px 0 0 !important;
+  padding: 0 !important;
+}
+.pxv-table .pxv-meta span {
+  display: block !important;
+  min-width: 0 !important;
+  padding: 9px 10px !important;
+  border-top: 1px solid var(--pxv-champagne) !important;
+  border-bottom: 1px solid var(--pxv-champagne) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 9px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+.pxv-table .pxv-meta b {
+  display: block !important;
+  margin: 0 0 4px !important;
+  color: var(--pxv-champagne) !important;
+  font-family: 'Cinzel', 'Palatino Linotype', Georgia, serif !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+.pxv-table .pxv-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 16px 0 0 !important;
+  padding-top: 11px !important;
+  border-top: 1px solid var(--pxv-champagne) !important;
+  color: var(--pxv-champagne) !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+.pxv-table .pxv-lights {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-around !important;
+  gap: 10px !important;
+  margin: 0 0 14px !important;
+  color: var(--pxv-red) !important;
+  font-size: 15px !important;
+  animation: pxv-lamp 2.4s ease-in-out infinite !important;
+}
+.pxv-table .pxv-lights span:nth-child(2n) { color: var(--pxv-green) !important; animation-delay: .45s !important; }
+.pxv-table .pxv-lights span:nth-child(3n) { color: var(--pxv-champagne) !important; animation-delay: .9s !important; }
+.pxv-table .pxv-sheen {
+  display: block !important;
+  position: relative !important;
+  height: 2px !important;
+  margin: 0 0 14px !important;
+  overflow: hidden !important;
+  background: #d0b47722 !important;
+}
+.pxv-table .pxv-sheen:after {
+  content: "" !important;
+  display: block !important;
+  width: 32% !important;
+  height: 100% !important;
+  background: linear-gradient(90deg,transparent,var(--pxv-champagne),transparent) !important;
+  animation: pxv-sheen 4.5s ease-in-out infinite !important;
+}
+.pxv-table .pxv-stars {
+  color: var(--pxv-champagne) !important;
+  text-align: center !important;
+  font-size: 16px !important;
+  letter-spacing: 10px !important;
+  animation: pxv-twinkle 3s ease-in-out infinite !important;
+}
+.pxv-table .pxv-orb {
+  display: flex !important;
+  position: relative !important;
+  width: 78px !important;
+  height: 78px !important;
+  flex: 0 0 78px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 2px solid var(--pxv-champagne) !important;
+  border-radius: 50% !important;
+  color: var(--pxv-red) !important;
+  animation: pxv-hover 4s ease-in-out infinite, pxv-borderglow 4s ease-in-out infinite !important;
+}
+.pxv-table .pxv-orb:before {
+  content: "" !important;
+  position: absolute !important;
+  inset: -9px !important;
+  border: 1px dashed var(--pxv-green) !important;
+  border-radius: 50% !important;
+  animation: pxv-orbit 18s linear infinite !important;
+}
+.pxv-table .pxv-candles {
+  display: block !important;
+  color: var(--pxv-gold) !important;
+  text-align: center !important;
+  font-size: 17px !important;
+  letter-spacing: 12px !important;
+}
+.pxv-table .pxv-garland {
+  display: block !important;
+  text-align: center !important;
+  color: var(--pxv-green) !important;
+  font-size: 18px !important;
+  letter-spacing: 8px !important;
+  animation: pxv-twinkle 3.6s ease-in-out infinite !important;
+}
+
+/* 01 — ROYAL NOEL: escudo barroco, doble cornisa y brillo */
+.pxv-royal {
+  padding: 14px !important;
+  border: 4px double var(--pxv-gold) !important;
+  border-radius: 85px 85px 15px 15px !important;
+  animation: pxv-borderglow 5s ease-in-out infinite !important;
+}
+.pxv-royal .pxv-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxv-red) !important;
+  border-radius: 68px 68px 8px 8px !important;
+}
+.pxv-royal .pxv-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 17px 8px 19px !important;
+  border-bottom: 3px double var(--pxv-gold) !important;
+}
+.pxv-royal .pxv-emblem {
+  width: 64px !important;
+  height: 64px !important;
+  flex-basis: 64px !important;
+  border: 2px double var(--pxv-red) !important;
+  color: var(--pxv-red) !important;
+  border-radius: 50% 50% 12px 12px !important;
+  animation: pxv-hover 4s ease-in-out infinite !important;
+}
+.pxv-royal .pxv-title { font-size: 32px !important; letter-spacing: 4px !important; }
+.pxv-royal .pxv-copy { padding: 22px 12px !important; }
+.pxv-royal .pxv-meta span { border-radius: 16px 16px 4px 4px !important; text-align: center !important; }
+
+/* 02 — CRYSTAL PALACE: paneles facetados y reflejo */
+.pxv-crystal {
+  padding: 22px !important;
+  border: 3px solid var(--pxv-frost) !important;
+  outline: 1px solid var(--pxv-gold) !important;
+  outline-offset: -8px !important;
+}
+.pxv-crystal .pxv-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 10px 8px 18px !important;
+  border-bottom: 1px solid var(--pxv-frost) !important;
+}
+.pxv-crystal .pxv-emblem {
+  border-radius: 9px !important;
+  border-color: var(--pxv-frost) !important;
+  color: var(--pxv-frost) !important;
+  transform: rotate(45deg) scale(.86) !important;
+  animation: pxv-hover 3.5s ease-in-out infinite !important;
+}
+.pxv-crystal .pxv-title { font-size: 31px !important; letter-spacing: 4px !important; }
+.pxv-crystal .pxv-copy {
+  padding: 20px 15px !important;
+  border-left: 1px solid var(--pxv-frost) !important;
+  border-right: 1px solid var(--pxv-frost) !important;
+}
+.pxv-crystal .pxv-meta span { border-color: var(--pxv-frost) !important; }
+
+/* 03 — HOLIDAY LIGHTS: guirnalda superior y luz parpadeante */
+.pxv-lightsbox {
+  padding: 20px !important;
+  border: 4px solid var(--pxv-green) !important;
+  border-radius: 12px 45px 12px 45px !important;
+}
+.pxv-lightsbox .pxv-head {
+  justify-content: space-between !important;
+  padding: 13px 7px 17px !important;
+  border-bottom: 1px solid var(--pxv-green) !important;
+}
+.pxv-lightsbox .pxv-emblem {
+  order: 2 !important;
+  border-color: var(--pxv-red) !important;
+  color: var(--pxv-red) !important;
+  border-radius: 8px !important;
+}
+.pxv-lightsbox .pxv-heading { order: 1 !important; }
+.pxv-lightsbox .pxv-copy {
+  border-left: 2px solid var(--pxv-green) !important;
+  padding: 19px 15px !important;
+}
+.pxv-lightsbox .pxv-meta span { border-color: var(--pxv-green) !important; }
+
+/* 04 — WINTER ROSE: pétalos, óvalo y sello */
+.pxv-rose {
+  padding: 20px !important;
+  border: 4px double var(--pxv-red) !important;
+  border-radius: 65px 12px 65px 12px !important;
+}
+.pxv-rose .pxv-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 12px 10px 18px !important;
+}
+.pxv-rose .pxv-emblem {
+  width: 68px !important;
+  height: 68px !important;
+  flex-basis: 68px !important;
+  border: 1px double var(--pxv-red) !important;
+  color: var(--pxv-red) !important;
+  border-radius: 50% 50% 45% 5px !important;
+  animation: pxv-dangle 4s ease-in-out infinite !important;
+}
+.pxv-rose .pxv-title { font-size: 31px !important; }
+.pxv-rose .pxv-copy { padding: 21px 14px !important; }
+.pxv-rose .pxv-meta span { border-color: var(--pxv-red) !important; border-radius: 12px !important; }
+
+/* 05 — MIDNIGHT CAROL: marco diagonal y estrella fugaz */
+.pxv-carol {
+  padding: 25px !important;
+  border-width: 4px 1px 4px 4px !important;
+  border-radius: 5px 65px 5px 65px !important;
+}
+.pxv-carol .pxv-head {
+  border-bottom: 1px solid var(--pxv-plum) !important;
+  padding: 12px 7px 17px !important;
+}
+.pxv-carol .pxv-emblem {
+  border-color: var(--pxv-plum) !important;
+  color: var(--pxv-plum) !important;
+  box-shadow: 0 0 17px #70577966 !important;
+}
+.pxv-carol .pxv-title { font-size: 28px !important; }
+.pxv-carol .pxv-copy {
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 20px 12px !important;
+}
+.pxv-carol .pxv-copy:after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 30% !important;
+  height: 100% !important;
+  background: linear-gradient(90deg,transparent,#d0b47722,transparent) !important;
+  animation: pxv-sheen 6s ease-in-out infinite !important;
+  pointer-events: none !important;
+}
+.pxv-carol .pxv-meta span { border-color: var(--pxv-plum) !important; }
+
+/* 06 — GINGERBREAD HOUSE: casita dulce con marco festoneado */
+.pxv-gingerhouse {
+  padding: 17px !important;
+  border: 4px solid var(--pxv-red) !important;
+  border-radius: 28px !important;
+}
+.pxv-gingerhouse .pxv-inner {
+  padding: 18px !important;
+  border: 1px dashed var(--pxv-gold) !important;
+  border-radius: 20px !important;
+}
+.pxv-gingerhouse .pxv-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 9px 9px 18px !important;
+}
+.pxv-gingerhouse .pxv-emblem {
+  border-radius: 12px !important;
+  border-color: var(--pxv-red) !important;
+  color: var(--pxv-red) !important;
+}
+.pxv-gingerhouse .pxv-title { font-size: 30px !important; }
+.pxv-gingerhouse .pxv-copy { padding: 20px 13px !important; }
+.pxv-gingerhouse .pxv-meta span { border: 1px dashed var(--pxv-gold) !important; border-radius: 10px !important; }
+
+/* 07 — EVERGREEN GALLERY: corona vegetal y marcos concéntricos */
+.pxv-gallery {
+  padding: 13px !important;
+  border: 5px double var(--pxv-green) !important;
+  outline: 1px solid var(--pxv-gold) !important;
+  outline-offset: -8px !important;
+}
+.pxv-gallery .pxv-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxv-green) !important;
+}
+.pxv-gallery .pxv-garland {
+  font-size: 21px !important;
+  letter-spacing: 9px !important;
+}
+.pxv-gallery .pxv-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 10px 8px 18px !important;
+  border-bottom: 1px solid var(--pxv-green) !important;
+}
+.pxv-gallery .pxv-emblem {
+  border-color: var(--pxv-green) !important;
+  color: var(--pxv-green) !important;
+}
+.pxv-gallery .pxv-title { font-size: 30px !important; letter-spacing: 3px !important; }
+.pxv-gallery .pxv-copy { padding: 21px 13px !important; }
+.pxv-gallery .pxv-meta span { border-color: var(--pxv-green) !important; }
+
+/* 08 — CHAMPAGNE CLOCK: reloj, sello y reflejo */
+.pxv-clockwork {
+  padding: 23px !important;
+  border: 3px double var(--pxv-gold) !important;
+  border-radius: 8px 55px 8px 55px !important;
+  animation: pxv-borderglow 5s ease-in-out infinite !important;
+}
+.pxv-clockwork .pxv-head {
+  align-items: flex-end !important;
+  border-bottom: 3px double var(--pxv-gold) !important;
+  padding: 10px 5px 17px !important;
+}
+.pxv-clockwork .pxv-emblem {
+  order: -1 !important;
+  border: 2px double var(--pxv-gold) !important;
+  color: var(--pxv-red) !important;
+  width: 65px !important;
+  height: 65px !important;
+  flex-basis: 65px !important;
+  animation: pxv-orbit 24s linear infinite !important;
+}
+.pxv-clockwork .pxv-title { font-size: 28px !important; }
+.pxv-clockwork .pxv-copy { padding: 21px 10px !important; }
+.pxv-clockwork .pxv-meta { grid-template-columns: 1fr !important; gap: 0 !important; }
+.pxv-clockwork .pxv-meta span { display: grid !important; grid-template-columns: 112px minmax(0,1fr) !important; border-bottom: 0 !important; }
+
+/* 09 — ORNAMENT GLOW: esferas colgantes y brillo */
+.pxv-baubles {
+  padding: 25px !important;
+  border: 4px double var(--pxv-red) !important;
+  border-radius: 35px !important;
+}
+.pxv-baubles .pxv-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 12px 9px 19px !important;
+  border-bottom: 1px solid var(--pxv-red) !important;
+}
+.pxv-baubles .pxv-emblem {
+  border-color: var(--pxv-red) !important;
+  color: var(--pxv-red) !important;
+  animation: pxv-dangle 3.6s ease-in-out infinite !important;
+}
+.pxv-baubles .pxv-lights { margin-bottom: 18px !important; }
+.pxv-baubles .pxv-title { font-size: 31px !important; letter-spacing: 4px !important; }
+.pxv-baubles .pxv-copy { padding: 20px 12px !important; }
+.pxv-baubles .pxv-meta span { border-radius: 18px 18px 5px 5px !important; }
+
+/* 10 — CHRISTMAS EXPRESS: billete de tren con perforaciones */
+.pxv-express {
+  padding: 0 23px 23px !important;
+  border: 3px solid var(--pxv-gold) !important;
+  border-radius: 12px !important;
+}
+.pxv-express .pxv-ticket {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 0 -23px 18px !important;
+  padding: 14px 23px !important;
+  border-bottom: 2px dashed var(--pxv-red) !important;
+  background: repeating-linear-gradient(135deg,transparent 0 15px,#963f5010 15px 30px) !important;
+  color: var(--pxv-red) !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 8px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+}
+.pxv-express .pxv-head { padding: 12px 4px 17px !important; border-bottom: 1px solid var(--pxv-gold) !important; }
+.pxv-express .pxv-emblem { border-radius: 9px !important; border-color: var(--pxv-red) !important; color: var(--pxv-red) !important; }
+.pxv-express .pxv-title { font-size: 28px !important; }
+.pxv-express .pxv-copy { padding: 20px 5px !important; }
+.pxv-express .pxv-meta span { border-style: dashed !important; }
+
+@media screen and (max-width: 540px) {
+  .pxv-table { width: 95% !important; padding: 16px !important; }
+  .pxv-table .pxv-meta { grid-template-columns: 1fr !important; }
+  .pxv-royal { border-radius: 60px 60px 10px 10px !important; }
+  .pxv-royal .pxv-inner { border-radius: 45px 45px 6px 6px !important; }
+  .pxv-ballroom { border-radius: 78px 78px 9px 9px !important; }
+  .pxv-ballroom .pxv-inner { border-radius: 64px 64px 5px 5px !important; }
+  .pxv-express .pxv-ticket { margin-left: -16px !important; margin-right: -16px !important; padding-left: 16px !important; padding-right: 16px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pxv-table .pxv-snow span,
+  .pxv-table .pxv-emblem,
+  .pxv-table .pxv-orb,
+  .pxv-table .pxv-lights,
+  .pxv-table .pxv-stars,
+  .pxv-table .pxv-garland {
+    animation: none !important;
+  }
+}
