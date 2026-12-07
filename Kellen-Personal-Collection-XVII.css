@@ -67,7 +67,7 @@
 /* 03 BASEBALL — stitching on the ball and stadium floodlights */
 .pxak-baseball{padding-top:139px!important;border:4px double var(--pxak-accent)!important;border-radius:5px!important}
 .pxak-baseball .pxak-stadium{top:12px!important;left:50%!important;width:210px!important;height:105px!important;margin-left:-105px!important;border-bottom:2px solid var(--pxak-accent)!important;border-radius:50% 50% 0 0!important}
-.pxak-baseball .pxak-lampbar{top:13px!important;left:50%!important;width:190px!important;height:20px!important;margin-left:-95px!important;display:flex!important;justify-content:space-between!important}
+.pxak-table.pxak-baseball .pxak-lampbar{top:13px!important;left:50%!important;width:190px!important;height:20px!important;margin-left:-95px!important;display:flex!important;justify-content:space-between!important}
 .pxak-baseball .pxak-lampbar i{position:relative!important;width:10px!important;height:10px!important;border-radius:50%!important;background:#fff4bd!important;box-shadow:0 0 7px 3px #fff1a0,0 0 20px 7px #fff1a055!important;animation:pxak-stadium-lights 2.5s ease-in-out infinite!important}
 .pxak-baseball .pxak-lampbar i:nth-child(2){animation-delay:.4s!important}.pxak-baseball .pxak-lampbar i:nth-child(3){animation-delay:.8s!important}.pxak-baseball .pxak-lampbar i:nth-child(4){animation-delay:1.2s!important}.pxak-baseball .pxak-lampbar i:nth-child(5){animation-delay:1.6s!important}
 .pxak-baseball .pxak-ball{top:35px!important;left:50%!important;width:67px!important;height:67px!important;margin-left:-33px!important;border:2px solid #c8c8c8!important;border-radius:50%!important;background:radial-gradient(circle at 32% 28%,#fff 0 12%,#ececec 48%,#c5c5c5 100%)!important;box-shadow:0 5px 12px #00000035!important;animation:pxak-ball-toss 3s ease-in-out infinite!important}
@@ -184,10 +184,6 @@
  .pxak-table .pxak-title{font-size:32px!important}
  .pxak-table .pxak-meta{grid-template-columns:1fr!important}
  .pxak-pitlane,.pxak-bmx,.pxak-baseball,.pxak-surf,.pxak-skate,.pxak-moto,.pxak-filmset,.pxak-study,.pxak-nightdrive,.pxak-turntable{padding-top:119px!important}
- .pxak-pitlane .pxak-car{transform:scale(.82)!important}
- .pxak-bmx .pxak-bike{transform:scale(.82)!important}
- .pxak-baseball .pxak-stadium{transform:scale(.82)!important}
- .pxak-turntable .pxak-player{transform:scale(.82)!important}
 }
 @media(prefers-reduced-motion:reduce){
  .pxak-table .pxak-car,.pxak-table .pxak-wheel,.pxak-table .pxak-headlight,.pxak-table .pxak-bike,.pxak-table .pxak-lampbar i,.pxak-table .pxak-ball,.pxak-table .pxak-sun,.pxak-table .pxak-board,.pxak-table .pxak-wave,.pxak-table .pxak-deck,.pxak-table .pxak-spotlight,.pxak-table .pxak-helmet,.pxak-table .pxak-lamp,.pxak-table .pxak-slate,.pxak-table .pxak-rec,.pxak-table .pxak-lamphood:after,.pxak-table .pxak-page,.pxak-table .pxak-city:before,.pxak-table .pxak-traffic i,.pxak-table .pxak-headlights,.pxak-table .pxak-vinyl,.pxak-table .pxak-arm,.pxak-table .pxak-led{animation:none!important}
