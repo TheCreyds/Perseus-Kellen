@@ -1775,8 +1775,8 @@
   9% { opacity: .72; }
   28% { transform: translate3d(var(--wind-x,80px),135px,0) rotate(115deg); opacity: .9; }
   48% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px)),285px,0) rotate(190deg); opacity: .7; }
-  72% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px) * 1.5),445px,0) rotate(255deg); opacity: .58; }
-  100% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px) * 2),650px,0) rotate(340deg); opacity: 0; }
+  72% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px)),445px,0) rotate(255deg); opacity: .58; }
+  100% { transform: translate3d(calc(var(--wind-x,80px) + var(--drift-x,15px)),650px,0) rotate(340deg); opacity: 0; }
 }
 @keyframes pxw-snowpulse {
   0%,100% { filter: brightness(.8); }
