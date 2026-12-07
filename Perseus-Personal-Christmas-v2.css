@@ -3854,3 +3854,10 @@
 @media(prefers-reduced-motion:reduce){
  .pxad-table .pxad-sun,.pxad-table .pxad-moon,.pxad-table .pxad-stars,.pxad-table .pxad-clouds i,.pxad-table .pxad-rain i,.pxad-table .pxad-puddle,.pxad-table .pxad-bolt,.pxad-table:after,.pxad-table .pxad-hailstones i,.pxad-table .pxad-dunes,.pxad-table .pxad-dust,.pxad-table .pxad-ribbons i,.pxad-table .pxad-road:after,.pxad-table .pxad-beam,.pxad-table .pxad-sea,.pxad-table .pxad-train,.pxad-table .pxad-mist,.pxad-table .pxad-birds{animation:none!important}
 }
+
+
+/* THUNDER FLASH LAYER FIX — light the card surface without covering the bolt */
+.pxad-thunder{animation:pxad-card-surface-flash 9s steps(1,end) infinite!important}
+.pxad-thunder:after{display:none!important;animation:none!important}
+.pxad-thunder .pxad-bolt{z-index:3!important}
+@keyframes pxad-card-surface-flash{0%,68%,72%,100%{background-color:transparent!important}69%{background-color:#e5f2ffb8!important}70%{background-color:#d8eaff12!important}71%{background-color:#e5f2ff8c!important}}
