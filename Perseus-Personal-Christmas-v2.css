@@ -3861,3 +3861,7 @@
 .pxad-thunder:after{display:none!important;animation:none!important}
 .pxad-thunder .pxad-bolt{z-index:3!important}
 @keyframes pxad-card-surface-flash{0%,68%,72%,100%{background-color:transparent!important}69%{background-color:#e5f2ffb8!important}70%{background-color:#d8eaff12!important}71%{background-color:#e5f2ff8c!important}}
+
+
+/* Correct keyframe declarations: !important is not permitted inside keyframes */
+@keyframes pxad-card-surface-flash{0%,68%,72%,100%{background-color:transparent}69%{background-color:rgba(229,242,255,.72)}70%{background-color:rgba(216,234,255,.05)}71%{background-color:rgba(229,242,255,.52)}}
