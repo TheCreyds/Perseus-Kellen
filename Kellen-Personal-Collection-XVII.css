@@ -164,3 +164,147 @@
 @media(prefers-reduced-motion:reduce){
  .pxak-table .pxak-car,.pxak-table .pxak-wheel,.pxak-table .pxak-headlight,.pxak-table .pxak-velocitywash,.pxak-table .pxak-speedlines,.pxak-table .pxak-trackglow,.pxak-table .pxak-floodlight,.pxak-table .pxak-lighthaze,.pxak-table .pxak-waterlight,.pxak-table .pxak-waterline,.pxak-table .pxak-sunwash,.pxak-table .pxak-neonwash,.pxak-table .pxak-skateglow,.pxak-table .pxak-reflection,.pxak-table .pxak-headbeam,.pxak-table .pxak-warning,.pxak-table .pxak-dustlight,.pxak-table .pxak-slate,.pxak-table .pxak-rec,.pxak-table .pxak-readinglight,.pxak-table .pxak-pagesweep,.pxak-table .pxak-rain,.pxak-table .pxak-headlightpass,.pxak-table .pxak-taillight,.pxak-table .pxak-roadglow,.pxak-table .pxak-equalizer i,.pxak-table .pxak-audiohalo{animation:none!important}
 }
+
+/* 11 ELEVATOR — contemporary lift lobby, floor display and sliding light reflections */
+.pxak-elevator{
+ padding-top:128px!important;
+ border:1px solid var(--pxak-accent)!important;
+ border-radius:3px!important;
+ box-shadow:inset 0 0 30px #77777712,0 0 0 3px var(--pxak-accent)!important
+}
+.pxak-elevator .pxak-liftwall{
+ top:12px!important;left:9%!important;width:82%!important;height:99px!important;
+ border:1px solid #aeb6bb88!important;
+ background:linear-gradient(90deg,#7777771c 0%,#ffffff25 12%,#7777770d 24%,#ffffff32 50%,#7777770d 76%,#ffffff22 88%,#7777771c 100%)!important;
+ box-shadow:inset 0 0 18px #ffffff20!important
+}
+.pxak-elevator .pxak-liftwall:before{
+ content:""!important;position:absolute!important;top:0!important;bottom:0!important;left:50%!important;width:1px!important;
+ background:var(--pxak-accent)!important;opacity:.6!important;box-shadow:0 0 6px var(--pxak-accent)!important
+}
+.pxak-elevator .pxak-liftwall:after{
+ content:""!important;position:absolute!important;top:0!important;bottom:0!important;left:0!important;width:100%!important;
+ background:linear-gradient(105deg,transparent 25%,#ffffff66 47%,#ffffff10 52%,transparent 70%)!important;
+ transform:translateX(-110%)!important;animation:pxak-lift-reflection 5.5s ease-in-out infinite!important
+}
+.pxak-elevator .pxak-liftdisplay{
+ top:15px!important;left:50%!important;width:76px!important;height:32px!important;margin-left:-38px!important;
+ border:1px solid var(--pxak-accent)!important;border-radius:3px!important;background:#101719!important;
+ box-shadow:0 0 10px #8bc7da22,inset 0 0 8px #8bc7da22!important
+}
+.pxak-elevator .pxak-liftdisplay:before{
+ content:"08"!important;position:absolute!important;inset:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+ color:#a9ecff!important;font:700 18px/1 'Courier New',monospace!important;letter-spacing:3px!important;text-shadow:0 0 7px #7bdfff,0 0 15px #7bdfff!important;
+ animation:pxak-lift-number 3.8s ease-in-out infinite!important
+}
+.pxak-elevator .pxak-liftdisplay:after{
+ content:"▲"!important;position:absolute!important;top:7px!important;right:7px!important;color:#b8f2ff!important;font:9px/1 Arial,sans-serif!important;
+ text-shadow:0 0 7px #7bdfff!important;animation:pxak-lift-arrow 1.3s ease-in-out infinite!important
+}
+.pxak-elevator .pxak-liftbeam{
+ top:55px!important;left:12%!important;width:76%!important;height:2px!important;
+ background:linear-gradient(90deg,transparent,var(--pxak-accent),#ffffff,var(--pxak-accent),transparent)!important;
+ box-shadow:0 0 10px 2px var(--pxak-accent)!important;opacity:.7!important;
+ animation:pxak-lift-scan 4.2s ease-in-out infinite!important
+}
+.pxak-elevator .pxak-title{font-size:43px!important;letter-spacing:1px!important}
+.pxak-elevator .pxak-header{border-bottom:2px solid var(--pxak-accent)!important}
+.pxak-elevator .pxak-copy{border-left:0!important;border-right:2px solid var(--pxak-accent)!important}
+.pxak-elevator .pxak-meta span{border-radius:2px!important}
+@keyframes pxak-lift-reflection{
+ 0%,12%{transform:translateX(-110%);opacity:0}
+ 35%{opacity:.8}
+ 70%,100%{transform:translateX(110%);opacity:0}
+}
+@keyframes pxak-lift-number{
+ 0%,100%{opacity:.78;text-shadow:0 0 5px #7bdfff,0 0 10px #7bdfff}
+ 50%{opacity:1;text-shadow:0 0 9px #7bdfff,0 0 20px #7bdfff}
+}
+@keyframes pxak-lift-arrow{0%,100%{opacity:.35;transform:translateY(2px)}50%{opacity:1;transform:translateY(-2px)}}
+@keyframes pxak-lift-scan{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(39px);opacity:.9}}
+
+/* 12 GRAND LIFT — vintage hotel elevator, warm brass ambience and rising floor lamps */
+.pxak-grandlift{
+ padding-top:128px!important;
+ border:4px double var(--pxak-accent)!important;
+ border-radius:7px 7px 2px 2px!important;
+ box-shadow:inset 0 0 35px #c99a4b18,0 0 0 3px var(--pxak-accent)!important
+}
+.pxak-grandlift .pxak-brasswall{
+ top:13px!important;left:10%!important;width:80%!important;height:98px!important;
+ border:1px solid #c59d5b99!important;border-radius:3px!important;
+ background:linear-gradient(90deg,#9b76401b,#f2d69b1c 18%,#9b764012 35%,#f7dfa82b 50%,#9b764012 65%,#f2d69b1c 82%,#9b76401b)!important;
+ box-shadow:inset 0 0 22px #e5c27b22,0 0 12px #d9b36b18!important
+}
+.pxak-grandlift .pxak-brasswall:before{
+ content:""!important;position:absolute!important;top:0!important;bottom:0!important;left:50%!important;width:1px!important;
+ background:#d7b36e!important;opacity:.7!important;box-shadow:0 0 7px #e4c37b!important
+}
+.pxak-grandlift .pxak-brasswall:after{
+ content:""!important;position:absolute!important;inset:0!important;
+ background:linear-gradient(110deg,transparent 20%,#fff1c955 48%,transparent 67%)!important;
+ transform:translateX(-120%)!important;animation:pxak-brass-polish 7s ease-in-out infinite!important
+}
+.pxak-grandlift .pxak-floorcase{
+ top:18px!important;left:50%!important;width:47px!important;height:67px!important;margin-left:-23px!important;
+ border:2px solid #bd985b!important;border-radius:4px!important;background:linear-gradient(90deg,#241b12,#4b3820,#21180f)!important;
+ box-shadow:0 0 10px #d9b36b33,inset 0 0 8px #e9c77b22!important
+}
+.pxak-grandlift .pxak-floorcase:before{
+ content:"III"!important;position:absolute!important;top:8px!important;left:0!important;width:100%!important;text-align:center!important;
+ color:#ffe5a1!important;font:italic 19px/1 Georgia,serif!important;text-shadow:0 0 7px #ffc85d,0 0 14px #ffc85d!important;
+ animation:pxak-grand-number 4.6s ease-in-out infinite!important
+}
+.pxak-grandlift .pxak-floorcase:after{
+ content:"▲"!important;position:absolute!important;bottom:8px!important;left:0!important;width:100%!important;text-align:center!important;
+ color:#ffe1a0!important;font:10px/1 Arial,sans-serif!important;text-shadow:0 0 7px #f4c66f!important;
+ animation:pxak-grand-arrow 1.6s ease-in-out infinite!important
+}
+.pxak-grandlift .pxak-floorlights{
+ top:26px!important;left:calc(50% - 58px)!important;width:12px!important;height:62px!important;
+ border-left:1px solid #c59d5b!important;border-right:1px solid #c59d5b!important;
+ background:linear-gradient(180deg,#c59d5b22,#c59d5b08)!important
+}
+.pxak-grandlift .pxak-floorlights i{
+ left:2px!important;width:6px!important;height:6px!important;border-radius:50%!important;
+ background:#ffe4a0!important;box-shadow:0 0 7px 3px #ffd27a88!important;opacity:.35!important;
+ animation:pxak-floor-lights 3.8s ease-in-out infinite!important
+}
+.pxak-grandlift .pxak-floorlights i:nth-child(1){top:5px!important;animation-delay:0s!important}
+.pxak-grandlift .pxak-floorlights i:nth-child(2){top:18px!important;animation-delay:.45s!important}
+.pxak-grandlift .pxak-floorlights i:nth-child(3){top:31px!important;animation-delay:.9s!important}
+.pxak-grandlift .pxak-floorlights i:nth-child(4){top:44px!important;animation-delay:1.35s!important}
+.pxak-grandlift .pxak-floorlights i:nth-child(5){top:57px!important;animation-delay:1.8s!important}
+.pxak-grandlift .pxak-warmglow{
+ top:3px!important;left:20%!important;width:60%!important;height:106px!important;
+ background:radial-gradient(ellipse at 50% 0%,#ffdf9b55,transparent 72%)!important;
+ filter:blur(5px)!important;animation:pxak-grand-warmth 4s ease-in-out infinite!important
+}
+.pxak-grandlift .pxak-title{font-size:42px!important;font-style:italic!important}
+.pxak-grandlift .pxak-header{border-bottom:3px double var(--pxak-accent)!important}
+.pxak-grandlift .pxak-copy{border-left:0!important;border-right:2px solid var(--pxak-accent)!important}
+.pxak-grandlift .pxak-meta span{border-radius:3px!important;border-style:double!important}
+@keyframes pxak-brass-polish{
+ 0%,15%{transform:translateX(-120%);opacity:0}
+ 38%{opacity:.75}
+ 74%,100%{transform:translateX(120%);opacity:0}
+}
+@keyframes pxak-grand-number{
+ 0%,100%{opacity:.7;text-shadow:0 0 4px #ffc85d}
+ 50%{opacity:1;text-shadow:0 0 10px #ffc85d,0 0 18px #ffc85d}
+}
+@keyframes pxak-grand-arrow{0%,100%{opacity:.5;transform:translateY(1px)}50%{opacity:1;transform:translateY(-2px)}}
+@keyframes pxak-floor-lights{
+ 0%,100%{opacity:.2;box-shadow:0 0 3px 1px #ffd27a44}
+ 20%,45%{opacity:1;box-shadow:0 0 8px 4px #ffd27aaa}
+ 65%{opacity:.3}
+}
+@keyframes pxak-grand-warmth{0%,100%{opacity:.32}50%{opacity:.8}}
+
+@media screen and (max-width:560px){
+ .pxak-elevator,.pxak-grandlift{padding-top:119px!important}
+ .pxak-elevator .pxak-liftwall,.pxak-grandlift .pxak-brasswall{left:5%!important;width:90%!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pxak-table .pxak-liftwall:after,.pxak-table .pxak-liftdisplay:before,.pxak-table .pxak-liftdisplay:after,.pxak-table .pxak-liftbeam,.pxak-table .pxak-brasswall:after,.pxak-table .pxak-floorcase:before,.pxak-table .pxak-floorcase:after,.pxak-table .pxak-floorlights i,.pxak-table .pxak-warmglow{animation:none!important}
+}
