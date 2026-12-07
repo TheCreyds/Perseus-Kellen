@@ -4666,7 +4666,7 @@
 .pxah-table .pxah-meta span{display:block!important;min-width:0!important;padding:8px 9px!important;border:1px solid currentColor!important;border-radius:8px!important;background:transparent!important;color:inherit!important;font-size:9px!important;line-height:1.55!important;text-align:center!important;overflow-wrap:anywhere!important}
 .pxah-table .pxah-meta b{display:block!important;margin:0 0 4px!important;color:inherit!important;opacity:.8!important;font:900 7px/1.5 Georgia,serif!important;letter-spacing:1.8px!important;text-transform:uppercase!important}
 .pxah-table .pxah-foot{display:block!important;margin:18px 0 0!important;padding:10px 8px 0!important;border-top:1px dotted currentColor!important;color:inherit!important;opacity:.78!important;font-size:8px!important;letter-spacing:2px!important;text-align:center!important}
-.pxah-table .pxah-decor i,.pxah-table .pxah-decor span{position:absolute!important;display:block!important;pointer-events:none!important}
+.pxah-table .pxah-decor i,.pxah-table .pxah-decor span{pointer-events:none!important}
 .pxah-table .pxah-lines{position:absolute!important;inset:0!important;background:repeating-linear-gradient(120deg,transparent 0 29px,#ffffff09 30px 31px,transparent 32px 58px)!important;opacity:.45!important}
 @keyframes pxah-softglow{0%,100%{opacity:.35;filter:brightness(.85)}50%{opacity:1;filter:brightness(1.45)}}
 
@@ -4815,3 +4815,6 @@
 
 /* Page-turn motion for the floating library book */
 @keyframes pxah-page-turn{0%,28%,100%{transform:perspective(220px) rotateY(0);opacity:.8}48%{transform:perspective(220px) rotateY(-155deg);opacity:1}65%{transform:perspective(220px) rotateY(-178deg);opacity:.42}82%{transform:perspective(220px) rotateY(-12deg);opacity:.9}}
+
+/* Keep flex decorations in flow; anchor isolated ink droplets explicitly */
+.pxah-inkbloom .pxah-drops i{position:absolute!important;display:block!important}
