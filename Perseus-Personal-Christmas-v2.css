@@ -3480,3 +3480,142 @@
 
 /* Layering fix: keep the hearth illustration between heading and story copy */
 .pxab-hearth>.pxab-fireplace{position:relative!important;z-index:3!important}
+
+
+
+/* PERSEUS PERSONAL TABLES — COLLECTION X / JOURNEY & WEATHER */
+.pxac-table,.pxac-table *{box-sizing:border-box!important}
+.pxac-table{display:block!important;position:relative!important;isolation:isolate!important;width:570px!important;max-width:96%!important;margin:42px auto!important;padding:34px 31px 69px!important;overflow:hidden!important;background:transparent!important;color:inherit!important;font:12px/1.95 'Palatino Linotype','Book Antiqua',Georgia,serif!important}
+.pxac-table>.pxac-decor{position:absolute!important;inset:0!important;z-index:1!important;overflow:hidden!important;pointer-events:none!important}
+.pxac-table>.pxac-header,.pxac-table>.pxac-copy,.pxac-table>.pxac-meta,.pxac-table>.pxac-foot{position:relative!important;z-index:3!important}
+.pxac-table .pxac-header{display:block!important;margin:0 auto 20px!important;padding:17px 15px 19px!important;text-align:center!important}
+.pxac-table .pxac-kicker{display:block!important;margin:0 0 8px!important;font:900 8px/1.5 Georgia,serif!important;letter-spacing:3px!important;text-transform:uppercase!important}
+.pxac-table .pxac-title{display:block!important;margin:0!important;padding:0!important;font-size:41px!important;font-weight:500!important;line-height:1.17!important}
+.pxac-table .pxac-subtitle{display:block!important;margin:8px 0 0!important;font:italic 10px/1.5 Georgia,serif!important;letter-spacing:1.4px!important}
+.pxac-table .pxac-copy{display:block!important;margin:0!important;padding:19px 18px!important;background:transparent!important;color:inherit!important;font-size:12px!important;line-height:2!important;text-align:justify!important}
+.pxac-table .pxac-copy p{margin:0 0 15px!important;padding:0!important;background:transparent!important;color:inherit!important}
+.pxac-table .pxac-copy p:last-child{margin-bottom:0!important}
+.pxac-table .pxac-meta{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:23px 0 0!important;padding:12px 0 0!important}
+.pxac-table .pxac-meta span{display:block!important;min-width:0!important;padding:8px 9px!important;color:inherit!important;font-size:9px!important;line-height:1.55!important;text-align:center!important;overflow-wrap:anywhere!important}
+.pxac-table .pxac-meta b{display:block!important;margin:0 0 4px!important;font:900 7px/1.5 Georgia,serif!important;letter-spacing:1.8px!important;text-transform:uppercase!important}
+.pxac-table .pxac-foot{display:block!important;margin:18px 0 0!important;padding:10px 8px 0!important;font-size:8px!important;letter-spacing:2px!important;text-align:center!important}
+.pxac-table .pxac-clouds{position:absolute!important;top:12px!important;left:0!important;right:0!important;height:75px!important;overflow:hidden!important}
+.pxac-table .pxac-clouds i{position:absolute!important;top:var(--pxac-top,12px)!important;left:var(--pxac-left,10%)!important;width:var(--pxac-width,72px)!important;height:23px!important;border-radius:50px!important;background:#f6fbff66!important;box-shadow:0 0 13px #fff9,0 0 26px var(--pxac-glow,#ffe9b8aa)!important;filter:blur(.3px)!important;animation:pxac-cloud-drift var(--pxac-cloud-speed,20s) ease-in-out var(--pxac-cloud-delay,0s) infinite alternate!important}
+.pxac-table .pxac-clouds i:before,.pxac-table .pxac-clouds i:after{content:""!important;position:absolute!important;bottom:4px!important;border-radius:50%!important;background:#f6fbff66!important;box-shadow:0 0 12px #fff8!important}
+.pxac-table .pxac-clouds i:before{left:13px!important;width:34px!important;height:34px!important}
+.pxac-table .pxac-clouds i:after{left:35px!important;width:26px!important;height:26px!important}
+.pxac-table .pxac-clouds i:nth-child(1){--pxac-left:8%;--pxac-top:15px;--pxac-width:80px;--pxac-cloud-speed:17s;--pxac-cloud-delay:-4s}
+.pxac-table .pxac-clouds i:nth-child(2){--pxac-left:57%;--pxac-top:5px;--pxac-width:66px;--pxac-cloud-speed:23s;--pxac-cloud-delay:-12s;transform:scale(.8)}
+.pxac-table .pxac-clouds i:nth-child(3){--pxac-left:83%;--pxac-top:25px;--pxac-width:55px;--pxac-cloud-speed:19s;--pxac-cloud-delay:-8s;transform:scale(.65)}
+@keyframes pxac-cloud-drift{0%{translate:-7px 0;opacity:.45;filter:brightness(.85)}100%{translate:13px -4px;opacity:.92;filter:brightness(1.35)}}
+
+/* 01 — ROADTRIP: illuminated clouds, stationary idling car and intermittent exhaust */
+.pxac-roadtrip{border:6px ridge #a96d4a!important;border-radius:42px 8px 42px 8px!important;padding:95px 34px 80px!important;box-shadow:0 0 0 4px #d3ad7855,inset 0 0 26px #efc78d22,0 0 28px #e8c48d33!important}
+.pxac-roadtrip:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #d8b77c!important;border-radius:33px 2px 33px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxac-roadtrip .pxac-header{border-bottom:1px solid #c69b6f88!important}
+.pxac-roadtrip .pxac-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-style:italic!important;font-size:46px!important;color:#a66c4e!important;text-shadow:0 0 12px #f5d9a0!important}
+.pxac-roadtrip .pxac-kicker,.pxac-roadtrip .pxac-meta b,.pxac-roadtrip .pxac-foot{color:#a66c4e!important}
+.pxac-roadtrip .pxac-copy{padding-top:18px!important}
+.pxac-roadtrip .pxac-meta{border-top:1px solid #c69b6f!important}
+.pxac-roadtrip .pxac-meta span{border:1px solid #c69b6f88!important;border-radius:20px 5px!important}
+.pxac-roadtrip .pxac-clouds{top:13px!important;height:76px!important}
+.pxac-roadtrip .pxac-clouds i{background:#fff9!important;box-shadow:0 0 15px #fff,0 0 32px #ffe8a8cc!important}
+.pxac-roadtrip .pxac-carzone{position:absolute!important;left:0!important;right:0!important;bottom:12px!important;height:57px!important;z-index:4!important;border-bottom:3px solid #a98462!important;pointer-events:none!important}
+.pxac-roadtrip .pxac-car{position:absolute!important;left:50%!important;bottom:0!important;width:94px!important;height:48px!important;margin-left:-47px!important;font-size:39px!important;line-height:1!important;text-align:center!important;animation:pxac-car-idle .55s ease-in-out infinite alternate!important}
+.pxac-roadtrip .pxac-exhaust{position:absolute!important;left:19px!important;bottom:27px!important;width:11px!important;height:11px!important;border-radius:50%!important;background:#d6d2cb!important;opacity:0!important;box-shadow:0 0 7px #fff!important;animation:pxac-exhaust-puff 4.6s ease-out infinite!important}
+.pxac-roadtrip .pxac-exhaust:nth-child(2){left:9px!important;bottom:31px!important;animation-delay:2.3s!important}
+@keyframes pxac-car-idle{from{transform:translateY(0) rotate(-.5deg)}to{transform:translateY(-2px) rotate(.5deg)}}
+@keyframes pxac-exhaust-puff{0%,45%{transform:translate(0,0) scale(.25);opacity:0}49%{opacity:.6}72%{transform:translate(-30px,-28px) scale(2.1);opacity:.22}80%,100%{transform:translate(-39px,-35px) scale(2.7);opacity:0}}
+
+/* 02 — STORM PASS: rain streaks and occasional lightning flash */
+.pxac-storm{border:5px solid #536d86!important;border-radius:8px 48px 8px 48px!important;padding:91px 32px 36px!important;box-shadow:0 0 0 4px #536d8633,inset 0 0 38px #4b709533,0 0 27px #7298bd55!important}
+.pxac-storm:before{content:""!important;position:absolute!important;inset:9px!important;border:1px dashed #a9c0d3!important;border-radius:2px 40px 2px 40px!important;pointer-events:none!important;z-index:2!important}
+.pxac-storm .pxac-title{font-family:Georgia,serif!important;font-size:42px!important;font-style:italic!important;color:#6986a0!important;text-shadow:0 0 12px #b7d9f1!important}
+.pxac-storm .pxac-kicker,.pxac-storm .pxac-meta b,.pxac-storm .pxac-foot{color:#718da7!important}
+.pxac-storm .pxac-header{border-bottom:1px solid #88a9c488!important}
+.pxac-storm .pxac-copy{border-left:3px solid #7898b588!important;padding-left:20px!important}
+.pxac-storm .pxac-meta{border-top:1px solid #88a9c488!important}
+.pxac-storm .pxac-meta span{background:#7298bd0b!important;border-bottom:2px solid #7898b5!important}
+.pxac-storm .pxac-clouds i{background:#8098ad88!important;box-shadow:0 0 17px #9ab7d1aa!important}
+.pxac-storm .pxac-clouds i:before,.pxac-storm .pxac-clouds i:after{background:#8098ad88!important}
+.pxac-storm .pxac-rain{position:absolute!important;inset:0!important;z-index:1!important;overflow:hidden!important}
+.pxac-storm .pxac-rain i{position:absolute!important;top:-35px!important;left:var(--pxac-rain-x,10%)!important;width:1px!important;height:var(--pxac-rain-len,23px)!important;background:linear-gradient(transparent,#b9d8efcc)!important;transform:rotate(15deg)!important;animation:pxac-rain-fall var(--pxac-rain-speed,1s) linear var(--pxac-rain-delay,0s) infinite!important}
+.pxac-storm .pxac-rain i:nth-child(1){--pxac-rain-x:5%;--pxac-rain-len:25px;--pxac-rain-speed:.8s;--pxac-rain-delay:-.2s}
+.pxac-storm .pxac-rain i:nth-child(2){--pxac-rain-x:16%;--pxac-rain-len:18px;--pxac-rain-speed:1.1s;--pxac-rain-delay:-.8s}
+.pxac-storm .pxac-rain i:nth-child(3){--pxac-rain-x:29%;--pxac-rain-len:29px;--pxac-rain-speed:.75s;--pxac-rain-delay:-.5s}
+.pxac-storm .pxac-rain i:nth-child(4){--pxac-rain-x:41%;--pxac-rain-len:22px;--pxac-rain-speed:1.05s;--pxac-rain-delay:-.7s}
+.pxac-storm .pxac-rain i:nth-child(5){--pxac-rain-x:54%;--pxac-rain-len:27px;--pxac-rain-speed:.9s;--pxac-rain-delay:-.3s}
+.pxac-storm .pxac-rain i:nth-child(6){--pxac-rain-x:66%;--pxac-rain-len:19px;--pxac-rain-speed:1.2s;--pxac-rain-delay:-1s}
+.pxac-storm .pxac-rain i:nth-child(7){--pxac-rain-x:78%;--pxac-rain-len:31px;--pxac-rain-speed:.82s;--pxac-rain-delay:-.45s}
+.pxac-storm .pxac-rain i:nth-child(8){--pxac-rain-x:91%;--pxac-rain-len:22px;--pxac-rain-speed:1s;--pxac-rain-delay:-.9s}
+.pxac-storm .pxac-lightning{position:absolute!important;top:36px!important;right:24px!important;z-index:2!important;color:#fff4ad!important;font-size:57px!important;line-height:1!important;opacity:0!important;filter:drop-shadow(0 0 8px #fff7a6) drop-shadow(0 0 20px #a8c7ff)!important;animation:pxac-lightning-flash 8.5s steps(1,end) infinite!important}
+.pxac-storm:after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;background:#dceeff!important;opacity:0!important;pointer-events:none!important;animation:pxac-storm-flash 8.5s steps(1,end) infinite!important}
+@keyframes pxac-rain-fall{0%{transform:translate3d(0,-30px,0) rotate(15deg);opacity:0}12%{opacity:.8}100%{transform:translate3d(-18px,590px,0) rotate(15deg);opacity:0}}
+@keyframes pxac-lightning-flash{0%,76%,79%,82%,100%{opacity:0}77%{opacity:1}78%{opacity:.05}80%{opacity:.95}81%{opacity:0}}
+@keyframes pxac-storm-flash{0%,76%,79%,82%,100%{opacity:0}77%{opacity:.22}78%{opacity:0}80%{opacity:.15}81%{opacity:0}}
+
+/* 03 — SKYBOUND: air-mail frame, high glowing clouds and a plane following a dotted route */
+.pxac-skybound{border:4px double #7e9eb3!important;border-radius:50px 10px!important;padding:107px 34px 32px!important;box-shadow:0 0 0 5px #91b4c833,0 0 28px #8ab8d955,inset 0 0 24px #b7d7e822!important}
+.pxac-skybound:before{content:""!important;position:absolute!important;inset:10px!important;border:1px dashed #c6a76c!important;border-radius:40px 3px!important;pointer-events:none!important;z-index:2!important}
+.pxac-skybound .pxac-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:46px!important;font-style:italic!important;color:#648da8!important}
+.pxac-skybound .pxac-kicker,.pxac-skybound .pxac-meta b,.pxac-skybound .pxac-foot{color:#789bb3!important}
+.pxac-skybound .pxac-header{border-bottom:1px solid #8fb3c788!important}
+.pxac-skybound .pxac-clouds{height:91px!important;top:8px!important}
+.pxac-skybound .pxac-clouds i{background:#fff!important;box-shadow:0 0 14px #fff,0 0 28px #c2e5ff!important}
+.pxac-skybound .pxac-clouds i:before,.pxac-skybound .pxac-clouds i:after{background:#fff!important}
+.pxac-skybound .pxac-flightpath{position:absolute!important;top:69px!important;left:4%!important;width:92%!important;height:27px!important;border-top:2px dashed #8eabc1!important;border-radius:50%!important;z-index:2!important}
+.pxac-skybound .pxac-plane{position:absolute!important;top:-21px!important;left:0!important;font-size:28px!important;line-height:1!important;animation:pxac-plane-cross 12s ease-in-out infinite!important;filter:drop-shadow(0 0 7px #fff)!important}
+.pxac-skybound .pxac-copy{border-left:2px solid #9bbbd088!important;padding-left:20px!important}
+.pxac-skybound .pxac-meta{border-top:1px solid #9bbbd088!important}
+.pxac-skybound .pxac-meta span{border-bottom:2px solid #8eabc1!important}
+@keyframes pxac-plane-cross{0%{transform:translateX(0) rotate(-3deg)}45%{transform:translateX(235px) translateY(-9px) rotate(3deg)}100%{transform:translateX(480px) translateY(0) rotate(-2deg)}}
+
+/* 04 — OCEAN CROSSING: curved sea border, rolling wave bands and bobbing ferry */
+.pxac-ocean{border:5px solid #467d88!important;border-radius:46px 8px 46px 8px!important;padding:37px 34px 83px!important;box-shadow:0 0 0 4px #82b6bc33,inset 0 0 28px #69aab422,0 0 26px #8fc6d055!important}
+.pxac-ocean:before{content:""!important;position:absolute!important;inset:9px!important;border:1px solid #c6ad79!important;border-radius:37px 2px 37px 2px!important;pointer-events:none!important;z-index:2!important}
+.pxac-ocean .pxac-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:44px!important;font-style:italic!important;color:#4c8490!important}
+.pxac-ocean .pxac-kicker,.pxac-ocean .pxac-meta b,.pxac-ocean .pxac-foot{color:#4c8490!important}
+.pxac-ocean .pxac-header{border-bottom:1px solid #83b8bd88!important}
+.pxac-ocean .pxac-copy{padding-top:21px!important}
+.pxac-ocean .pxac-meta{border-top:1px solid #83b8bd!important}
+.pxac-ocean .pxac-meta span{border:1px solid #83b8bd88!important;border-radius:20px 4px!important}
+.pxac-ocean .pxac-clouds i{background:#fff9!important;box-shadow:0 0 14px #fff,0 0 28px #c8efff!important}
+.pxac-ocean .pxac-shipzone{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:76px!important;z-index:4!important;overflow:hidden!important;pointer-events:none!important}
+.pxac-ocean .pxac-wave{position:absolute!important;left:-10%!important;bottom:-13px!important;width:120%!important;height:38px!important;border-top:3px solid #75afb5!important;border-radius:50% 50% 0 0!important;background:#6da8ad22!important;animation:pxac-wave-roll 5s ease-in-out infinite alternate!important}
+.pxac-ocean .pxac-wave:nth-child(2){bottom:-22px!important;opacity:.65!important;animation-delay:-2.5s!important;transform:scaleX(-1)!important}
+.pxac-ocean .pxac-ship{position:absolute!important;left:50%!important;bottom:28px!important;margin-left:-19px!important;font-size:34px!important;line-height:1!important;animation:pxac-ship-rock 3s ease-in-out infinite!important;filter:drop-shadow(0 0 6px #fff8)!important}
+@keyframes pxac-wave-roll{0%{transform:translateX(-18px) scaleY(.8)}100%{transform:translateX(22px) scaleY(1.2)}}
+@keyframes pxac-ship-rock{0%,100%{transform:translateY(1px) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+
+/* 05 — MOUNTAIN EXPRESS: railway ticket frame, moving locomotive and distant alpine glow */
+.pxac-mountain{border:7px double #697b68!important;border-radius:18px!important;padding:92px 34px 80px!important;box-shadow:0 0 0 5px #b49b6b33,inset 0 0 24px #7a987322,0 0 25px #90a58b44!important}
+.pxac-mountain:before{content:""!important;position:absolute!important;inset:10px!important;border:1px dashed #b49b6b!important;border-radius:9px!important;pointer-events:none!important;z-index:2!important}
+.pxac-mountain .pxac-title{font-family:Georgia,serif!important;font-size:42px!important;font-weight:700!important;letter-spacing:1px!important;color:#647a69!important}
+.pxac-mountain .pxac-kicker,.pxac-mountain .pxac-meta b,.pxac-mountain .pxac-foot{color:#8d7852!important}
+.pxac-mountain .pxac-header{border-bottom:2px solid #b49b6b!important}
+.pxac-mountain .pxac-clouds{top:5px!important}
+.pxac-mountain .pxac-clouds i{background:#eaf3edbb!important;box-shadow:0 0 13px #fff,0 0 26px #b4d2bd!important}
+.pxac-mountain .pxac-meta{border-top:1px solid #a8b69a!important}
+.pxac-mountain .pxac-meta span{border-bottom:2px solid #758d78!important}
+.pxac-mountain .pxac-railzone{position:absolute!important;left:0!important;right:0!important;bottom:12px!important;height:54px!important;z-index:4!important;overflow:hidden!important;pointer-events:none!important}
+.pxac-mountain .pxac-track{position:absolute!important;left:0!important;right:0!important;bottom:3px!important;border-bottom:3px double #8f8068!important}
+.pxac-mountain .pxac-loco{position:absolute!important;left:-16%!important;bottom:5px!important;font-size:32px!important;line-height:1!important;animation:pxac-locomotive 11s linear infinite!important;filter:drop-shadow(0 0 5px #fff8)!important}
+.pxac-mountain .pxac-loco:after{content:"· · ·"!important;position:absolute!important;left:39px!important;top:-1px!important;color:#aab9b1!important;font-size:18px!important;letter-spacing:3px!important}
+.pxac-mountain .pxac-copy{border-left:3px solid #91a28a!important;padding-left:20px!important}
+@keyframes pxac-locomotive{0%{transform:translateX(0)}100%{transform:translateX(670px)}}
+
+@media screen and (max-width:560px){
+ .pxac-table{max-width:96%!important;padding:78px 19px 72px!important}
+ .pxac-table .pxac-title{font-size:32px!important;letter-spacing:1px!important}
+ .pxac-table .pxac-meta{grid-template-columns:1fr!important}
+ .pxac-roadtrip{padding-top:94px!important}
+ .pxac-roadtrip .pxac-car{transform:scale(.85)!important}
+ .pxac-storm{padding-top:90px!important}
+ .pxac-skybound{padding-top:100px!important}
+ .pxac-skybound .pxac-plane{animation-duration:9s!important}
+ .pxac-ocean{padding-bottom:78px!important}
+ .pxac-mountain{padding-top:86px!important;padding-bottom:76px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pxac-table .pxac-clouds i,.pxac-table .pxac-car,.pxac-table .pxac-exhaust,.pxac-table .pxac-rain i,.pxac-table .pxac-lightning,.pxac-table:after,.pxac-table .pxac-plane,.pxac-table .pxac-wave,.pxac-table .pxac-ship,.pxac-table .pxac-loco{animation:none!important}
+}
