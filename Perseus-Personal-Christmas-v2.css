@@ -4811,3 +4811,7 @@
 @media(prefers-reduced-motion:reduce){
  .pxah-table .pxah-prism,.pxah-table .pxah-beam,.pxah-table .pxah-ink,.pxah-table .pxah-ring,.pxah-table .pxah-drops i,.pxah-table .pxah-field,.pxah-table .pxah-particle,.pxah-table .pxah-scan,.pxah-table .pxah-node,.pxah-table .pxah-sheet,.pxah-table .pxah-wave i,.pxah-table .pxah-code i,.pxah-table .pxah-heat,.pxah-table .pxah-horizon,.pxah-table .pxah-filmstrip,.pxah-table .pxah-filmstrip i,.pxah-table .pxah-plane,.pxah-table .pxah-trail{animation:none!important}
 }
+
+
+/* Page-turn motion for the floating library book */
+@keyframes pxah-page-turn{0%,28%,100%{transform:perspective(220px) rotateY(0);opacity:.8}48%{transform:perspective(220px) rotateY(-155deg);opacity:1}65%{transform:perspective(220px) rotateY(-178deg);opacity:.42}82%{transform:perspective(220px) rotateY(-12deg);opacity:.9}}
