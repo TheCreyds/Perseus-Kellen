@@ -1080,3 +1080,614 @@
 @media (prefers-reduced-motion: reduce) {
   .pxq-table .pxq-snow span { animation: none !important; opacity: .35 !important; }
 }
+
+
+/* =========================================================
+   PERSEUS PERSONAL CHRISTMAS — COLLECTION III
+   10 diseños nuevos · marcos variados · efectos animados
+   Paleta propia · sin variable de grupo · sin emblema Perseus
+========================================================= */
+
+.pxr-table,
+.pxr-table * {
+  box-sizing: border-box !important;
+}
+.pxr-table {
+  --pxr-red: #9c4051;
+  --pxr-green: #496b54;
+  --pxr-gold: #c7a96e;
+  --pxr-ice: #a9cbd8;
+  --pxr-plum: #695177;
+  --pxr-cream: #e9dfcc;
+  display: block !important;
+  position: relative !important;
+  isolation: isolate !important;
+  width: 545px !important;
+  max-width: 95% !important;
+  margin: 36px auto !important;
+  padding: 27px !important;
+  overflow: hidden !important;
+  border: 3px solid var(--pxr-gold) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: 'Inter', 'Segoe UI', sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.9 !important;
+}
+.pxr-table:before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 7px !important;
+  z-index: 0 !important;
+  border: 1px solid #c7a96e66 !important;
+  pointer-events: none !important;
+}
+.pxr-table > *:not(.pxr-snow) {
+  position: relative !important;
+  z-index: 2 !important;
+}
+.pxr-table .pxr-snow {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 6 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+.pxr-table .pxr-snow span {
+  display: block !important;
+  position: absolute !important;
+  top: -38px !important;
+  left: var(--r-left, 8%) !important;
+  color: var(--pxr-ice) !important;
+  opacity: .62 !important;
+  font-size: var(--r-size, 12px) !important;
+  line-height: 1 !important;
+  text-shadow: 0 0 8px #e7f7ffbb, 0 0 16px #a9cbd866 !important;
+  animation: pxr-snowfall var(--r-time, 11s) linear var(--r-delay, 0s) infinite, pxr-snowglow 3.5s ease-in-out infinite !important;
+  will-change: transform, opacity !important;
+}
+.pxr-table .pxr-snow span:nth-child(1) { --r-left: 4%; --r-size: 12px; --r-time: 10s; --r-delay: -2s; --r-drift: 19px; }
+.pxr-table .pxr-snow span:nth-child(2) { --r-left: 15%; --r-size: 8px; --r-time: 8.5s; --r-delay: -6s; --r-drift: -17px; }
+.pxr-table .pxr-snow span:nth-child(3) { --r-left: 27%; --r-size: 15px; --r-time: 13s; --r-delay: -4s; --r-drift: 23px; }
+.pxr-table .pxr-snow span:nth-child(4) { --r-left: 39%; --r-size: 10px; --r-time: 9.5s; --r-delay: -8s; --r-drift: -20px; }
+.pxr-table .pxr-snow span:nth-child(5) { --r-left: 52%; --r-size: 13px; --r-time: 12s; --r-delay: -5s; --r-drift: 18px; }
+.pxr-table .pxr-snow span:nth-child(6) { --r-left: 65%; --r-size: 9px; --r-time: 8.8s; --r-delay: -1s; --r-drift: -15px; }
+.pxr-table .pxr-snow span:nth-child(7) { --r-left: 78%; --r-size: 14px; --r-time: 12.5s; --r-delay: -7s; --r-drift: 21px; }
+.pxr-table .pxr-snow span:nth-child(8) { --r-left: 92%; --r-size: 11px; --r-time: 10.5s; --r-delay: -3s; --r-drift: -18px; }
+
+@keyframes pxr-snowfall {
+  0% { transform: translate3d(0,-35px,0) rotate(0deg); opacity: 0; }
+  12% { opacity: .72; }
+  82% { opacity: .5; }
+  100% { transform: translate3d(var(--r-drift,20px),650px,0) rotate(320deg); opacity: 0; }
+}
+@keyframes pxr-snowglow {
+  0%,100% { filter: brightness(.8); }
+  50% { filter: brightness(1.5); }
+}
+@keyframes pxr-sweep {
+  0% { transform: translateX(-160%) skewX(-18deg); opacity: 0; }
+  18% { opacity: .8; }
+  70% { opacity: .55; }
+  100% { transform: translateX(260%) skewX(-18deg); opacity: 0; }
+}
+@keyframes pxr-pulse {
+  0%,100% { box-shadow: 0 0 8px #c7a96e22, inset 0 0 8px #c7a96e0d; }
+  50% { box-shadow: 0 0 22px #c7a96e66, inset 0 0 17px #c7a96e22; }
+}
+@keyframes pxr-twinkle {
+  0%,100% { opacity: .4; text-shadow: 0 0 3px currentColor; transform: scale(.92); }
+  50% { opacity: 1; text-shadow: 0 0 13px currentColor, 0 0 22px currentColor; transform: scale(1.08); }
+}
+@keyframes pxr-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes pxr-float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes pxr-glint {
+  0% { background-position: -180% 0; }
+  100% { background-position: 180% 0; }
+}
+.pxr-table .pxr-head {
+  display: flex !important;
+  align-items: center !important;
+  gap: 15px !important;
+  margin: 0 0 21px !important;
+  padding: 13px 12px 17px !important;
+}
+.pxr-table .pxr-emblem {
+  display: flex !important;
+  flex: 0 0 50px !important;
+  width: 50px !important;
+  height: 50px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--pxr-gold) !important;
+  border-radius: 50% !important;
+  color: var(--pxr-gold) !important;
+  font-size: 23px !important;
+  line-height: 1 !important;
+}
+.pxr-table .pxr-heading {
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+.pxr-table .pxr-kicker {
+  display: block !important;
+  margin: 0 0 5px !important;
+  color: var(--pxr-gold) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+.pxr-table .pxr-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 29px !important;
+  font-weight: 500 !important;
+  font-style: italic !important;
+  line-height: 1.12 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+.pxr-table .pxr-subtitle {
+  display: block !important;
+  margin: 6px 0 0 !important;
+  color: var(--pxr-gold) !important;
+  font-family: Georgia, serif !important;
+  font-size: 8px !important;
+  font-style: italic !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+.pxr-table .pxr-copy {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 19px 20px !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 12px !important;
+  line-height: 2 !important;
+  text-align: justify !important;
+}
+.pxr-table .pxr-copy p {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+}
+.pxr-table .pxr-copy p:last-child { margin-bottom: 0 !important; }
+.pxr-table .pxr-meta {
+  display: grid !important;
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+  gap: 9px !important;
+  width: 100% !important;
+  margin: 22px 0 0 !important;
+  padding: 0 !important;
+}
+.pxr-table .pxr-meta span {
+  display: block !important;
+  min-width: 0 !important;
+  padding: 9px 10px !important;
+  border-top: 1px solid var(--pxr-gold) !important;
+  border-bottom: 1px solid var(--pxr-gold) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 9px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+.pxr-table .pxr-meta b {
+  display: block !important;
+  margin: 0 0 4px !important;
+  color: var(--pxr-gold) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+.pxr-table .pxr-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 16px 0 0 !important;
+  padding-top: 11px !important;
+  border-top: 1px solid var(--pxr-gold) !important;
+  color: var(--pxr-gold) !important;
+  font-size: 7px !important;
+  font-weight: 900 !important;
+  letter-spacing: 3px !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+.pxr-table .pxr-sparkles {
+  text-align: center !important;
+  color: var(--pxr-gold) !important;
+  font-size: 16px !important;
+  letter-spacing: 10px !important;
+  animation: pxr-twinkle 3s ease-in-out infinite !important;
+}
+.pxr-table .pxr-ribbon {
+  display: block !important;
+  height: 5px !important;
+  margin: 0 !important;
+  background: repeating-linear-gradient(90deg,var(--pxr-red) 0 18px,var(--pxr-cream) 18px 23px,var(--pxr-red) 23px 41px) !important;
+  box-shadow: 0 0 10px #9c405144 !important;
+}
+.pxr-table .pxr-stamp {
+  display: flex !important;
+  width: 66px !important;
+  height: 66px !important;
+  flex: 0 0 66px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px double var(--pxr-gold) !important;
+  border-radius: 50% !important;
+  color: var(--pxr-red) !important;
+  font-family: Georgia,serif !important;
+  font-size: 25px !important;
+  animation: pxr-float 4s ease-in-out infinite, pxr-pulse 4s ease-in-out infinite !important;
+}
+
+/* 01 — AURORA CATHEDRAL: arco ojival y vitral luminoso */
+.pxr-cathedral {
+  padding: 17px !important;
+  border: 4px double var(--pxr-gold) !important;
+  border-radius: 160px 160px 12px 12px !important;
+  animation: pxr-pulse 6s ease-in-out infinite !important;
+}
+.pxr-cathedral .pxr-inner {
+  padding: 18px !important;
+  border: 1px solid var(--pxr-gold) !important;
+  border-radius: 140px 140px 7px 7px !important;
+}
+.pxr-cathedral .pxr-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 26px 9px 19px !important;
+  border-bottom: 1px solid var(--pxr-gold) !important;
+}
+.pxr-cathedral .pxr-emblem {
+  width: 68px !important;
+  height: 68px !important;
+  flex-basis: 68px !important;
+  border: 2px double var(--pxr-plum) !important;
+  color: var(--pxr-plum) !important;
+  box-shadow: 0 0 20px #69517766 !important;
+}
+.pxr-cathedral .pxr-title { font-size: 31px !important; letter-spacing: 4px !important; }
+.pxr-cathedral .pxr-copy { padding: 22px 12px !important; }
+.pxr-cathedral .pxr-meta span { border-radius: 18px 18px 4px 4px !important; text-align: center !important; }
+
+/* 02 — CRYSTAL CASCADE: diamantes y contornos facetados */
+.pxr-crystal {
+  padding: 22px !important;
+  border: 3px solid var(--pxr-ice) !important;
+  outline: 1px solid var(--pxr-gold) !important;
+  outline-offset: -8px !important;
+}
+.pxr-crystal .pxr-head {
+  justify-content: center !important;
+  text-align: center !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+.pxr-crystal .pxr-emblem {
+  border-radius: 8px !important;
+  transform: rotate(45deg) scale(.82) !important;
+  border-color: var(--pxr-ice) !important;
+  color: var(--pxr-ice) !important;
+  box-shadow: 0 0 18px #a9cbd877 !important;
+  animation: pxr-float 3s ease-in-out infinite !important;
+}
+.pxr-crystal .pxr-title { letter-spacing: 4px !important; }
+.pxr-crystal .pxr-copy {
+  border-left: 1px solid var(--pxr-ice) !important;
+  border-right: 1px solid var(--pxr-ice) !important;
+  padding: 20px 16px !important;
+}
+.pxr-crystal .pxr-meta span { border-color: var(--pxr-ice) !important; }
+
+/* 03 — GOLDEN ORBIT: medallón con anillos giratorios */
+.pxr-orbit {
+  padding: 25px !important;
+  border: 4px double var(--pxr-gold) !important;
+  border-radius: 22px !important;
+}
+.pxr-orbit .pxr-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 10px !important;
+  border-bottom: 1px solid var(--pxr-gold) !important;
+  padding: 8px 8px 20px !important;
+}
+.pxr-orbit .pxr-medallion {
+  display: flex !important;
+  position: relative !important;
+  width: 92px !important;
+  height: 92px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--pxr-gold) !important;
+  border-radius: 50% !important;
+}
+.pxr-orbit .pxr-medallion:before,
+.pxr-orbit .pxr-medallion:after {
+  content: "" !important;
+  position: absolute !important;
+  inset: -8px !important;
+  border: 1px dashed var(--pxr-red) !important;
+  border-radius: 50% !important;
+  animation: pxr-orbit 16s linear infinite !important;
+}
+.pxr-orbit .pxr-medallion:after {
+  inset: -15px !important;
+  border-color: var(--pxr-green) !important;
+  animation-direction: reverse !important;
+  animation-duration: 23s !important;
+}
+.pxr-orbit .pxr-emblem {
+  width: 55px !important;
+  height: 55px !important;
+  flex-basis: 55px !important;
+  border: 0 !important;
+  color: var(--pxr-gold) !important;
+}
+.pxr-orbit .pxr-title { font-size: 30px !important; letter-spacing: 4px !important; }
+.pxr-orbit .pxr-copy { padding: 22px 12px !important; }
+.pxr-orbit .pxr-meta span { border-radius: 50px !important; text-align: center !important; }
+
+/* 04 — VELVET BOW: pliegues y cinta envolvente */
+.pxr-bow {
+  padding: 0 24px 24px !important;
+  border-width: 4px !important;
+  border-radius: 6px 6px 38px 38px !important;
+}
+.pxr-bow .pxr-ribbon { margin: 0 -24px 18px !important; height: 9px !important; }
+.pxr-bow .pxr-head {
+  justify-content: space-between !important;
+  padding: 15px 4px 19px !important;
+  border-bottom: 1px solid var(--pxr-red) !important;
+}
+.pxr-bow .pxr-emblem {
+  order: 2 !important;
+  border-color: var(--pxr-red) !important;
+  color: var(--pxr-red) !important;
+  border-radius: 9px 9px 50% 50% !important;
+  animation: pxr-float 3.5s ease-in-out infinite !important;
+}
+.pxr-bow .pxr-heading { order: 1 !important; }
+.pxr-bow .pxr-copy { padding: 18px 4px 20px !important; }
+.pxr-bow .pxr-meta { grid-template-columns: 1fr !important; gap: 0 !important; }
+.pxr-bow .pxr-meta span { display: grid !important; grid-template-columns: 112px minmax(0,1fr) !important; border-bottom: 0 !important; }
+
+/* 05 — HOLLY WREATH: corona de acebo y placa circular */
+.pxr-wreath {
+  padding: 23px !important;
+  border: 4px solid var(--pxr-green) !important;
+  border-radius: 70px 12px 70px 12px !important;
+}
+.pxr-wreath .pxr-wreathline {
+  text-align: center !important;
+  color: var(--pxr-green) !important;
+  font-size: 21px !important;
+  letter-spacing: 7px !important;
+  animation: pxr-twinkle 4s ease-in-out infinite !important;
+}
+.pxr-wreath .pxr-head {
+  justify-content: space-between !important;
+  padding: 13px 5px 17px !important;
+  border-bottom: 1px solid var(--pxr-green) !important;
+}
+.pxr-wreath .pxr-emblem {
+  order: 2 !important;
+  border-color: var(--pxr-red) !important;
+  color: var(--pxr-red) !important;
+  border-radius: 50% 50% 5px 50% !important;
+}
+.pxr-wreath .pxr-heading { order: 1 !important; }
+.pxr-wreath .pxr-copy {
+  border-left: 2px solid var(--pxr-green) !important;
+  padding: 20px 16px !important;
+}
+.pxr-wreath .pxr-meta span { border-color: var(--pxr-green) !important; }
+
+/* 06 — STARFALL: placa estelar y barrido de luz */
+.pxr-starfall {
+  padding: 27px !important;
+  border: 3px solid var(--pxr-plum) !important;
+  border-radius: 50px 5px 50px 5px !important;
+  animation: pxr-pulse 5s ease-in-out infinite !important;
+}
+.pxr-starfall .pxr-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 12px 10px 19px !important;
+  border-bottom: 1px solid var(--pxr-plum) !important;
+}
+.pxr-starfall .pxr-emblem {
+  border-color: var(--pxr-gold) !important;
+  color: var(--pxr-gold) !important;
+  box-shadow: 0 0 17px #c7a96e77 !important;
+}
+.pxr-starfall .pxr-title { letter-spacing: 5px !important; }
+.pxr-starfall .pxr-copy {
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 21px 12px !important;
+}
+.pxr-starfall .pxr-copy:after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 35% !important;
+  height: 100% !important;
+  background: linear-gradient(90deg,transparent,#c7a96e1d,transparent) !important;
+  animation: pxr-sweep 7s ease-in-out infinite !important;
+  pointer-events: none !important;
+}
+.pxr-starfall .pxr-sparkles { margin-bottom: 8px !important; }
+.pxr-starfall .pxr-meta span { border-color: var(--pxr-plum) !important; }
+
+/* 07 — SNOWFALL LETTER: sobre de invierno */
+.pxr-letter {
+  padding: 15px !important;
+  border: 4px double var(--pxr-red) !important;
+  border-radius: 5px 45px 5px 45px !important;
+}
+.pxr-letter .pxr-inner {
+  padding: 20px !important;
+  border: 1px solid var(--pxr-gold) !important;
+  border-radius: 4px 35px 4px 35px !important;
+}
+.pxr-letter .pxr-head {
+  justify-content: center !important;
+  flex-direction: column !important;
+  text-align: center !important;
+  padding: 5px 8px 18px !important;
+  border-bottom: 1px solid var(--pxr-red) !important;
+}
+.pxr-letter .pxr-emblem {
+  border-color: var(--pxr-red) !important;
+  color: var(--pxr-red) !important;
+  border-radius: 7px 7px 50% 50% !important;
+}
+.pxr-letter .pxr-title { font-size: 30px !important; }
+.pxr-letter .pxr-copy {
+  padding: 20px 13px !important;
+  border-left: 1px solid var(--pxr-gold) !important;
+  border-right: 1px solid var(--pxr-gold) !important;
+}
+.pxr-letter .pxr-meta span { border-color: var(--pxr-red) !important; }
+
+/* 08 — PINE MAZE: marco de ramas en capas */
+.pxr-pine {
+  padding: 12px !important;
+  border: 5px solid var(--pxr-green) !important;
+  outline: 1px solid var(--pxr-gold) !important;
+  outline-offset: -8px !important;
+}
+.pxr-pine .pxr-inner {
+  padding: 19px !important;
+  border: 1px solid var(--pxr-green) !important;
+}
+.pxr-pine .pxr-pine-top {
+  text-align: center !important;
+  color: var(--pxr-green) !important;
+  font-size: 22px !important;
+  letter-spacing: 8px !important;
+}
+.pxr-pine .pxr-head {
+  padding: 14px 7px 17px !important;
+  border-bottom: 2px double var(--pxr-green) !important;
+}
+.pxr-pine .pxr-emblem {
+  border-color: var(--pxr-green) !important;
+  color: var(--pxr-green) !important;
+  border-radius: 12px 50% 12px 50% !important;
+}
+.pxr-pine .pxr-copy { padding: 21px 12px !important; }
+.pxr-pine .pxr-meta span { border-color: var(--pxr-green) !important; }
+
+/* 09 — MIDWINTER CLOCK: reloj de adviento y contador */
+.pxr-clock {
+  padding: 23px !important;
+  border-width: 4px 1px 4px 4px !important;
+  border-radius: 5px 70px 5px 70px !important;
+}
+.pxr-clock .pxr-head {
+  align-items: flex-end !important;
+  padding: 8px 7px 17px !important;
+  border-bottom: 3px double var(--pxr-gold) !important;
+}
+.pxr-clock .pxr-stamp {
+  order: -1 !important;
+  width: 70px !important;
+  height: 70px !important;
+  flex-basis: 70px !important;
+  border-color: var(--pxr-red) !important;
+  color: var(--pxr-red) !important;
+  font-size: 27px !important;
+}
+.pxr-clock .pxr-title { font-size: 27px !important; }
+.pxr-clock .pxr-copy { padding: 21px 10px !important; }
+.pxr-clock .pxr-meta {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+.pxr-clock .pxr-meta span {
+  display: grid !important;
+  grid-template-columns: 108px minmax(0,1fr) !important;
+  border-bottom: 0 !important;
+}
+
+/* 10 — WINTER OPERA: telón de gala y arco ornamental */
+.pxr-opera {
+  padding: 16px !important;
+  border: 4px double var(--pxr-gold) !important;
+  border-radius: 110px 110px 12px 12px !important;
+}
+.pxr-opera .pxr-inner {
+  padding: 17px !important;
+  border: 1px solid var(--pxr-red) !important;
+  border-radius: 92px 92px 7px 7px !important;
+}
+.pxr-opera .pxr-head {
+  flex-direction: column !important;
+  text-align: center !important;
+  gap: 8px !important;
+  padding: 18px 8px 19px !important;
+  border-bottom: 3px double var(--pxr-gold) !important;
+}
+.pxr-opera .pxr-emblem {
+  width: 61px !important;
+  height: 61px !important;
+  flex-basis: 61px !important;
+  border: 2px double var(--pxr-red) !important;
+  color: var(--pxr-red) !important;
+  animation: pxr-float 4s ease-in-out infinite !important;
+}
+.pxr-opera .pxr-title { font-size: 31px !important; letter-spacing: 5px !important; }
+.pxr-opera .pxr-copy { padding: 21px 12px !important; }
+.pxr-opera .pxr-meta {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+.pxr-opera .pxr-meta span {
+  border: 0 !important;
+  border-bottom: 1px solid var(--pxr-gold) !important;
+  text-align: center !important;
+}
+
+@media screen and (max-width: 540px) {
+  .pxr-table { width: 95% !important; padding: 16px !important; }
+  .pxr-table .pxr-meta { grid-template-columns: 1fr !important; }
+  .pxr-opera { border-radius: 65px 65px 10px 10px !important; }
+  .pxr-opera .pxr-inner { border-radius: 52px 52px 6px 6px !important; }
+  .pxr-cathedral { border-radius: 100px 100px 8px 8px !important; }
+  .pxr-cathedral .pxr-inner { border-radius: 84px 84px 5px 5px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pxr-table .pxr-snow span,
+  .pxr-table .pxr-emblem,
+  .pxr-table .pxr-stamp,
+  .pxr-table .pxr-sparkles,
+  .pxr-table .pxr-wreathline {
+    animation: none !important;
+  }
+}
