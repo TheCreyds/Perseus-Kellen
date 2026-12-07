@@ -3865,3 +3865,188 @@
 
 /* Correct keyframe declarations: !important is not permitted inside keyframes */
 @keyframes pxad-card-surface-flash{0%,68%,72%,100%{background-color:transparent}69%{background-color:rgba(229,242,255,.72)}70%{background-color:rgba(216,234,255,.05)}71%{background-color:rgba(229,242,255,.52)}}
+
+
+
+/* PERSEUS PERSONAL TABLES — COLLECTION XII / TORRENTIAL RAIN & LIGHTNING */
+.pxae-table,.pxae-table *{box-sizing:border-box!important}
+.pxae-table{display:block!important;position:relative!important;isolation:isolate!important;width:570px!important;max-width:96%!important;margin:42px auto!important;padding:119px 32px 35px!important;overflow:hidden!important;background:transparent!important;color:inherit!important;font:12px/1.95 'Palatino Linotype','Book Antiqua',Georgia,serif!important}
+.pxae-table:before{content:""!important;position:absolute!important;inset:9px!important;z-index:2!important;border:1px solid var(--pxae-inner,#a9c4d8)!important;border-radius:var(--pxae-inset,inherit)!important;pointer-events:none!important}
+.pxae-table>.pxae-decor{position:absolute!important;inset:0!important;z-index:1!important;overflow:hidden!important;pointer-events:none!important}
+.pxae-table>.pxae-header,.pxae-table>.pxae-copy,.pxae-table>.pxae-meta,.pxae-table>.pxae-foot{position:relative!important;z-index:4!important}
+.pxae-table .pxae-header{display:block!important;margin:0 auto 20px!important;padding:17px 15px 19px!important;text-align:center!important}
+.pxae-table .pxae-kicker{display:block!important;margin:0 0 8px!important;font:900 8px/1.5 Georgia,serif!important;letter-spacing:3px!important;text-transform:uppercase!important}
+.pxae-table .pxae-title{display:block!important;margin:0!important;padding:0!important;font-size:42px!important;font-weight:500!important;line-height:1.17!important}
+.pxae-table .pxae-subtitle{display:block!important;margin:8px 0 0!important;font:italic 10px/1.5 Georgia,serif!important;letter-spacing:1.4px!important}
+.pxae-table .pxae-copy{display:block!important;margin:0!important;padding:19px 18px!important;background:transparent!important;color:inherit!important;font-size:12px!important;line-height:2!important;text-align:justify!important}
+.pxae-table .pxae-copy p{margin:0 0 15px!important;padding:0!important;background:transparent!important;color:inherit!important}
+.pxae-table .pxae-copy p:last-child{margin-bottom:0!important}
+.pxae-table .pxae-meta{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:23px 0 0!important;padding:12px 0 0!important}
+.pxae-table .pxae-meta span{display:block!important;min-width:0!important;padding:8px 9px!important;color:inherit!important;font-size:9px!important;line-height:1.55!important;text-align:center!important;overflow-wrap:anywhere!important}
+.pxae-table .pxae-meta b{display:block!important;margin:0 0 4px!important;font:900 7px/1.5 Georgia,serif!important;letter-spacing:1.8px!important;text-transform:uppercase!important}
+.pxae-table .pxae-foot{display:block!important;margin:18px 0 0!important;padding:10px 8px 0!important;font-size:8px!important;letter-spacing:2px!important;text-align:center!important}
+.pxae-table .pxae-decor .pxae-clouds{position:absolute!important;top:7px!important;left:0!important;right:0!important;height:105px!important;overflow:hidden!important}
+.pxae-table .pxae-clouds i{position:absolute!important;top:var(--pxae-y,12px)!important;left:var(--pxae-x,8%)!important;width:var(--pxae-w,94px)!important;height:32px!important;border-radius:50px!important;background:var(--pxae-cloud,#71869b)!important;box-shadow:0 0 18px var(--pxae-glow,#a7c8df88),0 0 34px var(--pxae-glow,#a7c8df55)!important;filter:blur(.3px)!important;animation:pxae-cloud-roll var(--pxae-cloud-time,19s) ease-in-out var(--pxae-cloud-delay,0s) infinite alternate!important}
+.pxae-table .pxae-clouds i:before,.pxae-table .pxae-clouds i:after{content:""!important;position:absolute!important;bottom:4px!important;border-radius:50%!important;background:inherit!important}
+.pxae-table .pxae-clouds i:before{left:15px!important;width:44px!important;height:44px!important}
+.pxae-table .pxae-clouds i:after{left:47px!important;width:32px!important;height:32px!important}
+.pxae-table .pxae-clouds i:nth-child(1){--pxae-x:3%;--pxae-y:22px;--pxae-w:104px;--pxae-cloud-time:17s;--pxae-cloud-delay:-5s}
+.pxae-table .pxae-clouds i:nth-child(2){--pxae-x:40%;--pxae-y:2px;--pxae-w:115px;--pxae-cloud-time:23s;--pxae-cloud-delay:-13s;transform:scale(.92)}
+.pxae-table .pxae-clouds i:nth-child(3){--pxae-x:78%;--pxae-y:31px;--pxae-w:88px;--pxae-cloud-time:20s;--pxae-cloud-delay:-9s;transform:scale(.78)}
+.pxae-table .pxae-rain{position:absolute!important;inset:0!important;z-index:5!important;overflow:hidden!important;pointer-events:none!important}
+.pxae-table .pxae-rain i{position:absolute!important;top:-45px!important;left:var(--pxae-rx,5%)!important;width:var(--pxae-rw,2px)!important;height:var(--pxae-rh,36px)!important;border-radius:4px!important;background:linear-gradient(180deg,transparent 0%,#d5edff 45%,#8fc8ed 100%)!important;opacity:var(--pxae-ro,.7)!important;filter:drop-shadow(0 0 4px #a9d9f8)!important;animation:pxae-rain-fall var(--pxae-rtime,1s) linear var(--pxae-rdelay,0s) infinite!important}
+.pxae-table .pxae-rain i:nth-child(1){--pxae-rx:2%;--pxae-rh:31px;--pxae-rtime:.82s;--pxae-rdelay:-.2s}
+.pxae-table .pxae-rain i:nth-child(2){--pxae-rx:7%;--pxae-rh:43px;--pxae-rw:3px;--pxae-rtime:1.08s;--pxae-rdelay:-.8s}
+.pxae-table .pxae-rain i:nth-child(3){--pxae-rx:12%;--pxae-rh:26px;--pxae-rtime:.73s;--pxae-rdelay:-.45s}
+.pxae-table .pxae-rain i:nth-child(4){--pxae-rx:17%;--pxae-rh:39px;--pxae-rw:3px;--pxae-rtime:.96s;--pxae-rdelay:-.7s}
+.pxae-table .pxae-rain i:nth-child(5){--pxae-rx:22%;--pxae-rh:29px;--pxae-rtime:1.13s;--pxae-rdelay:-.1s}
+.pxae-table .pxae-rain i:nth-child(6){--pxae-rx:27%;--pxae-rh:45px;--pxae-rw:3px;--pxae-rtime:.78s;--pxae-rdelay:-.9s}
+.pxae-table .pxae-rain i:nth-child(7){--pxae-rx:32%;--pxae-rh:34px;--pxae-rtime:.9s;--pxae-rdelay:-.5s}
+.pxae-table .pxae-rain i:nth-child(8){--pxae-rx:37%;--pxae-rh:26px;--pxae-rw:1px;--pxae-rtime:1.2s;--pxae-rdelay:-1s}
+.pxae-table .pxae-rain i:nth-child(9){--pxae-rx:42%;--pxae-rh:42px;--pxae-rw:3px;--pxae-rtime:.84s;--pxae-rdelay:-.3s}
+.pxae-table .pxae-rain i:nth-child(10){--pxae-rx:47%;--pxae-rh:31px;--pxae-rtime:1.02s;--pxae-rdelay:-.75s}
+.pxae-table .pxae-rain i:nth-child(11){--pxae-rx:52%;--pxae-rh:46px;--pxae-rw:3px;--pxae-rtime:.76s;--pxae-rdelay:-.4s}
+.pxae-table .pxae-rain i:nth-child(12){--pxae-rx:57%;--pxae-rh:29px;--pxae-rtime:1.1s;--pxae-rdelay:-.95s}
+.pxae-table .pxae-rain i:nth-child(13){--pxae-rx:62%;--pxae-rh:38px;--pxae-rw:3px;--pxae-rtime:.88s;--pxae-rdelay:-.18s}
+.pxae-table .pxae-rain i:nth-child(14){--pxae-rx:67%;--pxae-rh:27px;--pxae-rtime:1.16s;--pxae-rdelay:-.65s}
+.pxae-table .pxae-rain i:nth-child(15){--pxae-rx:72%;--pxae-rh:44px;--pxae-rw:3px;--pxae-rtime:.79s;--pxae-rdelay:-.88s}
+.pxae-table .pxae-rain i:nth-child(16){--pxae-rx:77%;--pxae-rh:30px;--pxae-rtime:1.04s;--pxae-rdelay:-.36s}
+.pxae-table .pxae-rain i:nth-child(17){--pxae-rx:82%;--pxae-rh:41px;--pxae-rw:3px;--pxae-rtime:.86s;--pxae-rdelay:-.57s}
+.pxae-table .pxae-rain i:nth-child(18){--pxae-rx:87%;--pxae-rh:28px;--pxae-rtime:1.18s;--pxae-rdelay:-.98s}
+.pxae-table .pxae-rain i:nth-child(19){--pxae-rx:92%;--pxae-rh:37px;--pxae-rw:3px;--pxae-rtime:.8s;--pxae-rdelay:-.27s}
+.pxae-table .pxae-rain i:nth-child(20){--pxae-rx:97%;--pxae-rh:32px;--pxae-rtime:1.06s;--pxae-rdelay:-.72s}
+.pxae-table .pxae-flash{position:absolute!important;inset:0!important;z-index:6!important;background:rgba(225,242,255,.92)!important;opacity:0!important;mix-blend-mode:screen!important;pointer-events:none!important}
+.pxae-table .pxae-bolt{position:absolute!important;top:19px!important;left:50%!important;z-index:7!important;font-size:105px!important;line-height:1!important;color:#fff6ae!important;opacity:0!important;filter:drop-shadow(0 0 9px #fff) drop-shadow(0 0 24px #c4e3ff) drop-shadow(0 0 42px #fff0a8)!important;pointer-events:none!important}
+.pxae-table .pxae-emoji{position:absolute!important;z-index:3!important;font-size:52px!important;line-height:1!important;filter:drop-shadow(0 0 12px #fff8)!important}
+@keyframes pxae-cloud-roll{0%{translate:-12px 1px;opacity:.58;filter:brightness(.83)}100%{translate:16px -5px;opacity:1;filter:brightness(1.35)}}
+@keyframes pxae-rain-fall{0%{transform:translate3d(0,-50px,0) rotate(9deg);opacity:0}9%{opacity:var(--pxae-ro,.75)}100%{transform:translate3d(-42px,1040px,0) rotate(9deg);opacity:0}}
+@keyframes pxae-rain-wind{0%{transform:translate3d(0,-60px,0) rotate(25deg);opacity:0}10%{opacity:.85}100%{transform:translate3d(-170px,1040px,0) rotate(25deg);opacity:0}}
+@keyframes pxae-rain-burst{0%{transform:translate3d(0,-55px,0) rotate(15deg) scaleY(.65);opacity:0}12%{opacity:.9}70%{transform:translate3d(-75px,740px,0) rotate(15deg) scaleY(1.25);opacity:.9}100%{transform:translate3d(-100px,1040px,0) rotate(15deg) scaleY(1);opacity:0}}
+@keyframes pxae-rain-sheet{0%{transform:translate3d(0,-50px,0) rotate(6deg);opacity:0}8%{opacity:.92}100%{transform:translate3d(-24px,1040px,0) rotate(6deg);opacity:0}}
+@keyframes pxae-rain-glass{0%{transform:translate3d(0,-55px,0) rotate(12deg);opacity:0}12%{opacity:.8}100%{transform:translate3d(-62px,1040px,0) rotate(12deg);opacity:0}}
+@keyframes pxae-flash-tempest{0%,62%,65%,68%,100%{opacity:0}63%{opacity:.52}64%{opacity:.08}66%{opacity:.38}67%{opacity:0}}
+@keyframes pxae-flash-squall{0%,31%,34%,78%,81%,100%{opacity:0}32%{opacity:.56}33%{opacity:.12}79%{opacity:.4}80%{opacity:.05}}
+@keyframes pxae-flash-window{0%,53%,56%,100%{opacity:0}54%{opacity:.42}55%{opacity:.08}}
+@keyframes pxae-flash-cyclone{0%,21%,24%,69%,72%,100%{opacity:0}22%{opacity:.48}23%{opacity:.04}70%{opacity:.32}71%{opacity:.08}}
+@keyframes pxae-flash-aftershock{0%,44%,47%,88%,91%,100%{opacity:0}45%{opacity:.55}46%{opacity:.08}89%{opacity:.4}90%{opacity:.03}}
+@keyframes pxae-bolt-tempest{0%,62%,68%,100%{opacity:0;transform:translate(-65px,-7px) scale(.7)}63%{opacity:1;transform:translate(-65px,-7px) scale(1.08)}64%{opacity:.15}66%{opacity:.9}67%{opacity:0}}
+@keyframes pxae-bolt-squall{0%,31%,34%,78%,81%,100%{opacity:0;transform:translate(86px,-5px) rotate(9deg) scale(.75)}32%{opacity:1;transform:translate(86px,-5px) rotate(9deg) scale(1.1)}33%{opacity:.12}79%{opacity:.95}80%{opacity:0}}
+@keyframes pxae-bolt-window{0%,53%,56%,100%{opacity:0;transform:translate(-115px,8px) scale(.8)}54%{opacity:.9;transform:translate(-115px,8px) scale(1.05)}55%{opacity:0}}
+@keyframes pxae-bolt-cyclone{0%,21%,24%,69%,72%,100%{opacity:0;transform:translate(110px,12px) rotate(8deg) scale(.7)}22%{opacity:1;transform:translate(110px,12px) rotate(8deg) scale(1.15)}23%{opacity:0}70%{opacity:.9}71%{opacity:0}}
+@keyframes pxae-bolt-aftershock{0%,44%,47%,88%,91%,100%{opacity:0;transform:translate(-105px,0) scale(.72)}45%{opacity:1;transform:translate(-105px,0) scale(1.08)}46%{opacity:.1}89%{opacity:.95}90%{opacity:0}}
+
+/* 01 — TEMPEST: tall storm crest, double lightning and vertical torrential rain */
+.pxae-tempest{--pxae-inner:#b6d1e4;border:7px double #526d85!important;border-radius:44px 8px!important;padding-top:132px!important;box-shadow:0 0 0 5px #5b7d9933,inset 0 0 35px #5d7b9622,0 0 30px #86b9dc55!important}
+.pxae-tempest:before{border-radius:35px 2px!important}
+.pxae-tempest .pxae-clouds{top:2px!important;height:125px!important}
+.pxae-tempest .pxae-clouds i{background:#52677dcc!important;box-shadow:0 0 22px #95b9d6bb!important}
+.pxae-tempest .pxae-clouds i:before,.pxae-tempest .pxae-clouds i:after{background:#52677dcc!important}
+.pxae-tempest .pxae-header{border-bottom:1px solid #799ab588!important}
+.pxae-tempest .pxae-title{font-family:Georgia,serif!important;font-size:44px!important;font-weight:700!important;font-style:italic!important;color:#6486a2!important;text-shadow:0 0 12px #c9e5ff!important}
+.pxae-tempest .pxae-kicker,.pxae-tempest .pxae-meta b,.pxae-tempest .pxae-foot{color:#6889a4!important}
+.pxae-tempest .pxae-copy{border-left:4px solid #7598b5!important;padding-left:20px!important}
+.pxae-tempest .pxae-meta{border-top:1px solid #799ab5!important}
+.pxae-tempest .pxae-meta span{border:1px solid #799ab588!important;border-radius:4px 15px!important}
+.pxae-tempest .pxae-rain i{animation-name:pxae-rain-fall!important;opacity:.85!important}
+.pxae-tempest .pxae-rain i:nth-child(3n){height:55px!important;width:3px!important}
+.pxae-tempest .pxae-flash{animation:pxae-flash-tempest 10s steps(1,end) infinite!important}
+.pxae-tempest .pxae-bolt{animation:pxae-bolt-tempest 10s steps(1,end) infinite!important}
+.pxae-tempest .pxae-bolt--second{left:80%!important;top:43px!important;font-size:70px!important;animation:pxae-bolt-tempest 10s steps(1,end) 1.5s infinite!important}
+.pxae-tempest .pxae-emoji{top:43px!important;left:12px!important;font-size:58px!important}
+
+/* 02 — SQUALL: wind-driven rain, slanted frame and a forked lightning strike */
+.pxae-squall{--pxae-inner:#b3c6d7;border:6px ridge #526b7b!important;border-radius:70px 5px 12px 45px!important;padding-top:123px!important;box-shadow:0 0 0 5px #66849a33,inset 0 0 30px #5a7c8f22,0 0 28px #88b8d455!important}
+.pxae-squall:before{border-radius:60px 2px 4px 35px!important;border-style:dashed!important}
+.pxae-squall .pxae-clouds{top:0!important;transform:skewX(-8deg)!important}
+.pxae-squall .pxae-clouds i{background:#3e596dcc!important;box-shadow:0 0 22px #86a8c0aa!important}
+.pxae-squall .pxae-clouds i:before,.pxae-squall .pxae-clouds i:after{background:#3e596dcc!important}
+.pxae-squall .pxae-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:47px!important;font-style:italic!important;color:#648fa4!important}
+.pxae-squall .pxae-kicker,.pxae-squall .pxae-meta b,.pxae-squall .pxae-foot{color:#6c91a5!important}
+.pxae-squall .pxae-header{border-top:1px solid #8aabba!important;border-bottom:1px solid #8aabba!important}
+.pxae-squall .pxae-copy{padding:20px 22px!important}
+.pxae-squall .pxae-meta{border-top:1px dashed #8aabba!important}
+.pxae-squall .pxae-meta span{border-bottom:2px solid #6b91a6!important}
+.pxae-squall .pxae-rain i{animation-name:pxae-rain-wind!important;opacity:.88!important}
+.pxae-squall .pxae-rain i:nth-child(2n){height:53px!important;width:3px!important}
+.pxae-squall .pxae-flash{animation:pxae-flash-squall 12s steps(1,end) infinite!important}
+.pxae-squall .pxae-bolt{left:80%!important;top:18px!important;font-size:112px!important;animation:pxae-bolt-squall 12s steps(1,end) infinite!important}
+.pxae-squall .pxae-emoji{left:18px!important;top:35px!important;font-size:54px!important}
+
+/* 03 — WINDOWPANE: rain racing down a glowing window, thick droplets and a bright side flash */
+.pxae-windowpane{--pxae-inner:#a9c2d0;border:8px solid #6d8792!important;border-radius:13px!important;padding-top:127px!important;box-shadow:inset 0 0 0 4px #b6d0db88,0 0 0 5px #78949e33,0 0 30px #9fc8db55!important}
+.pxae-windowpane:before{inset:14px!important;border:2px solid #b4ced9!important;border-radius:5px!important}
+.pxae-windowpane .pxae-clouds{top:4px!important}
+.pxae-windowpane .pxae-clouds i{background:#6c8796bb!important;box-shadow:0 0 22px #bedbea!important}
+.pxae-windowpane .pxae-header{border-bottom:3px double #9ab9c8!important}
+.pxae-windowpane .pxae-title{font-family:'Palatino Linotype',Georgia,serif!important;font-size:43px!important;font-style:italic!important;color:#648797!important}
+.pxae-windowpane .pxae-kicker,.pxae-windowpane .pxae-meta b,.pxae-windowpane .pxae-foot{color:#698b9b!important}
+.pxae-windowpane .pxae-copy{border-left:2px solid #8baab9!important;border-right:2px solid #8baab9!important;padding-left:22px!important;padding-right:22px!important}
+.pxae-windowpane .pxae-meta{border-top:1px solid #91b1bf!important}
+.pxae-windowpane .pxae-meta span{border:1px solid #9ab9c888!important;border-radius:3px!important}
+.pxae-windowpane .pxae-rain i{animation-name:pxae-rain-glass!important;width:3px!important;opacity:.72!important}
+.pxae-windowpane .pxae-rain i:nth-child(4n){width:5px!important;height:58px!important;border-radius:8px!important;filter:blur(.5px) drop-shadow(0 0 6px #b9eaff)!important}
+.pxae-windowpane .pxae-flash{animation:pxae-flash-window 8.5s steps(1,end) infinite!important}
+.pxae-windowpane .pxae-bolt{left:10%!important;top:24px!important;font-size:92px!important;animation:pxae-bolt-window 8.5s steps(1,end) infinite!important}
+.pxae-windowpane .pxae-pane{position:absolute!important;top:10px!important;right:10%!important;width:92px!important;height:95px!important;z-index:2!important;border-left:3px solid #d1e7f188!important;border-right:1px solid #d1e7f155!important;box-shadow:inset 0 0 15px #fff4!important}
+.pxae-windowpane .pxae-pane:after{content:""!important;position:absolute!important;top:47px!important;left:-20px!important;width:112px!important;border-top:2px solid #d1e7f188!important;box-shadow:0 0 8px #d1e7f1!important}
+
+/* 04 — CYCLONE: circular storm vortex, spinning cloud bands and slashing rain */
+.pxae-cyclone{--pxae-inner:#b0c3d4;border:6px double #5c6e91!important;border-radius:50% / 14%!important;padding-top:133px!important;box-shadow:0 0 0 6px #7182aa33,inset 0 0 32px #6c82af22,0 0 31px #9aaed855!important}
+.pxae-cyclone:before{inset:10px!important;border-radius:48% / 12%!important;border-style:dashed!important}
+.pxae-cyclone .pxae-clouds{top:-5px!important;height:120px!important}
+.pxae-cyclone .pxae-clouds i{background:#465675dd!important;box-shadow:0 0 20px #8e9dbfbb!important}
+.pxae-cyclone .pxae-clouds i:before,.pxae-cyclone .pxae-clouds i:after{background:#465675dd!important}
+.pxae-cyclone .pxae-title{font-family:'URW Chancery L','Apple Chancery','Brush Script MT',cursive!important;font-size:46px!important;font-style:italic!important;color:#7888ad!important}
+.pxae-cyclone .pxae-kicker,.pxae-cyclone .pxae-meta b,.pxae-cyclone .pxae-foot{color:#7b8bb0!important}
+.pxae-cyclone .pxae-header{text-align:center!important;border-bottom:1px solid #8295b6!important}
+.pxae-cyclone .pxae-copy{padding:21px 23px!important;border-left:2px solid #7e90b5!important;border-right:2px solid #7e90b5!important}
+.pxae-cyclone .pxae-meta{border-top:1px solid #8295b6!important}
+.pxae-cyclone .pxae-meta span{border:1px solid #8295b688!important;border-radius:50%!important;padding:10px 5px!important}
+.pxae-cyclone .pxae-rain i{animation-name:pxae-rain-burst!important;opacity:.9!important}
+.pxae-cyclone .pxae-rain i:nth-child(3n){height:58px!important;width:3px!important}
+.pxae-cyclone .pxae-flash{animation:pxae-flash-cyclone 11s steps(1,end) infinite!important}
+.pxae-cyclone .pxae-bolt{left:74%!important;top:22px!important;font-size:98px!important;animation:pxae-bolt-cyclone 11s steps(1,end) infinite!important}
+.pxae-cyclone .pxae-vortex{position:absolute!important;top:9px!important;left:50%!important;width:130px!important;height:82px!important;margin-left:-65px!important;z-index:2!important;border:2px solid #9db5d577!important;border-radius:50%!important;box-shadow:0 0 18px #a8c8ed66,inset 0 0 15px #a8c8ed44!important;transform:rotate(-15deg)!important;animation:pxae-vortex-spin 9s linear infinite!important}
+.pxae-cyclone .pxae-vortex:before,.pxae-cyclone .pxae-vortex:after{content:""!important;position:absolute!important;inset:11px!important;border:1px dashed #c1d2e477!important;border-radius:50%!important}
+.pxae-cyclone .pxae-vortex:after{inset:24px!important;border-style:solid!important}
+.pxae-cyclone .pxae-emoji{top:28px!important;left:23px!important;font-size:53px!important}
+@keyframes pxae-vortex-spin{from{transform:rotate(-15deg)}to{transform:rotate(345deg)}}
+
+/* 05 — AFTERSHOCK: storm seen through a windshield, rain torrents and a sweeping wiper */
+.pxae-aftershock{--pxae-inner:#9eb4c8;border:7px solid #455a70!important;border-radius:12px 42px 12px 42px!important;padding-top:125px!important;padding-bottom:90px!important;box-shadow:inset 0 0 0 4px #a4bbcf66,0 0 0 5px #455e7833,0 0 32px #84a9cd55!important}
+.pxae-aftershock:before{border-radius:4px 34px 4px 34px!important;border:2px dashed #a5bfd4!important}
+.pxae-aftershock .pxae-clouds{top:0!important}
+.pxae-aftershock .pxae-clouds i{background:#405870dd!important;box-shadow:0 0 22px #88a9c8bb!important}
+.pxae-aftershock .pxae-title{font-family:'Trebuchet MS',Arial,sans-serif!important;font-size:42px!important;font-weight:300!important;letter-spacing:2px!important;color:#6789a9!important;text-transform:uppercase!important}
+.pxae-aftershock .pxae-kicker,.pxae-aftershock .pxae-meta b,.pxae-aftershock .pxae-foot{color:#7898b6!important}
+.pxae-aftershock .pxae-header{border-bottom:1px solid #86a6c4!important}
+.pxae-aftershock .pxae-copy{border-left:3px solid #7597b7!important;padding-left:21px!important}
+.pxae-aftershock .pxae-meta{border-top:1px solid #86a6c4!important}
+.pxae-aftershock .pxae-meta span{border-bottom:2px solid #6f91b0!important}
+.pxae-aftershock .pxae-rain i{animation-name:pxae-rain-sheet!important;opacity:.86!important}
+.pxae-aftershock .pxae-rain i:nth-child(2n){height:55px!important;width:3px!important}
+.pxae-aftershock .pxae-flash{animation:pxae-flash-aftershock 13s steps(1,end) infinite!important}
+.pxae-aftershock .pxae-bolt{left:14%!important;top:18px!important;font-size:103px!important;animation:pxae-bolt-aftershock 13s steps(1,end) infinite!important}
+.pxae-aftershock .pxae-windshield{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:77px!important;z-index:3!important;background:linear-gradient(180deg,#6385a322,#253e5c33)!important;border-top:1px solid #a9c9e088!important;pointer-events:none!important}
+.pxae-aftershock .pxae-wiper{position:absolute!important;right:13%!important;bottom:31px!important;width:185px!important;height:5px!important;border-radius:8px!important;background:linear-gradient(90deg,#43596e,#d8e9f2 70%,#43596e)!important;box-shadow:0 0 9px #c7e8ff!important;transform-origin:100% 50%!important;animation:pxae-wiper-sweep 2.8s ease-in-out infinite!important}
+.pxae-aftershock .pxae-wiper:before{content:""!important;position:absolute!important;right:-5px!important;top:-6px!important;width:12px!important;height:12px!important;border-radius:50%!important;background:#344b62!important;border:2px solid #b5d0e2!important}
+.pxae-aftershock .pxae-roadglow{position:absolute!important;left:15%!important;right:15%!important;bottom:9px!important;height:10px!important;border-radius:50%!important;background:#a8d9f055!important;filter:blur(7px)!important;animation:pxae-roadglow 2.8s ease-in-out infinite!important}
+.pxae-aftershock .pxae-emoji{left:78%!important;top:43px!important;font-size:57px!important}
+@keyframes pxae-wiper-sweep{0%,100%{transform:rotate(-29deg)}48%{transform:rotate(38deg)}}
+@keyframes pxae-roadglow{0%,100%{opacity:.28;transform:scaleX(.75)}50%{opacity:.8;transform:scaleX(1.12)}}
+
+@media screen and (max-width:560px){
+ .pxae-table{max-width:96%!important;padding:105px 18px 29px!important}
+ .pxae-table .pxae-title{font-size:32px!important;letter-spacing:1px!important}
+ .pxae-table .pxae-meta{grid-template-columns:1fr!important}
+ .pxae-table .pxae-bolt{font-size:78px!important}
+ .pxae-tempest{padding-top:120px!important}
+ .pxae-squall{padding-top:113px!important}
+ .pxae-windowpane{padding-top:116px!important}
+ .pxae-cyclone{padding-top:120px!important}
+ .pxae-aftershock{padding-top:112px!important;padding-bottom:83px!important}
+ .pxae-aftershock .pxae-wiper{width:125px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pxae-table .pxae-clouds i,.pxae-table .pxae-rain i,.pxae-table .pxae-flash,.pxae-table .pxae-bolt,.pxae-table .pxae-vortex,.pxae-table .pxae-wiper,.pxae-table .pxae-roadglow{animation:none!important}
+}
