@@ -725,3 +725,18 @@
     animation: none !important;
   }
 }
+
+
+/* COLLECTION XVI — explicit positioning for nested animated elements */
+.pxai-velo .pxai-wheel i {
+  display: block !important;
+  position: absolute !important;
+}
+.pxai-blueprint .pxai-compass i {
+  display: block !important;
+  position: absolute !important;
+}
+.pxai-cinder .pxai-embers i {
+  display: block !important;
+  position: absolute !important;
+}
