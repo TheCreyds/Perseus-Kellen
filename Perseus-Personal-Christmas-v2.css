@@ -3619,3 +3619,7 @@
 @media(prefers-reduced-motion:reduce){
  .pxac-table .pxac-clouds i,.pxac-table .pxac-car,.pxac-table .pxac-exhaust,.pxac-table .pxac-rain i,.pxac-table .pxac-lightning,.pxac-table:after,.pxac-table .pxac-plane,.pxac-table .pxac-wave,.pxac-table .pxac-ship,.pxac-table .pxac-loco{animation:none!important}
 }
+
+/* ROADTRIP DETAIL FIX — align intermittent exhaust puffs with the stationary car */
+.pxac-roadtrip .pxac-exhaust{left:calc(50% - 37px)!important;bottom:23px!important}
+.pxac-roadtrip .pxac-exhaust:nth-child(3){left:calc(50% - 27px)!important;bottom:27px!important}
