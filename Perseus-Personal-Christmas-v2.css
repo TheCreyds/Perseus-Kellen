@@ -3477,3 +3477,6 @@
 @media(prefers-reduced-motion:reduce){
  .pxab-table .pxab-snow i,.pxab-table .pxab-fireplace,.pxab-table .pxab-fireplace i,.pxab-table .pxab-garland i,.pxab-table .pxab-parade i,.pxab-table .pxab-ride i,.pxab-table .pxab-candy i,.pxab-table .pxab-curtain i,.pxab-table .pxab-candywheel,.pxab-table .pxab-stack i,.pxab-table .pxab-train i{animation:none!important}
 }
+
+/* Layering fix: keep the hearth illustration between heading and story copy */
+.pxab-hearth>.pxab-fireplace{position:relative!important;z-index:3!important}
