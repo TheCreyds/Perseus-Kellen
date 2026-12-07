@@ -2924,3 +2924,174 @@
     animation: none !important;
   }
 }
+
+
+/* =========================================================
+   PERSEUS PERSONAL CHRISTMAS — COLLECTION VI / CHRISTMAS DREAM
+   10 tablillas nuevas · tipografía caligráfica · luces RGB
+   Copos animados · nieve acumulada en la base · metadatos variables
+   Paleta navideña propia · fondo general transparente
+========================================================= */
+
+.pxz-table,.pxz-table *{box-sizing:border-box!important}
+.pxz-table{
+  --pxz-red:#a63d50;--pxz-deep:#672b3b;--pxz-green:#47765b;
+  --pxz-pine:#244f42;--pxz-gold:#d9b86e;--pxz-cream:#f6ead4;
+  --pxz-ice:#c9e4ef;--pxz-blue:#6e91b5;--pxz-plum:#80617f;
+  display:block!important;position:relative!important;isolation:isolate!important;
+  width:570px!important;max-width:96%!important;margin:42px auto!important;
+  padding:27px 30px 52px!important;overflow:hidden!important;
+  border:2px solid var(--pxz-gold)!important;border-radius:20px!important;
+  background:transparent!important;color:inherit!important;
+  font-family:'Palatino Linotype','Book Antiqua',Georgia,serif!important;
+  font-size:12px!important;line-height:1.95!important;
+  box-shadow:0 0 22px #d9b86e26,inset 0 0 30px #d9b86e0b!important;
+}
+.pxz-table> *:not(.pxz-flakes):not(.pxz-snowbank){position:relative!important;z-index:3!important}
+.pxz-table:before{content:""!important;position:absolute!important;inset:7px!important;z-index:1!important;border:1px solid #d9b86e77!important;border-radius:14px!important;pointer-events:none!important}
+.pxz-table .pxz-garland{display:flex!important;position:relative!important;align-items:flex-start!important;justify-content:space-around!important;gap:8px!important;height:26px!important;margin:0 0 15px!important;padding:0 8px!important}
+.pxz-table .pxz-garland:before{content:""!important;position:absolute!important;top:1px!important;left:3%!important;width:94%!important;height:20px!important;border-top:1px solid #9b8254!important;border-radius:50% 50% 0 0!important;transform:rotate(1deg)!important;opacity:.85!important}
+.pxz-table .pxz-garland span{display:block!important;position:relative!important;z-index:1!important;width:9px!important;height:13px!important;margin-top:5px!important;border-radius:50% 50% 45% 45%!important;background:#d84d58!important;box-shadow:0 0 7px currentColor,0 0 15px currentColor!important;animation:pxz-bulb 1.9s ease-in-out infinite!important}
+.pxz-table .pxz-garland span:nth-child(4n+1){background:#e34f5b!important;color:#e34f5b!important}
+.pxz-table .pxz-garland span:nth-child(4n+2){background:#4ea979!important;color:#4ea979!important;animation-delay:.35s!important}
+.pxz-table .pxz-garland span:nth-child(4n+3){background:#e8c45f!important;color:#e8c45f!important;animation-delay:.7s!important}
+.pxz-table .pxz-garland span:nth-child(4n){background:#76b8df!important;color:#76b8df!important;animation-delay:1.05s!important}
+.pxz-table .pxz-header{display:block!important;margin:4px 0 19px!important;padding:9px 14px 17px!important;text-align:center!important}
+.pxz-table .pxz-kicker{display:block!important;margin:0 0 7px!important;color:var(--pxz-gold)!important;font-family:'Cinzel','Palatino Linotype',Georgia,serif!important;font-size:7px!important;font-weight:900!important;letter-spacing:3px!important;line-height:1.5!important;text-transform:uppercase!important}
+.pxz-table .pxz-title{display:block!important;margin:0!important;padding:0!important;color:var(--pxz-red)!important;font-family:'URW Chancery L','Apple Chancery','Brush Script MT','Segoe Script','Lucida Handwriting',cursive!important;font-size:38px!important;font-style:italic!important;font-weight:500!important;line-height:1.12!important;letter-spacing:.3px!important;text-transform:none!important;text-shadow:1px 2px 0 #d9b86e55,0 0 14px #d9b86e33!important;animation:pxz-titleglow 4.5s ease-in-out infinite!important}
+.pxz-table .pxz-subtitle{display:block!important;margin:8px 0 0!important;color:var(--pxz-green)!important;font-family:'Palatino Linotype',Georgia,serif!important;font-size:9px!important;font-style:italic!important;letter-spacing:2px!important;text-transform:uppercase!important}
+.pxz-table .pxz-copy{display:block!important;width:100%!important;margin:0!important;padding:18px 19px!important;background:transparent!important;color:inherit!important;font-size:12px!important;line-height:2!important;text-align:justify!important}
+.pxz-table .pxz-copy p{margin:0 0 15px!important;padding:0!important;background:transparent!important;color:inherit!important}
+.pxz-table .pxz-copy p:last-child{margin-bottom:0!important}
+.pxz-table .pxz-meta{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;width:100%!important;margin:20px 0 0!important;padding:0!important}
+.pxz-table .pxz-meta span{display:block!important;min-width:0!important;padding:9px 10px!important;border:1px solid #d9b86e88!important;border-radius:10px!important;background:#d9b86e0b!important;color:inherit!important;font-size:9px!important;line-height:1.55!important;overflow-wrap:anywhere!important}
+.pxz-table .pxz-meta b{display:block!important;margin:0 0 4px!important;color:var(--pxz-green)!important;font-family:'Cinzel','Palatino Linotype',Georgia,serif!important;font-size:7px!important;font-weight:900!important;letter-spacing:1.7px!important;text-transform:uppercase!important}
+.pxz-table .pxz-footer{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;margin:18px 0 0!important;padding:10px 12px 0!important;border-top:1px solid #d9b86e66!important;color:var(--pxz-gold)!important;font-size:8px!important;font-style:italic!important;letter-spacing:1px!important}
+.pxz-table .pxz-flakes{display:block!important;position:absolute!important;inset:0!important;z-index:8!important;overflow:hidden!important;pointer-events:none!important}
+.pxz-table .pxz-flakes span{display:block!important;position:absolute!important;top:-35px!important;left:var(--pxz-left,8%)!important;color:var(--pxz-ice)!important;opacity:.8!important;font-size:var(--pxz-size,13px)!important;line-height:1!important;text-shadow:0 0 7px #effbff,0 0 15px #9dd6ed!important;animation:pxz-fall var(--pxz-time,8.5s) linear var(--pxz-delay,0s) infinite,pxz-sparkle 2.8s ease-in-out infinite!important;will-change:transform,opacity!important}
+.pxz-table .pxz-flakes span:nth-child(1){--pxz-left:4%;--pxz-size:15px;--pxz-time:8.3s;--pxz-delay:-2s;--pxz-drift:70px}
+.pxz-table .pxz-flakes span:nth-child(2){--pxz-left:13%;--pxz-size:9px;--pxz-time:10.2s;--pxz-delay:-7s;--pxz-drift:-45px}
+.pxz-table .pxz-flakes span:nth-child(3){--pxz-left:23%;--pxz-size:12px;--pxz-time:7.6s;--pxz-delay:-4s;--pxz-drift:95px}
+.pxz-table .pxz-flakes span:nth-child(4){--pxz-left:34%;--pxz-size:8px;--pxz-time:9.8s;--pxz-delay:-1s;--pxz-drift:-80px}
+.pxz-table .pxz-flakes span:nth-child(5){--pxz-left:44%;--pxz-size:16px;--pxz-time:8.8s;--pxz-delay:-6s;--pxz-drift:55px}
+.pxz-table .pxz-flakes span:nth-child(6){--pxz-left:55%;--pxz-size:10px;--pxz-time:10.8s;--pxz-delay:-3s;--pxz-drift:-65px}
+.pxz-table .pxz-flakes span:nth-child(7){--pxz-left:65%;--pxz-size:13px;--pxz-time:7.9s;--pxz-delay:-5s;--pxz-drift:85px}
+.pxz-table .pxz-flakes span:nth-child(8){--pxz-left:76%;--pxz-size:8px;--pxz-time:9.4s;--pxz-delay:-8s;--pxz-drift:-55px}
+.pxz-table .pxz-flakes span:nth-child(9){--pxz-left:87%;--pxz-size:14px;--pxz-time:8.1s;--pxz-delay:-2.8s;--pxz-drift:45px}
+.pxz-table .pxz-flakes span:nth-child(10){--pxz-left:96%;--pxz-size:10px;--pxz-time:10.5s;--pxz-delay:-6.5s;--pxz-drift:-90px}
+.pxz-table .pxz-snowbank{display:block!important;position:absolute!important;right:-2%!important;bottom:-2px!important;left:-2%!important;z-index:2!important;height:48px!important;overflow:hidden!important;pointer-events:none!important;background:linear-gradient(180deg,#e9f7fb00 0%,#eaf7fb55 44%,#eaf7fbe0 100%)!important}
+.pxz-table .pxz-snowbank:before{content:""!important;position:absolute!important;right:-5%!important;bottom:-20px!important;left:-5%!important;height:63px!important;border-radius:50% 50% 0 0!important;background:radial-gradient(ellipse at 18% 25%,#fff 0 22%,#eaf7fb 23% 100%)!important;box-shadow:0 -5px 15px #eaf7fb88!important}
+.pxz-table .pxz-snowbank:after{content:"✧　·　❄　·　✧　·　❄　·　✧"!important;position:absolute!important;right:7%!important;bottom:7px!important;left:7%!important;color:#9fc6d8!important;font-size:10px!important;letter-spacing:8px!important;text-align:center!important;text-shadow:0 0 5px white!important;animation:pxz-snowshine 3.5s ease-in-out infinite!important}
+.pxz-table .pxz-spark{color:var(--pxz-gold)!important;font-size:17px!important;text-shadow:0 0 9px currentColor!important;animation:pxz-twinkle 2s ease-in-out infinite!important}
+.pxz-table .pxz-stamp{display:inline-block!important;margin:4px!important;padding:8px 11px!important;border:1px dashed var(--pxz-red)!important;border-radius:5px!important;color:var(--pxz-red)!important;font-family:'Cinzel',Georgia,serif!important;font-size:7px!important;letter-spacing:2px!important;transform:rotate(5deg)!important}
+.pxz-table .pxz-ribbon{display:block!important;margin:10px auto 0!important;padding:7px 13px!important;background:linear-gradient(90deg,transparent,#a63d5022,transparent)!important;color:var(--pxz-red)!important;font-family:'URW Chancery L','Brush Script MT','Segoe Script',cursive!important;font-size:17px!important;font-style:italic!important;text-align:center!important}
+.pxz-table .pxz-meta--top{margin:0 0 18px!important}
+.pxz-table .pxz-meta--top span{border-radius:3px 3px 11px 11px!important;border-top:3px solid var(--pxz-red)!important}
+.pxz-table .pxz-meta--vertical{grid-template-columns:1fr!important;gap:5px!important}
+.pxz-table .pxz-meta--vertical span{display:flex!important;align-items:center!important;gap:10px!important;padding:5px 10px!important;border:0!important;border-bottom:1px dotted #d9b86e88!important}
+.pxz-table .pxz-meta--vertical b{flex:0 0 68px!important;margin:0!important}
+.pxz-table .pxz-meta--inline{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:7px!important}
+.pxz-table .pxz-meta--inline span{flex:1 1 120px!important;text-align:center!important;border-radius:20px!important}
+.pxz-table .pxz-meta--ribbon{grid-template-columns:1fr 1fr 1fr!important;gap:0!important;border:1px solid #d9b86e88!important;border-radius:30px!important;overflow:hidden!important}
+.pxz-table .pxz-meta--ribbon span{border:0!important;border-right:1px solid #d9b86e66!important;border-radius:0!important;text-align:center!important}
+.pxz-table .pxz-meta--ribbon span:last-child{border:0!important}
+.pxz-table .pxz-meta--ribbon b{margin-bottom:2px!important}
+.pxz-table .pxz-meta--side{grid-template-columns:1fr!important;width:145px!important;float:right!important;margin:12px 0 12px 17px!important}
+.pxz-table .pxz-meta--side span{border-left:3px solid var(--pxz-green)!important;border-radius:0 9px 9px 0!important}
+.pxz-table .pxz-meta--side:after{content:""!important;display:block!important;clear:both!important}
+.pxz-table .pxz-meta--bottom{margin:12px 0 0!important}
+.pxz-table .pxz-meta--bottom span{border-top:2px solid var(--pxz-gold)!important;border-bottom:0!important;border-radius:0!important}
+.pxz-table .pxz-footer--center{justify-content:center!important;text-align:center!important}
+.pxz-table .pxz-footer--right{justify-content:flex-end!important;text-align:right!important}
+.pxz-table .pxz-footer--left{justify-content:flex-start!important;text-align:left!important}
+@keyframes pxz-fall{0%{transform:translate3d(0,-38px,0) rotate(0deg);opacity:0}8%{opacity:.9}30%{transform:translate3d(calc(var(--pxz-drift,65px)*.45),220px,0) rotate(125deg);opacity:.9}65%{transform:translate3d(var(--pxz-drift,65px),490px,0) rotate(260deg);opacity:.72}100%{transform:translate3d(calc(var(--pxz-drift,65px)*-.25),760px,0) rotate(390deg);opacity:0}}
+@keyframes pxz-sparkle{0%,100%{filter:brightness(.8)}50%{filter:brightness(1.6)}}
+@keyframes pxz-bulb{0%,100%{opacity:.55;filter:brightness(.7);transform:translateY(0) scale(.85)}50%{opacity:1;filter:brightness(1.8);transform:translateY(2px) scale(1.15)}}
+@keyframes pxz-titleglow{0%,100%{text-shadow:1px 2px 0 #d9b86e55,0 0 8px #d9b86e22}50%{text-shadow:1px 2px 0 #d9b86e88,0 0 20px #d9b86e66}}
+@keyframes pxz-twinkle{0%,100%{opacity:.5;transform:scale(.85) rotate(-8deg)}50%{opacity:1;transform:scale(1.2) rotate(8deg)}}
+@keyframes pxz-snowshine{0%,100%{opacity:.45;letter-spacing:7px}50%{opacity:1;letter-spacing:10px}}
+/* 01 — NOËL: arco de cuento y doble ribete */
+.pxz-noel{border:3px double var(--pxz-red)!important;border-radius:42px 42px 13px 13px!important;padding-top:34px!important;box-shadow:0 0 0 5px #d9b86e22,0 0 27px #a63d5033!important}
+.pxz-noel:before{inset:10px!important;border:1px solid var(--pxz-gold)!important;border-radius:32px 32px 8px 8px!important}
+.pxz-noel .pxz-header{padding-top:12px!important}
+.pxz-noel .pxz-title{font-size:43px!important;color:var(--pxz-deep)!important}
+.pxz-noel .pxz-subtitle{font-size:10px!important;letter-spacing:3px!important}
+.pxz-noel .pxz-meta span{background:#a63d5009!important;border-color:#a63d5066!important}
+/* 02 — CANDY CANE: bastones laterales y cinta */
+.pxz-candy{border:0!important;border-left:9px solid var(--pxz-red)!important;border-right:9px solid var(--pxz-cream)!important;border-radius:5px!important;padding:26px 25px 51px!important;background:repeating-linear-gradient(135deg,transparent 0 18px,#a63d5008 18px 36px)!important}
+.pxz-candy:before{inset:5px!important;border:2px dashed var(--pxz-red)!important;border-radius:3px!important}
+.pxz-candy .pxz-header{text-align:left!important;padding-left:20px!important;border-bottom:1px dashed var(--pxz-red)!important}
+.pxz-candy .pxz-title{font-size:41px!important;color:var(--pxz-red)!important}
+.pxz-candy .pxz-ribbon{margin-left:0!important;text-align:left!important}
+.pxz-candy .pxz-meta{grid-template-columns:1fr 1fr!important}
+/* 03 — CHRISTMAS COTTAGE: ventana iluminada */
+.pxz-cottage{border:5px solid var(--pxz-pine)!important;border-radius:8px!important;box-shadow:inset 0 0 0 4px #d9b86e55,0 0 20px #47765b33!important}
+.pxz-cottage:before{inset:12px!important;border:1px solid var(--pxz-red)!important;border-radius:2px!important}
+.pxz-cottage .pxz-header{margin:8px 0 18px!important;padding:17px 12px!important;background:linear-gradient(90deg,#47765b13,transparent,#a63d5013)!important;border-top:1px solid #d9b86e88!important;border-bottom:1px solid #d9b86e88!important}
+.pxz-cottage .pxz-title{font-size:36px!important;color:var(--pxz-pine)!important}
+.pxz-cottage .pxz-copy{padding:22px 25px!important}
+.pxz-cottage .pxz-meta span{border-radius:2px!important;border-top:3px solid var(--pxz-red)!important}
+/* 04 — AURORA: luces boreales y marco azul */
+.pxz-aurora{border:1px solid var(--pxz-blue)!important;border-radius:28px 5px 28px 5px!important;box-shadow:0 0 25px #6e91b544,inset 0 0 35px #6e91b51c!important}
+.pxz-aurora:before{inset:9px!important;border:1px solid #9dc8df88!important;border-radius:22px 3px 22px 3px!important}
+.pxz-aurora .pxz-header{background:linear-gradient(110deg,#6e91b51a,#80617f18,#47765b18)!important;border-radius:25px 4px 25px 4px!important}
+.pxz-aurora .pxz-title{font-size:42px!important;color:var(--pxz-plum)!important}
+.pxz-aurora .pxz-kicker,.pxz-aurora .pxz-meta b{color:var(--pxz-blue)!important}
+.pxz-aurora .pxz-garland span{width:7px!important;height:7px!important;border-radius:50%!important}
+/* 05 — ORNAMENT: medallón colgante */
+.pxz-ornament{border:2px solid var(--pxz-gold)!important;border-radius:25px!important;padding-top:23px!important}
+.pxz-ornament .pxz-header{width:84%!important;margin:0 auto 21px!important;padding:24px 12px 19px!important;border:3px double var(--pxz-red)!important;border-radius:50% 50% 46% 46%!important;background:radial-gradient(ellipse,#d9b86e17,transparent 72%)!important;box-shadow:0 0 0 7px #d9b86e12,0 0 20px #d9b86e22!important}
+.pxz-ornament .pxz-title{font-size:39px!important;color:var(--pxz-red)!important}
+.pxz-ornament .pxz-meta{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.pxz-ornament .pxz-meta span{text-align:center!important;border-radius:50px!important}
+/* 06 — POSTCARD: postal navideña con sello */
+.pxz-postcard{border:1px solid #b99d73!important;border-radius:3px!important;padding:25px 28px 53px!important;box-shadow:4px 5px 0 #b99d7322,0 0 17px #b99d7322!important}
+.pxz-postcard:before{inset:8px!important;border:1px dashed #b99d73!important;border-radius:2px!important}
+.pxz-postcard .pxz-header{display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;padding:4px 120px 14px 12px!important}
+.pxz-postcard .pxz-title{font-size:37px!important;color:var(--pxz-deep)!important}
+.pxz-postcard .pxz-stamp{position:absolute!important;top:14px!important;right:15px!important}
+.pxz-postcard .pxz-meta{display:flex!important;flex-direction:column!important;align-items:flex-start!important;width:70%!important}
+.pxz-postcard .pxz-meta span{width:100%!important;border:0!important;border-bottom:1px dotted #b99d73!important;border-radius:0!important;padding:6px 3px!important}
+.pxz-postcard .pxz-copy{padding:15px 12px!important}
+/* 07 — WREATH: corona de hojas y bayas */
+.pxz-wreath{border:2px solid var(--pxz-green)!important;border-radius:80px 80px 18px 18px!important;padding-top:31px!important}
+.pxz-wreath:before{inset:10px!important;border:2px dotted var(--pxz-red)!important;border-radius:70px 70px 12px 12px!important}
+.pxz-wreath .pxz-header{width:82%!important;margin:0 auto 17px!important;padding:19px 12px!important;border:1px solid #47765b77!important;border-radius:50%!important;background:radial-gradient(ellipse,#47765b12,transparent 70%)!important}
+.pxz-wreath .pxz-title{font-size:38px!important;color:var(--pxz-green)!important}
+.pxz-wreath .pxz-garland{margin-bottom:20px!important}
+.pxz-wreath .pxz-meta span{border:0!important;border-bottom:1px solid #47765b77!important;border-radius:0!important}
+/* 08 — BELLS: campanas colgantes y metadatos en cinta */
+.pxz-bells{border:2px solid var(--pxz-red)!important;border-radius:12px 12px 35px 35px!important}
+.pxz-bells .pxz-header{margin-top:22px!important;padding:18px 14px!important;border-top:1px solid var(--pxz-gold)!important;border-bottom:1px solid var(--pxz-gold)!important}
+.pxz-bells .pxz-title{font-size:44px!important;color:var(--pxz-red)!important}
+.pxz-bells .pxz-meta--ribbon{margin-top:25px!important}
+.pxz-bells .pxz-footer{border:0!important;border-bottom:1px solid #d9b86e88!important;padding-bottom:9px!important}
+/* 09 — STORYBOOK: cubierta de libro antiguo */
+.pxz-storybook{border:1px solid var(--pxz-gold)!important;border-left:12px solid var(--pxz-deep)!important;border-radius:6px 18px 18px 6px!important;padding-left:30px!important;box-shadow:inset 7px 0 0 #d9b86e33,5px 7px 18px #672b3b22!important}
+.pxz-storybook:before{inset:9px 9px 9px 18px!important;border:1px solid #d9b86e77!important;border-radius:2px 12px 12px 2px!important}
+.pxz-storybook .pxz-header{padding:16px 10px 22px!important}
+.pxz-storybook .pxz-title{font-size:42px!important;color:var(--pxz-deep)!important}
+.pxz-storybook .pxz-subtitle{font-size:8px!important;letter-spacing:3px!important}
+.pxz-storybook .pxz-meta--vertical{width:84%!important;margin:20px auto 0!important}
+.pxz-storybook .pxz-copy{padding:20px 13px!important}
+/* 10 — NORTH STAR: estrella polar y marco facetado */
+.pxz-northstar{border:2px solid var(--pxz-blue)!important;border-radius:5px 35px 5px 35px!important;padding:31px 30px 53px!important;box-shadow:0 0 24px #6e91b533,inset 0 0 20px #6e91b51a!important}
+.pxz-northstar:before{inset:9px!important;border:1px solid #d9b86e99!important;border-radius:2px 27px 2px 27px!important}
+.pxz-northstar .pxz-header{padding:12px 12px 20px!important}
+.pxz-northstar .pxz-title{font-size:42px!important;color:var(--pxz-blue)!important}
+.pxz-northstar .pxz-meta--inline span{border-color:#6e91b588!important;background:#6e91b50c!important}
+.pxz-northstar .pxz-copy{padding:17px 13px!important}
+@media screen and (max-width:560px){
+ .pxz-table{width:96%!important;padding:20px 17px 51px!important}
+ .pxz-table .pxz-title{font-size:32px!important}
+ .pxz-table .pxz-meta{grid-template-columns:1fr!important}
+ .pxz-table .pxz-meta--ribbon{grid-template-columns:1fr!important}
+ .pxz-table .pxz-meta--ribbon span{border-right:0!important;border-bottom:1px solid #d9b86e66!important}
+ .pxz-table .pxz-meta--side{float:none!important;width:100%!important;margin:12px 0!important}
+ .pxz-postcard .pxz-header{padding-right:90px!important}
+ .pxz-postcard .pxz-stamp{right:4px!important}
+ .pxz-ornament .pxz-header,.pxz-wreath .pxz-header{width:96%!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pxz-table .pxz-flakes span,.pxz-table .pxz-garland span,.pxz-table .pxz-title,.pxz-table .pxz-spark,.pxz-table .pxz-snowbank:after{animation:none!important}
+}
